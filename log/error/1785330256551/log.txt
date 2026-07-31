@@ -1,0 +1,371 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                      OPSIEXPLORE                                                      
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════ OS INIT ═══════════════════════════════════════════════════════
+2026-07-29 21:01:42.613 | INFO | OS INIT                                                                               
+2026-07-29 21:01:42.627 | INFO | <<< UI ENSURE >>>                                                                     
+2026-07-29 21:01:42.629 | INFO | UI get current page                                                                   
+2026-07-29 21:01:42.635 | INFO | [UI] page_main                                                                        
+2026-07-29 21:01:42.638 | INFO | Goto page_os                                                                          
+2026-07-29 21:01:42.639 | INFO | <<< UI GOTO PAGE_OS >>>                                                               
+2026-07-29 21:01:42.644 | INFO | Page switch: page_main_white -> page_campaign_menu                                    
+2026-07-29 21:01:42.645 | INFO | Click (1176,  491) @ MAIN_GOTO_CAMPAIGN_WHITE                                         
+2026-07-29 21:01:43.201 | INFO | Page switch: page_campaign_menu -> page_os                                            
+2026-07-29 21:01:43.207 | INFO | Click ( 666,  411) @ CAMPAIGN_MENU_GOTO_OS                                            
+2026-07-29 21:01:43.793 | INFO | Page arrive: page_os                                                                  
+2026-07-29 21:01:43.796 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-29 21:01:43.799 | INFO | Get zone name                                                                         
+2026-07-29 21:01:43.824 | INFO | Loading OCR model: ./bin/cnocr_models/cnocr                                           
+2026-07-29 21:01:43.881 | INFO | [MAP_NAME 0.070s] NA海域西北B                                                         
+2026-07-29 21:01:43.883 | INFO | Map name processed: NA海域西北B                                                       
+2026-07-29 21:01:43.885 | INFO | [Zone] [92|NA Ocean NW Sector B]                                                      
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 21:01:43.888 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 21:01:43.893 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 21:01:43.896 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 21:01:43.900 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 21:01:43.901 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 21:01:43.903 | INFO | Handle after auto search finished, solved=False                                       
+2026-07-29 21:01:43.904 | INFO | Current fleet is not afflicted with the low resolve debuff                            
+2026-07-29 21:01:43.906 | INFO | Ash beacon status: light                                                              
+2026-07-29 21:01:43.916 | INFO | [ASH_COLLECT_STATUS 0.009s] 200/200                                                   
+2026-07-29 21:01:43.926 | INFO | [ASH_DAILY_STATUS 0.008s] 0/200                                                       
+2026-07-29 21:01:43.928 | INFO | Ash beacon data reached the holding limit                                             
+2026-07-29 21:01:43.929 | INFO | Run auto search, question=True, rescan=False                                          
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-29 21:01:43.932 | INFO | OS AUTO SEARCH                                                                        
+2026-07-29 21:01:43.942 | INFO | Click (1242,  540) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 21:01:45.651 | INFO | OS auto search finished                                                               
+2026-07-29 21:01:45.653 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 21:01:45.658 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 21:01:45.662 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 21:01:45.664 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 21:01:45.667 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 21:01:45.669 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 21:01:45.672 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 21:01:45.673 | INFO | Handle after auto search finished, solved=False                                       
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-29 21:01:45.675 | INFO | CLEAR QUESTION                                                                        
+2026-07-29 21:01:45.697 | INFO |             -- -- --                                                                  
+2026-07-29 21:01:45.699 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 21:01:45.700 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 21:01:45.701 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 21:01:45.703 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 21:01:45.704 | INFO | -- -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-29 21:01:45.705 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 21:01:45.706 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 21:01:45.708 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 21:01:45.710 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 21:01:45.712 | INFO |             -- -- --                                                                  
+2026-07-29 21:01:45.714 | INFO | No question mark above current fleet on this radar                                    
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 21:01:45.716 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 21:01:45.717 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 21:01:45.720 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 21:01:45.722 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 21:01:45.725 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 21:01:45.726 | INFO | Handle after auto search finished, solved=False                                       
+═════════════════════════════════════════════════════ OS EXPLORE ══════════════════════════════════════════════════════
+2026-07-29 21:01:45.728 | INFO | OS EXPLORE                                                                            
+2026-07-29 21:01:45.729 | INFO | Last zone: [92|NA Ocean NW Sector B], next zone: [93]                                 
+2026-07-29 21:01:45.730 | INFO | <<< GLOBE GOTO: [93|NA OCEAN NW SECTOR C] >>>                                         
+2026-07-29 21:01:45.735 | INFO | Click (1181,  658) @ MAP_GOTO_GLOBE                                                   
+2026-07-29 21:01:48.625 | INFO | Swipe ( 493,  449) -> ( 551,  395)                                                    
+2026-07-29 21:01:50.194 | INFO | Loading OS globe map                                                                  
+2026-07-29 21:01:50.386 | INFO | [homo_storage] ((4, 3), [(445, 180), (879, 180), (376, 497), (963, 497)])             
+2026-07-29 21:01:50.463 | INFO |           globe_center: (1149.0, 256.0)                                               
+2026-07-29 21:01:50.465 | INFO | 0.075s      similarity: 0.492                                                         
+2026-07-29 21:01:50.466 | INFO | [Globe_center] 92                                                                     
+2026-07-29 21:01:50.467 | INFO | Globe focus_to: 93                                                                    
+2026-07-29 21:01:50.470 | INFO | Click ( 694,  413) @ ZONE_93                                                          
+2026-07-29 21:01:51.063 | INFO |           globe_center: (1331.0, 238.0)                                               
+2026-07-29 21:01:51.065 | INFO | 0.084s      similarity: 0.403                                                         
+2026-07-29 21:01:51.066 | INFO | [Globe_center] 94                                                                     
+2026-07-29 21:01:51.651 | INFO |           globe_center: (1331.0, 238.0)                                               
+2026-07-29 21:01:51.653 | INFO | 0.082s      similarity: 0.362                                                         
+2026-07-29 21:01:51.654 | INFO | [Globe_center] 94                                                                     
+2026-07-29 21:01:51.656 | INFO | [Globe_pinned] [93|NA Ocean NW Sector C]                                              
+2026-07-29 21:01:51.660 | INFO | Zone has no type to select, skip                                                      
+2026-07-29 21:01:51.665 | INFO | Click ( 498,  286) @ ZONE_ENTRANCE                                                    
+2026-07-29 21:01:52.763 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-29 21:01:52.768 | INFO | Get zone name                                                                         
+2026-07-29 21:01:52.789 | INFO | [MAP_NAME 0.014s] NA海域西北C                                                         
+2026-07-29 21:01:52.791 | INFO | Map name processed: NA海域西北C                                                       
+2026-07-29 21:01:52.793 | INFO | [Zone] [93|NA Ocean NW Sector C]                                                      
+════════════════════════════════════════════════════ OS EXPLORE 93 ════════════════════════════════════════════════════
+2026-07-29 21:01:52.796 | INFO | OS EXPLORE 93                                                                         
+2026-07-29 21:01:52.798 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 21:01:52.804 | INFO | It is fleet 1 already                                                                 
+2026-07-29 21:01:52.806 | INFO | Delay other OpSi tasks during OpsiExplore                                             
+2026-07-29 21:01:52.810 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 21:01:52.812 | INFO | Run auto search, question=True, rescan=full                                           
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-29 21:01:52.814 | INFO | OS AUTO SEARCH                                                                        
+2026-07-29 21:01:52.819 | INFO | Click (1241,  536) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 21:01:56.071 | INFO | Click (1238,  532) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 21:01:58.752 | INFO | [Loading] 14%                                                                         
+2026-07-29 21:01:58.754 | INFO | [battle_count] 1                                                                      
+2026-07-29 21:01:58.756 | INFO | Auto search combat loading                                                            
+2026-07-29 21:01:58.758 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 21:02:03.801 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 21:02:03.804 | INFO | Auto Search combat execute                                                            
+2026-07-29 21:02:09.776 | INFO | Submarine call timer reached                                                          
+2026-07-29 21:02:14.787 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 21:02:14.790 | INFO | Combat end.                                                                           
+2026-07-29 21:02:18.059 | INFO | [Loading] 14%                                                                         
+2026-07-29 21:02:18.061 | INFO | [battle_count] 2                                                                      
+2026-07-29 21:02:18.063 | INFO | Auto search combat loading                                                            
+2026-07-29 21:02:18.067 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 21:02:23.080 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 21:02:23.082 | INFO | Auto Search combat execute                                                            
+2026-07-29 21:02:28.099 | INFO | Submarine call timer reached                                                          
+2026-07-29 21:02:33.114 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 21:02:33.117 | INFO | Combat end.                                                                           
+2026-07-29 21:02:36.969 | INFO | [Loading] 6%                                                                          
+2026-07-29 21:02:36.970 | INFO | [battle_count] 3                                                                      
+2026-07-29 21:02:36.972 | INFO | Auto search combat loading                                                            
+2026-07-29 21:02:36.973 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 21:02:42.007 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 21:02:42.009 | INFO | Auto Search combat execute                                                            
+2026-07-29 21:02:47.022 | INFO | Submarine call timer reached                                                          
+2026-07-29 21:02:54.993 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 21:02:54.996 | INFO | Combat end.                                                                           
+2026-07-29 21:02:56.822 | INFO | [Loading] 35%                                                                         
+2026-07-29 21:02:56.825 | INFO | [battle_count] 4                                                                      
+2026-07-29 21:02:56.827 | INFO | Auto search combat loading                                                            
+2026-07-29 21:02:56.828 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 21:03:00.810 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 21:03:00.811 | INFO | Auto Search combat execute                                                            
+2026-07-29 21:03:06.824 | INFO | Submarine call timer reached                                                          
+2026-07-29 21:03:11.828 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 21:03:11.831 | INFO | Combat end.                                                                           
+2026-07-29 21:03:14.798 | INFO | [Loading] 6%                                                                          
+2026-07-29 21:03:14.800 | INFO | [battle_count] 5                                                                      
+2026-07-29 21:03:14.801 | INFO | Auto search combat loading                                                            
+2026-07-29 21:03:14.802 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 21:03:19.840 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 21:03:19.842 | INFO | Auto Search combat execute                                                            
+2026-07-29 21:03:25.841 | INFO | Submarine call timer reached                                                          
+2026-07-29 21:03:37.839 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 21:03:37.844 | INFO | Combat end.                                                                           
+2026-07-29 21:03:44.129 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:44.452 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:44.458 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 21:03:44.460 | INFO | Click (1158,  222) @ CLICK_SAFE_AREA                                                  
+2026-07-29 21:03:44.755 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:45.038 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:03:45.342 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:03:45.344 | INFO | Click ( 643,  341) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 21:03:49.239 | INFO | Click ( 672,  633) @ AUTO_SEARCH_REWARD                                               
+2026-07-29 21:03:50.745 | INFO | OS auto search finished                                                               
+2026-07-29 21:03:50.750 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 21:03:50.755 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 21:03:50.757 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 21:03:50.759 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 21:03:50.762 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 21:03:50.766 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 21:03:50.767 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 21:03:50.769 | INFO | Handle after auto search finished, solved=False                                       
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-29 21:03:50.770 | INFO | CLEAR QUESTION                                                                        
+2026-07-29 21:03:50.786 | INFO |             -- -- --                                                                  
+2026-07-29 21:03:50.788 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 21:03:50.789 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 21:03:50.791 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 21:03:50.792 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 21:03:50.793 | INFO | -- -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-29 21:03:50.794 | INFO | -- -- -- -- -- -- -- QU -- -- --                                                      
+2026-07-29 21:03:50.795 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 21:03:50.796 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 21:03:50.798 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 21:03:50.799 | INFO |             -- -- --                                                                  
+2026-07-29 21:03:50.800 | INFO | No question mark above current fleet on this radar                                    
+2026-07-29 21:03:50.801 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 21:03:50.806 | INFO | It is fleet 1 already                                                                 
+───────────────────────────────────────────────── MAP RESCAN CURRENT ──────────────────────────────────────────────────
+2026-07-29 21:03:50.808 | INFO | MAP RESCAN CURRENT                                                                    
+2026-07-29 21:03:50.809 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 21:03:50.811 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 21:03:50.812 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 21:03:50.815 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 21:03:50.933 | INFO | [homo_storage] ((10, 7), [(110.307, 103.657), (1012.311, 103.657), (-32.959, 600.567),
+(1113.057, 600.567)])                                                                                                  
+2026-07-29 21:03:51.017 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:03:51.026 | INFO | 0.064s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:03:51.028 | INFO | Edges: /     homo_loca: ( 52,  58)                                                    
+2026-07-29 21:03:51.033 | INFO |            center_loca: (0, 4)                                                        
+2026-07-29 21:03:51.035 | INFO | [view.center_offset] [0.51604315 0.50640643]                                          
+2026-07-29 21:03:51.036 | INFO |                 Camera: A1                                                            
+2026-07-29 21:03:51.060 | INFO | 0.022s         predict: 51                                                            
+2026-07-29 21:03:51.061 | INFO | -- -- -- -- -- -- --                                                                  
+2026-07-29 21:03:51.063 | INFO | -- -- -- -- -- -- --                                                                  
+2026-07-29 21:03:51.064 | INFO | -- -- -- -- -- -- --                                                                  
+2026-07-29 21:03:51.065 | INFO | -- -- -- -- -- -- ..                                                                  
+2026-07-29 21:03:51.066 | INFO | FL -- -- -- -- -- ..                                                                  
+2026-07-29 21:03:51.068 | INFO | -- -- SD -- -- -- ..                                                                  
+2026-07-29 21:03:51.069 | INFO | -- -- -- -- -- -- ..                                                                  
+2026-07-29 21:03:51.071 | INFO | -- -- -- -- -- -- ..                                                                  
+2026-07-29 21:03:51.072 | INFO | Found scanning device on C6                                                           
+2026-07-29 21:03:51.074 | INFO | Click ( 845,  441) @ C6                                                               
+2026-07-29 21:03:51.126 | INFO | <<< WAIT UNTIL WALK STABLE >>>                                                        
+2026-07-29 21:03:51.128 | INFO | Screenshot interval set to 0.35s                                                      
+2026-07-29 21:03:51.358 | INFO |            tile_center: 0.920 (good match)                                            
+2026-07-29 21:03:51.367 | INFO | 0.043s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:03:51.369 | INFO | Edges: /     homo_loca: ( 53,  42)                                                    
+2026-07-29 21:03:51.373 | INFO |            center_loca: (0, 4)                                                        
+2026-07-29 21:03:51.375 | INFO | [homo_loca] [53 42]                                                                   
+2026-07-29 21:03:51.711 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:03:51.720 | INFO | 0.058s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:03:51.722 | INFO | Edges: /     homo_loca: ( 41,  58)                                                    
+2026-07-29 21:03:51.726 | INFO |            center_loca: (0, 4)                                                        
+2026-07-29 21:03:51.727 | INFO | [homo_loca] [41 58]                                                                   
+2026-07-29 21:03:52.046 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:03:52.054 | INFO | 0.042s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:03:52.057 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 21:03:52.061 | INFO |            center_loca: (1, 4)                                                        
+2026-07-29 21:03:52.063 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 21:03:52.393 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 21:03:52.402 | INFO | 0.041s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:03:52.404 | INFO | Edges: /     homo_loca: ( 55,  58)                                                    
+2026-07-29 21:03:52.409 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 21:03:52.410 | INFO | [homo_loca] [55 58]                                                                   
+2026-07-29 21:03:52.720 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:53.063 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:53.066 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 21:03:53.067 | INFO | Click (1157,  232) @ CLICK_SAFE_AREA                                                  
+2026-07-29 21:03:53.408 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:53.760 | INFO | [Story_options] 5                                                                     
+2026-07-29 21:03:54.128 | INFO | [Story_options] 5                                                                     
+2026-07-29 21:03:54.130 | INFO | Click ( 617,  428) @ STORY_OPTION_4_OF_5                                              
+2026-07-29 21:03:55.214 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:03:55.224 | INFO | 0.056s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:03:55.226 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 21:03:55.232 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 21:03:55.234 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 21:03:55.558 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:03:55.567 | INFO | 0.041s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:03:55.568 | INFO | Edges: /     homo_loca: ( 66,  58)                                                    
+2026-07-29 21:03:55.573 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 21:03:55.574 | INFO | [homo_loca] [66 58]                                                                   
+2026-07-29 21:03:56.205 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:56.558 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:56.563 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 21:03:56.568 | INFO | Click (1147,  219) @ CLICK_SAFE_AREA                                                  
+2026-07-29 21:03:56.926 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:57.289 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:57.611 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:57.967 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:03:58.332 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:03:58.662 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:03:58.663 | INFO | Click ( 732,  339) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 21:03:59.766 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:03:59.774 | INFO | 0.046s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:03:59.776 | INFO | Edges: /     homo_loca: ( 72,  58)                                                    
+2026-07-29 21:03:59.781 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 21:03:59.783 | INFO | [homo_loca] [72 58]                                                                   
+2026-07-29 21:04:00.752 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:01.126 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:01.129 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 21:04:01.130 | INFO | Click (1170,  247) @ CLICK_SAFE_AREA                                                  
+2026-07-29 21:04:01.481 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:01.828 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:02.159 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:02.528 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:02.891 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:04:03.212 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:04:03.214 | INFO | Click ( 527,  346) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 21:04:04.328 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:04:04.337 | INFO | 0.052s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:04:04.339 | INFO | Edges: /     homo_loca: ( 72,  58)                                                    
+2026-07-29 21:04:04.345 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 21:04:04.346 | INFO | [homo_loca] [72 58]                                                                   
+2026-07-29 21:04:04.668 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 21:04:04.677 | INFO | 0.051s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:04:04.679 | INFO | Edges: /     homo_loca: ( 78,  58)                                                    
+2026-07-29 21:04:04.685 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 21:04:04.687 | INFO | [homo_loca] [78 58]                                                                   
+2026-07-29 21:04:05.319 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:05.677 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:05.679 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 21:04:05.680 | INFO | Click (1136,  205) @ CLICK_SAFE_AREA                                                  
+2026-07-29 21:04:06.015 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:06.377 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:06.718 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:07.065 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:07.426 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:04:07.787 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:04:07.789 | INFO | Click ( 685,  329) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 21:04:08.872 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:04:08.881 | INFO | 0.054s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:04:08.883 | INFO | Edges: /     homo_loca: ( 72,  58)                                                    
+2026-07-29 21:04:08.889 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 21:04:08.890 | INFO | [homo_loca] [72 58]                                                                   
+2026-07-29 21:04:09.885 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:10.229 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:10.230 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 21:04:10.233 | INFO | Click (1163,  269) @ CLICK_SAFE_AREA                                                  
+2026-07-29 21:04:10.571 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:10.923 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:11.277 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:11.627 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:04:11.979 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:04:11.981 | INFO | Click ( 709,  350) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 21:04:13.076 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 21:04:13.085 | INFO | 0.051s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 21:04:13.086 | INFO | Edges: /     homo_loca: ( 72,  58)                                                    
+2026-07-29 21:04:13.093 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 21:04:13.094 | INFO | [homo_loca] [72 58]                                                                   
+2026-07-29 21:04:14.079 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:14.431 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:14.438 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 21:04:14.442 | INFO | Click (1161,  230) @ CLICK_SAFE_AREA                                                  
+2026-07-29 21:04:14.787 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:15.162 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:15.468 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:15.824 | INFO | [Story_options] 0                                                                     
+2026-07-29 21:04:16.184 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:04:16.533 | INFO | [Story_options] 1                                                                     
+2026-07-29 21:04:16.535 | INFO | Function calls:                                                                       
+      threading.py L890 _bootstrap()                                                                                   
+      threading.py L926 _bootstrap_inner()                                                                             
+      threading.py L870 run()                                                                                          
+    threadbased.py L254 run()                                                                                          
+         output.py L801 click_callback()                                                                               
+            app.py L457 <lambda>                                                                                       
+process_manager.py  L51 start()                                                                                        
+        process.py L112 start()                                                                                        
+        context.py L223 _Popen()                                                                                       
+        context.py L277 _Popen()                                                                                       
+     popen_fork.py  L20 __init__()                                                                                     
+     popen_fork.py  L74 _launch()                                                                                      
+        process.py L297 _bootstrap()                                                                                   
+        process.py  L99 run()                                                                                          
+process_manager.py L166 run_process()                                                                                  
+           alas.py L555 loop()                                                                                         
+           alas.py  L69 run()                                                                                          
+           alas.py L303 opsi_explore()                                                                                 
+         os_run.py  L19 opsi_explore()                                                                                 
+        explore.py L106 os_explore()                                                                                   
+        explore.py  L90 _os_explore()                                                                                  
+            map.py L756 run_auto_search()                                                                              
+            map.py L932 map_rescan()                                                                                   
+            map.py L893 map_rescan_once()                                                                              
+            map.py L831 map_rescan_current()                                                                           
+          fleet.py L295 wait_until_walk_stable()                                                                       
+      map_event.py L127 handle_map_event()                                                                             
+   info_handler.py L495 handle_story_skip()                                                                            
+   info_handler.py L445 story_skip()                                                                                   
+        control.py  L37 click()                                                                                        
+         device.py L269 handle_control_check()                                                                         
+         device.py L311 click_record_check()                                                                           
+         device.py  L43 show_function_call()                                                                           
+2026-07-29 21:04:16.547 | WARNING | Too many click between 2 buttons: STORY_OPTION_1_OF_1, CLICK_SAFE_AREA             
+2026-07-29 21:04:16.548 | WARNING | History click: ['STORY_OPTION_1_OF_1', 'AUTO_SEARCH_REWARD', 'C6',                 
+'CLICK_SAFE_AREA', 'STORY_OPTION_4_OF_5', 'CLICK_SAFE_AREA', 'STORY_OPTION_1_OF_1', 'CLICK_SAFE_AREA',                 
+'STORY_OPTION_1_OF_1', 'CLICK_SAFE_AREA', 'STORY_OPTION_1_OF_1', 'CLICK_SAFE_AREA', 'STORY_OPTION_1_OF_1',             
+'CLICK_SAFE_AREA', 'STORY_OPTION_1_OF_1']                                                                              
+2026-07-29 21:04:16.550 | ERROR | GameTooManyClickError: Too many click between 2 buttons: STORY_OPTION_1_OF_1,        
+CLICK_SAFE_AREA                                                                                                        
+2026-07-29 21:04:16.551 | WARNING | Saving error: ./log/error/1785330256551                                            

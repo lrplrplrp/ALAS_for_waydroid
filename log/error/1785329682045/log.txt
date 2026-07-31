@@ -1,0 +1,1621 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                      OPSIEXPLORE                                                      
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════ OS INIT ═══════════════════════════════════════════════════════
+2026-07-29 20:43:50.808 | INFO | OS INIT                                                                               
+2026-07-29 20:43:50.815 | INFO | <<< UI ENSURE >>>                                                                     
+2026-07-29 20:43:50.817 | INFO | UI get current page                                                                   
+2026-07-29 20:43:50.825 | INFO | [UI] page_mission                                                                     
+2026-07-29 20:43:50.827 | INFO | Goto page_os                                                                          
+2026-07-29 20:43:50.829 | INFO | <<< UI GOTO PAGE_OS >>>                                                               
+2026-07-29 20:43:50.835 | INFO | Page switch: page_mission -> page_main                                                
+2026-07-29 20:43:50.837 | INFO | Click (1246,   39) @ GOTO_MAIN                                                        
+2026-07-29 20:43:51.952 | INFO | Page switch: page_main_white -> page_campaign_menu                                    
+2026-07-29 20:43:51.954 | INFO | Click (1215,  510) @ MAIN_GOTO_CAMPAIGN_WHITE                                         
+2026-07-29 20:43:52.569 | INFO | Page switch: page_campaign_menu -> page_os                                            
+2026-07-29 20:43:52.570 | INFO | Click ( 775,  459) @ CAMPAIGN_MENU_GOTO_OS                                            
+2026-07-29 20:43:54.071 | INFO | Page arrive: page_os                                                                  
+2026-07-29 20:43:54.074 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-29 20:43:54.081 | INFO | Get zone name                                                                         
+2026-07-29 20:43:54.112 | INFO | Loading OCR model: ./bin/cnocr_models/cnocr                                           
+2026-07-29 20:43:54.164 | INFO | [MAP_NAME 0.072s] NA海域西南A                                                         
+2026-07-29 20:43:54.166 | INFO | Map name processed: NA海域西南A                                                       
+2026-07-29 20:43:54.169 | INFO | [Zone] [21|NA Ocean SW Sector A]                                                      
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:43:54.172 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:43:54.178 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:43:54.182 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:43:54.185 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:43:54.187 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:43:54.189 | INFO | Handle after auto search finished, solved=False                                       
+2026-07-29 20:43:54.190 | INFO | Current fleet is not afflicted with the low resolve debuff                            
+2026-07-29 20:43:54.192 | INFO | Ash beacon status: light                                                              
+2026-07-29 20:43:54.203 | INFO | [ASH_COLLECT_STATUS 0.010s] 200/200                                                   
+2026-07-29 20:43:54.216 | INFO | [ASH_DAILY_STATUS 0.011s] 0/200                                                       
+2026-07-29 20:43:54.218 | INFO | Ash beacon data reached the holding limit                                             
+2026-07-29 20:43:54.219 | INFO | Run auto search, question=True, rescan=False                                          
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-29 20:43:54.222 | INFO | OS AUTO SEARCH                                                                        
+2026-07-29 20:43:54.232 | INFO | Click (1248,  542) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:43:55.018 | INFO | [Loading] 19%                                                                         
+2026-07-29 20:43:55.020 | INFO | [battle_count] 1                                                                      
+2026-07-29 20:43:55.021 | INFO | Auto search combat loading                                                            
+2026-07-29 20:43:55.023 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:44:00.040 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:44:00.043 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:44:06.038 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:44:11.050 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:44:11.052 | INFO | Combat end.                                                                           
+2026-07-29 20:44:12.809 | INFO | [Loading] 19%                                                                         
+2026-07-29 20:44:12.811 | INFO | [battle_count] 2                                                                      
+2026-07-29 20:44:12.813 | INFO | Auto search combat loading                                                            
+2026-07-29 20:44:12.814 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:44:16.841 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:44:16.844 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:44:21.851 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:44:27.849 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:44:27.853 | INFO | Combat end.                                                                           
+2026-07-29 20:44:29.033 | INFO | [Loading] 13%                                                                         
+2026-07-29 20:44:29.036 | INFO | [battle_count] 3                                                                      
+2026-07-29 20:44:29.039 | INFO | Auto search combat loading                                                            
+2026-07-29 20:44:29.042 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:44:34.068 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:44:34.071 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:44:40.070 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:44:48.072 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:44:48.075 | INFO | Combat end.                                                                           
+2026-07-29 20:45:03.359 | INFO | Click ( 653,  618) @ AUTO_SEARCH_REWARD                                               
+2026-07-29 20:45:04.877 | INFO | OS auto search finished                                                               
+2026-07-29 20:45:04.888 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:45:04.900 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:45:04.906 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:45:04.909 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:45:04.912 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:45:04.917 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:45:04.919 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:45:04.920 | INFO | Handle after auto search finished, solved=False                                       
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-29 20:45:04.922 | INFO | CLEAR QUESTION                                                                        
+2026-07-29 20:45:04.963 | INFO |             -- -- --                                                                  
+2026-07-29 20:45:04.965 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:45:04.967 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:45:04.968 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:45:04.970 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:45:04.971 | INFO | -- -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-29 20:45:04.972 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:45:04.973 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:45:04.974 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:45:04.976 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:45:04.977 | INFO |             -- -- --                                                                  
+2026-07-29 20:45:04.978 | INFO | No question mark above current fleet on this radar                                    
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:45:04.982 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:45:04.984 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:45:04.986 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:45:04.990 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:45:04.992 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:45:04.994 | INFO | Handle after auto search finished, solved=False                                       
+═════════════════════════════════════════════════════ OS EXPLORE ══════════════════════════════════════════════════════
+2026-07-29 20:45:04.997 | INFO | OS EXPLORE                                                                            
+2026-07-29 20:45:04.999 | INFO | Last zone: [31|Southwest Ocean Ridge A], next zone: [21]                              
+2026-07-29 20:45:05.001 | INFO | <<< GLOBE GOTO: [21|NA OCEAN SW SECTOR A] >>>                                         
+2026-07-29 20:45:05.003 | INFO | Already at target zone                                                                
+2026-07-29 20:45:05.005 | INFO | Zone cleared: [21|NA Ocean SW Sector A]                                               
+2026-07-29 20:45:05.013 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 20:45:05.015 | INFO | Save config ./config/alas.json, OpsiExplore.OpsiExplore.LastZone=21                   
+2026-07-29 20:45:05.022 | INFO | <<< GLOBE GOTO: [23|NA OCEAN SW SECTOR C] >>>                                         
+2026-07-29 20:45:05.030 | INFO | Click (1156,  663) @ MAP_GOTO_GLOBE                                                   
+2026-07-29 20:45:07.642 | INFO | Swipe ( 495,  423) -> ( 551,  377)                                                    
+2026-07-29 20:45:09.209 | INFO | Loading OS globe map                                                                  
+2026-07-29 20:45:09.440 | INFO | [homo_storage] ((4, 3), [(445, 180), (879, 180), (376, 497), (963, 497)])             
+2026-07-29 20:45:09.530 | INFO |           globe_center: (753.0, 932.0)                                                
+2026-07-29 20:45:09.531 | INFO | 0.086s      similarity: 0.596                                                         
+2026-07-29 20:45:09.534 | INFO | [Globe_center] 21                                                                     
+2026-07-29 20:45:09.536 | INFO | Globe focus_to: 23                                                                    
+2026-07-29 20:45:09.538 | INFO | Click ( 676,  469) @ ZONE_23                                                          
+2026-07-29 20:45:10.148 | INFO |           globe_center: (919.0, 978.0)                                                
+2026-07-29 20:45:10.149 | INFO | 0.092s      similarity: 0.490                                                         
+2026-07-29 20:45:10.152 | INFO | [Globe_center] 83                                                                     
+2026-07-29 20:45:10.736 | INFO |           globe_center: (919.0, 978.0)                                                
+2026-07-29 20:45:10.738 | INFO | 0.093s      similarity: 0.421                                                         
+2026-07-29 20:45:10.741 | INFO | [Globe_center] 83                                                                     
+2026-07-29 20:45:10.743 | INFO | [Globe_pinned] [23|NA Ocean SW Sector C]                                              
+2026-07-29 20:45:10.747 | INFO | Zone has no type to select, skip                                                      
+2026-07-29 20:45:10.752 | INFO | Click ( 449,  303) @ ZONE_ENTRANCE                                                    
+2026-07-29 20:45:12.146 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-29 20:45:12.151 | INFO | Get zone name                                                                         
+2026-07-29 20:45:12.207 | INFO | [MAP_NAME 0.047s] NA海域西南C                                                         
+2026-07-29 20:45:12.211 | INFO | Map name processed: NA海域西南C                                                       
+2026-07-29 20:45:12.216 | INFO | [Zone] [23|NA Ocean SW Sector C]                                                      
+════════════════════════════════════════════════════ OS EXPLORE 23 ════════════════════════════════════════════════════
+2026-07-29 20:45:12.218 | INFO | OS EXPLORE 23                                                                         
+2026-07-29 20:45:12.220 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:45:12.226 | INFO | It is fleet 1 already                                                                 
+2026-07-29 20:45:12.227 | INFO | Delay other OpSi tasks during OpsiExplore                                             
+2026-07-29 20:45:12.232 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 20:45:12.233 | INFO | Run auto search, question=True, rescan=full                                           
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-29 20:45:12.235 | INFO | OS AUTO SEARCH                                                                        
+2026-07-29 20:45:12.241 | INFO | Click (1254,  542) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:45:15.478 | INFO | Click (1232,  541) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:45:17.550 | INFO | [Loading] 52%                                                                         
+2026-07-29 20:45:17.551 | INFO | [battle_count] 1                                                                      
+2026-07-29 20:45:17.552 | INFO | Auto search combat loading                                                            
+2026-07-29 20:45:17.554 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:45:21.568 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:45:21.571 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:45:27.555 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:45:31.566 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:45:31.570 | INFO | Combat end.                                                                           
+2026-07-29 20:45:35.449 | INFO | [Loading] 18%                                                                         
+2026-07-29 20:45:35.450 | INFO | [battle_count] 2                                                                      
+2026-07-29 20:45:35.451 | INFO | Auto search combat loading                                                            
+2026-07-29 20:45:35.452 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:45:40.458 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:45:40.461 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:45:45.477 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:45:50.466 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:45:50.470 | INFO | Combat end.                                                                           
+2026-07-29 20:45:52.579 | INFO | [Loading] 20%                                                                         
+2026-07-29 20:45:52.580 | INFO | [battle_count] 3                                                                      
+2026-07-29 20:45:52.582 | INFO | Auto search combat loading                                                            
+2026-07-29 20:45:52.583 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:45:57.576 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:45:57.580 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:46:03.577 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:46:08.593 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:46:08.598 | INFO | Combat end.                                                                           
+2026-07-29 20:46:10.105 | INFO | [Loading] 36%                                                                         
+2026-07-29 20:46:10.108 | INFO | [battle_count] 4                                                                      
+2026-07-29 20:46:10.111 | INFO | Auto search combat loading                                                            
+2026-07-29 20:46:10.114 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:46:14.073 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:46:14.078 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:46:19.104 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:46:26.088 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:46:26.091 | INFO | Combat end.                                                                           
+2026-07-29 20:46:30.888 | INFO | [Loading] 13%                                                                         
+2026-07-29 20:46:30.893 | INFO | [battle_count] 5                                                                      
+2026-07-29 20:46:30.895 | INFO | Auto search combat loading                                                            
+2026-07-29 20:46:30.897 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:46:35.914 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:46:35.916 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:46:41.892 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:46:49.926 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:46:49.928 | INFO | Combat end.                                                                           
+2026-07-29 20:47:03.106 | INFO | Click ( 622,  623) @ AUTO_SEARCH_REWARD                                               
+2026-07-29 20:47:04.610 | INFO | OS auto search finished                                                               
+2026-07-29 20:47:04.624 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:47:04.633 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:47:04.636 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:47:04.638 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:47:04.641 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:47:04.645 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:47:04.647 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:47:04.648 | INFO | Handle after auto search finished, solved=False                                       
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-29 20:47:04.650 | INFO | CLEAR QUESTION                                                                        
+2026-07-29 20:47:04.677 | INFO |             -- -- --                                                                  
+2026-07-29 20:47:04.679 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:04.681 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:47:04.685 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:47:04.687 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:47:04.689 | INFO | -- -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-29 20:47:04.690 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:47:04.691 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:47:04.692 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:47:04.693 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:04.695 | INFO |             -- -- --                                                                  
+2026-07-29 20:47:04.696 | INFO | No question mark above current fleet on this radar                                    
+2026-07-29 20:47:04.697 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:47:04.701 | INFO | It is fleet 1 already                                                                 
+───────────────────────────────────────────────── MAP RESCAN CURRENT ──────────────────────────────────────────────────
+2026-07-29 20:47:04.703 | INFO | MAP RESCAN CURRENT                                                                    
+2026-07-29 20:47:04.704 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:47:04.706 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:47:04.707 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:47:04.710 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:47:04.826 | INFO | [homo_storage] ((10, 7), [(110.307, 103.657), (1012.311, 103.657), (-32.959, 600.567),
+(1113.057, 600.567)])                                                                                                  
+2026-07-29 20:47:04.916 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:47:04.925 | INFO | 0.060s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:47:04.927 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 20:47:04.931 | INFO |            center_loca: (2, 3)                                                        
+2026-07-29 20:47:04.933 | INFO | [view.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:47:04.934 | INFO |       camera_corrected: A1 -> C4                                                      
+2026-07-29 20:47:04.935 | INFO |                 Camera: C4                                                            
+2026-07-29 20:47:04.976 | INFO | 0.039s         predict: 58                                                            
+2026-07-29 20:47:04.977 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:04.978 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:04.980 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:47:04.981 | INFO | -- -- FL -- -- -- -- -- ..                                                            
+2026-07-29 20:47:04.982 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:47:04.983 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:47:04.984 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:47:04.985 | INFO | No map event                                                                          
+─────────────────────────────────────────────────── MAP RESCAN FULL ───────────────────────────────────────────────────
+2026-07-29 20:47:04.988 | INFO | MAP RESCAN FULL                                                                       
+2026-07-29 20:47:04.989 | INFO | <<< MAP INIT >>>                                                                      
+2026-07-29 20:47:04.992 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:47:04.993 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:47:04.994 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:47:04.997 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:47:05.160 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:47:05.168 | INFO | 0.055s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:47:05.170 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 20:47:05.175 | INFO |            center_loca: (2, 3)                                                        
+2026-07-29 20:47:05.177 | INFO | [view.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:47:05.178 | INFO |                 Camera: C4                                                            
+2026-07-29 20:47:05.203 | INFO | 0.023s         predict: 58                                                            
+2026-07-29 20:47:05.205 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:05.207 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:05.208 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:47:05.209 | INFO | -- -- FL -- -- -- -- -- ..                                                            
+2026-07-29 20:47:05.210 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:47:05.211 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:47:05.212 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:47:05.215 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:47:05.218 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:47:05.220 | INFO | Ensure edge in sight.                                                                 
+2026-07-29 20:47:05.223 | INFO | <<< MAP RESCAN E2 >>>                                                                 
+2026-07-29 20:47:05.224 | INFO | Focus to: E2                                                                          
+2026-07-29 20:47:05.225 | INFO | Map swipe: (2, -2)                                                                    
+2026-07-29 20:47:05.227 | INFO | Swipe ( 793,  303) -> ( 571,  461)                                                    
+2026-07-29 20:47:05.567 | INFO | [prev.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:47:05.738 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:47:05.747 | INFO | 0.042s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:47:05.749 | INFO | Edges: /     homo_loca: ( 60,  47)                                                    
+2026-07-29 20:47:05.753 | INFO |            center_loca: (4, 1)                                                        
+2026-07-29 20:47:05.754 | INFO | [view.center_offset] [0.45890031 0.58497803]                                          
+2026-07-29 20:47:05.756 | INFO |                 Camera: E2                                                            
+2026-07-29 20:47:05.757 | INFO |                 Camera: E2                                                            
+2026-07-29 20:47:05.781 | INFO | 0.023s         predict: 49                                                            
+2026-07-29 20:47:05.783 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:47:05.784 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:47:05.785 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:47:05.786 | INFO | -- -- FL -- -- -- -- -- -- --                                                         
+2026-07-29 20:47:05.788 | INFO | -- -- -- -- -- -- -- -- -- ..                                                         
+2026-07-29 20:47:05.790 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:47:05.791 | INFO | No map event                                                                          
+2026-07-29 20:47:05.793 | INFO | <<< MAP RESCAN E7 >>>                                                                 
+2026-07-29 20:47:05.794 | INFO | Focus to: G2                                                                          
+2026-07-29 20:47:05.795 | INFO | Map swipe: (2, 0)                                                                     
+2026-07-29 20:47:05.797 | INFO | Swipe ( 777,  412) -> ( 550,  419)                                                    
+2026-07-29 20:47:06.114 | INFO | [prev.center_offset] [0.45890031 0.58497803]                                          
+2026-07-29 20:47:06.293 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:47:06.303 | INFO | 0.054s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:47:06.305 | INFO | Edges:   \   homo_loca: ( 58,  58)                                                    
+2026-07-29 20:47:06.309 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:47:06.311 | INFO |            center_loca: (4, 1)                                                        
+2026-07-29 20:47:06.313 | INFO | [view.center_offset] [0.47318582 0.50640643]                                          
+2026-07-29 20:47:06.314 | INFO |                 Camera: G2                                                            
+2026-07-29 20:47:06.316 | INFO |                 Camera: G2                                                            
+2026-07-29 20:47:06.333 | INFO | 0.017s         predict: 39                                                            
+2026-07-29 20:47:06.335 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:47:06.337 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:47:06.339 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:47:06.340 | INFO | FL -- -- -- -- -- -- --                                                               
+2026-07-29 20:47:06.341 | INFO | .. -- -- -- -- -- -- --                                                               
+2026-07-29 20:47:06.342 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:47:06.344 | INFO | No map event                                                                          
+2026-07-29 20:47:06.345 | INFO | <<< MAP RESCAN E7 >>>                                                                 
+2026-07-29 20:47:06.346 | INFO | Focus to: G7                                                                          
+2026-07-29 20:47:06.347 | INFO | Map swipe: (0, 5)                                                                     
+2026-07-29 20:47:06.349 | INFO | Swipe ( 610,  576) -> ( 607,  182)                                                    
+2026-07-29 20:47:06.767 | INFO | [prev.center_offset] [0.47318582 0.50640643]                                          
+2026-07-29 20:47:06.965 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:47:06.974 | INFO | 0.054s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:47:06.976 | INFO | Edges:   \   homo_loca: ( 56,  67)                                                    
+2026-07-29 20:47:06.981 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:47:06.983 | INFO | [view.center_offset] [0.48747164 0.44212057]                                          
+2026-07-29 20:47:06.984 | INFO |                 Camera: G7                                                            
+2026-07-29 20:47:06.985 | INFO |                 Camera: G7                                                            
+2026-07-29 20:47:07.016 | INFO | 0.029s         predict: 65                                                            
+2026-07-29 20:47:07.018 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:07.020 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:07.021 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:07.023 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:07.024 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:07.025 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:07.026 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:07.027 | INFO | .. .. -- -- -- -- -- -- --                                                            
+2026-07-29 20:47:07.029 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:47:07.030 | INFO | No map event                                                                          
+2026-07-29 20:47:07.032 | INFO | <<< MAP RESCAN E7 >>>                                                                 
+2026-07-29 20:47:07.033 | INFO | Focus to: E7                                                                          
+2026-07-29 20:47:07.034 | INFO | Map swipe: (-2, 0)                                                                    
+2026-07-29 20:47:07.036 | INFO | Swipe ( 462,  337) -> ( 684,  332)                                                    
+2026-07-29 20:47:07.342 | INFO | [prev.center_offset] [0.48747164 0.44212057]                                          
+2026-07-29 20:47:07.523 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:47:07.532 | INFO | 0.053s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:47:07.534 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 20:47:07.543 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:47:07.544 | INFO | [view.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:47:07.546 | INFO |                 Camera: E7                                                            
+2026-07-29 20:47:07.547 | INFO |                 Camera: E7                                                            
+2026-07-29 20:47:07.581 | INFO | 0.033s         predict: 82                                                            
+2026-07-29 20:47:07.583 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:47:07.584 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:47:07.585 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:47:07.586 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:47:07.588 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:47:07.589 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:47:07.590 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:47:07.591 | INFO | .. -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:47:07.593 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:47:07.594 | INFO | No map event                                                                          
+2026-07-29 20:47:07.595 | INFO | Map rescan once end, result=False                                                     
+2026-07-29 20:47:07.596 | INFO | [Solved_map_event] set()                                                              
+2026-07-29 20:47:07.597 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:47:07.601 | INFO | It is fleet 1 already                                                                 
+2026-07-29 20:47:07.611 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 20:47:07.613 | INFO | Save config ./config/alas.json, OpsiExplore.OpsiExplore.LastZone=23                   
+2026-07-29 20:47:07.619 | INFO | Zone cleared: [23|NA Ocean SW Sector C]                                               
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:47:07.622 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:47:07.624 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:47:07.626 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:47:07.631 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:47:07.632 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:47:07.634 | INFO | Handle after auto search finished, solved=False                                       
+2026-07-29 20:47:07.640 | INFO | Pending tasks: ['OpsiExplore', 'Minigame', 'OpsiAshBeacon', 'OpsiDaily', 'OpsiShop',  
+'OpsiVoucher', 'OpsiAbyssal', 'OpsiStronghold', 'OpsiObscure', 'Daily', 'Hard', 'OpsiAshAssist', 'CoalitionSp',        
+'OpsiMeowfficerFarming']                                                                                               
+2026-07-29 20:47:07.642 | INFO | [Task] OpsiExplore (Enable, 2026-07-29 17:14:03)                                      
+2026-07-29 20:47:07.644 | INFO | Continue task `OpsiExplore (Enable, 2026-07-29 17:14:03)`                             
+2026-07-29 20:47:07.645 | INFO | <<< GLOBE GOTO: [83|NA OCEAN W SECTOR C] >>>                                          
+2026-07-29 20:47:07.649 | INFO | Click (1178,  663) @ MAP_GOTO_GLOBE                                                   
+2026-07-29 20:47:10.244 | INFO | Swipe ( 482,  421) -> ( 529,  378)                                                    
+2026-07-29 20:47:11.899 | INFO |           globe_center: (875.0, 1024.0)                                               
+2026-07-29 20:47:11.901 | INFO | 0.088s      similarity: 0.534                                                         
+2026-07-29 20:47:11.902 | INFO | [Globe_center] 25                                                                     
+2026-07-29 20:47:11.904 | INFO | Globe focus_to: 83                                                                    
+2026-07-29 20:47:11.906 | INFO | Click ( 700,  262) @ ZONE_83                                                          
+2026-07-29 20:47:12.502 | INFO |           globe_center: (1069.0, 810.0)                                               
+2026-07-29 20:47:12.504 | INFO | 0.077s      similarity: 0.504                                                         
+2026-07-29 20:47:12.505 | INFO | [Globe_center] 85                                                                     
+2026-07-29 20:47:13.082 | INFO |           globe_center: (1069.0, 812.0)                                               
+2026-07-29 20:47:13.084 | INFO | 0.068s      similarity: 0.429                                                         
+2026-07-29 20:47:13.086 | INFO | [Globe_center] 85                                                                     
+2026-07-29 20:47:13.678 | INFO |           globe_center: (1069.0, 812.0)                                               
+2026-07-29 20:47:13.680 | INFO | 0.076s      similarity: 0.421                                                         
+2026-07-29 20:47:13.681 | INFO | [Globe_center] 85                                                                     
+2026-07-29 20:47:13.683 | INFO | [Globe_pinned] [83|NA Ocean W Sector C]                                               
+2026-07-29 20:47:13.685 | INFO | Zone has no type to select, skip                                                      
+2026-07-29 20:47:13.688 | INFO | Click ( 448,  294) @ ZONE_ENTRANCE                                                    
+2026-07-29 20:47:15.101 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-29 20:47:15.105 | INFO | Get zone name                                                                         
+2026-07-29 20:47:15.184 | INFO | [MAP_NAME 0.067s] NA海域西C                                                           
+2026-07-29 20:47:15.187 | INFO | Map name processed: NA海域西C                                                         
+2026-07-29 20:47:15.189 | INFO | [Zone] [83|NA Ocean W Sector C]                                                       
+════════════════════════════════════════════════════ OS EXPLORE 83 ════════════════════════════════════════════════════
+2026-07-29 20:47:15.192 | INFO | OS EXPLORE 83                                                                         
+2026-07-29 20:47:15.194 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:47:15.198 | INFO | It is fleet 1 already                                                                 
+2026-07-29 20:47:15.199 | INFO | Delay other OpSi tasks during OpsiExplore                                             
+2026-07-29 20:47:15.205 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 20:47:15.207 | INFO | Run auto search, question=True, rescan=full                                           
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-29 20:47:15.209 | INFO | OS AUTO SEARCH                                                                        
+2026-07-29 20:47:15.214 | INFO | Click (1248,  542) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:47:18.430 | INFO | Click (1232,  533) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:47:21.711 | INFO | [Loading] 7%                                                                          
+2026-07-29 20:47:21.713 | INFO | [battle_count] 1                                                                      
+2026-07-29 20:47:21.714 | INFO | Auto search combat loading                                                            
+2026-07-29 20:47:21.716 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:47:26.758 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:47:26.761 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:47:32.717 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:47:36.741 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:47:36.747 | INFO | Combat end.                                                                           
+2026-07-29 20:47:40.927 | INFO | [Loading] 35%                                                                         
+2026-07-29 20:47:40.929 | INFO | [battle_count] 2                                                                      
+2026-07-29 20:47:40.931 | INFO | Auto search combat loading                                                            
+2026-07-29 20:47:40.932 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:47:44.942 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:47:44.944 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:47:50.944 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:47:56.937 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:47:56.941 | INFO | Combat end.                                                                           
+2026-07-29 20:47:57.830 | INFO | [Loading] 26%                                                                         
+2026-07-29 20:47:57.832 | INFO | [battle_count] 3                                                                      
+2026-07-29 20:47:57.833 | INFO | Auto search combat loading                                                            
+2026-07-29 20:47:57.834 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:48:01.850 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:48:01.853 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:48:06.876 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:48:15.875 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:48:15.879 | INFO | Combat end.                                                                           
+2026-07-29 20:48:19.444 | INFO | [Loading] 14%                                                                         
+2026-07-29 20:48:19.447 | INFO | [battle_count] 4                                                                      
+2026-07-29 20:48:19.449 | INFO | Auto search combat loading                                                            
+2026-07-29 20:48:19.450 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:48:24.456 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:48:24.457 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:48:30.452 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:48:35.466 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:48:35.470 | INFO | Combat end.                                                                           
+2026-07-29 20:48:37.842 | INFO | [Loading] 24%                                                                         
+2026-07-29 20:48:37.845 | INFO | [battle_count] 5                                                                      
+2026-07-29 20:48:37.847 | INFO | Auto search combat loading                                                            
+2026-07-29 20:48:37.849 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:48:41.892 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:48:41.894 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:48:47.863 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:48:56.890 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:48:56.892 | INFO | Combat end.                                                                           
+2026-07-29 20:49:05.894 | INFO | Click ( 599,  613) @ AUTO_SEARCH_REWARD                                               
+2026-07-29 20:49:07.385 | INFO | OS auto search finished                                                               
+2026-07-29 20:49:07.395 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:49:07.402 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:49:07.409 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:49:07.415 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:49:07.423 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:49:07.427 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:49:07.429 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:49:07.430 | INFO | Handle after auto search finished, solved=False                                       
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-29 20:49:07.432 | INFO | CLEAR QUESTION                                                                        
+2026-07-29 20:49:07.457 | INFO |             -- -- --                                                                  
+2026-07-29 20:49:07.458 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:07.460 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:49:07.461 | INFO |    -- -- -- -- -- QU -- -- --                                                         
+2026-07-29 20:49:07.463 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:07.464 | INFO | -- -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-29 20:49:07.468 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:07.471 | INFO |    -- -- -- -- -- -- -- -- QU                                                         
+2026-07-29 20:49:07.472 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:49:07.474 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:07.476 | INFO |             -- -- --                                                                  
+2026-07-29 20:49:07.479 | INFO | No question mark above current fleet on this radar                                    
+2026-07-29 20:49:07.481 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:49:07.485 | INFO | It is fleet 1 already                                                                 
+───────────────────────────────────────────────── MAP RESCAN CURRENT ──────────────────────────────────────────────────
+2026-07-29 20:49:07.488 | INFO | MAP RESCAN CURRENT                                                                    
+2026-07-29 20:49:07.490 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:49:07.492 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:49:07.494 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:49:07.497 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:49:07.692 | INFO |            tile_center: 0.953 (good match)                                            
+2026-07-29 20:49:07.708 | INFO | 0.075s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:07.710 | INFO | Edges: /     homo_loca: ( 52,  58)                                                    
+2026-07-29 20:49:07.716 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:07.722 | INFO | [view.center_offset] [0.51604315 0.50640643]                                          
+2026-07-29 20:49:07.724 | INFO |                 Camera: E7                                                            
+2026-07-29 20:49:07.768 | INFO | 0.043s         predict: 82                                                            
+2026-07-29 20:49:07.770 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:07.771 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:07.773 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:07.774 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:07.775 | INFO | -- -- -- -- FL -- -- -- -- -- ..                                                      
+2026-07-29 20:49:07.776 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:07.777 | INFO | -- -- -- -- -- -- -- -- FM -- ..                                                      
+2026-07-29 20:49:07.778 | INFO | .. -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:07.780 | INFO | Found fleet mechanism on I7                                                           
+2026-07-29 20:49:07.782 | INFO | Click (1073,  514) @ I7                                                               
+2026-07-29 20:49:07.835 | INFO | <<< WAIT UNTIL WALK STABLE >>>                                                        
+2026-07-29 20:49:07.837 | INFO | Screenshot interval set to 0.35s                                                      
+2026-07-29 20:49:08.050 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:08.059 | INFO | 0.049s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:08.061 | INFO | Edges: /     homo_loca: ( 52,  58)                                                    
+2026-07-29 20:49:08.067 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:08.069 | INFO | [homo_loca] [52 58]                                                                   
+2026-07-29 20:49:08.385 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:08.396 | INFO | 0.044s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:08.397 | INFO | Edges: /_    homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:08.403 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:08.405 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:08.734 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:08.744 | INFO | 0.050s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:08.745 | INFO | Edges: /_    homo_loca: ( 56,  71)                                                    
+2026-07-29 20:49:08.750 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:08.752 | INFO | [homo_loca] [56 71]                                                                   
+2026-07-29 20:49:09.091 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:09.101 | INFO | 0.044s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:09.103 | INFO | Edges:  _\   homo_loca: ( 55,  58)                                                    
+2026-07-29 20:49:09.107 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:09.109 | INFO | [homo_loca] [55 58]                                                                   
+2026-07-29 20:49:09.447 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:09.456 | INFO | 0.045s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:09.457 | INFO | Edges:  _\   homo_loca: (134,  58)                                                    
+2026-07-29 20:49:09.461 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:09.463 | INFO | [homo_loca] [134  58]                                                                 
+2026-07-29 20:49:09.790 | INFO |            tile_center: 0.939 (good match)                                            
+2026-07-29 20:49:09.800 | INFO | 0.044s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:09.802 | INFO | Edges:  _\   homo_loca: (129,  58)                                                    
+2026-07-29 20:49:09.806 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:09.807 | INFO | [homo_loca] [129  58]                                                                 
+2026-07-29 20:49:10.137 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:10.146 | INFO | 0.053s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:10.148 | INFO | Edges:  _\   homo_loca: ( 10,  58)                                                    
+2026-07-29 20:49:10.151 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:49:10.153 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:10.155 | INFO | [homo_loca] [10 58]                                                                   
+2026-07-29 20:49:10.506 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:10.515 | INFO | 0.048s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:10.517 | INFO | Edges:  _\   homo_loca: ( 54,  58)                                                    
+2026-07-29 20:49:10.521 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:10.522 | INFO | [homo_loca] [54 58]                                                                   
+2026-07-29 20:49:10.857 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:10.867 | INFO | 0.051s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:10.870 | INFO | Edges:  _\   homo_loca: ( 54,  58)                                                    
+2026-07-29 20:49:10.873 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:10.876 | INFO | [homo_loca] [54 58]                                                                   
+2026-07-29 20:49:11.194 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:11.210 | INFO | 0.063s      edge_lines: 2 hori, 1 vert                                                
+2026-07-29 20:49:11.212 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:11.216 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:11.218 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:11.545 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:11.554 | INFO | 0.054s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:11.556 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:11.561 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:11.563 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:11.894 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:11.904 | INFO | 0.057s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:11.906 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:11.911 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:11.913 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:12.244 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:12.253 | INFO | 0.056s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:12.255 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:12.259 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:12.260 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:12.262 | INFO | Walk stabled, result:                                                                 
+2026-07-29 20:49:12.263 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:49:12.264 | INFO | One of the fleet mechanism is solved                                                  
+2026-07-29 20:49:12.265 | INFO | Map rescan once end, result=True                                                      
+2026-07-29 20:49:12.267 | INFO | [Second_fleet] 2                                                                      
+2026-07-29 20:49:12.269 | INFO | <<< FLEET SET TO 2 >>>                                                                
+2026-07-29 20:49:12.272 | INFO | Ensure fleet to be 2                                                                  
+2026-07-29 20:49:12.276 | INFO | Click ( 337,  676) @ FLEET_CHOOSE                                                     
+2026-07-29 20:49:12.505 | INFO | Click ( 252,  545) @ FLEET_BAR_INDEX_2                                                
+2026-07-29 20:49:12.802 | INFO | <<< WAIT UNTIL CAMERA STABLE >>>                                                      
+2026-07-29 20:49:12.859 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:12.871 | INFO | 0.063s      edge_lines: 3 hori, 1 vert                                                
+2026-07-29 20:49:12.872 | INFO | Edges:  _\   homo_loca: ( 78,  54)                                                    
+2026-07-29 20:49:12.876 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:12.877 | INFO | [homo_loca] [78 54]                                                                   
+2026-07-29 20:49:13.110 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:13.122 | INFO | 0.043s      edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:49:13.124 | INFO | Edges:  _    homo_loca: ( 13, 111)                                                    
+2026-07-29 20:49:13.128 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:49:13.130 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:13.132 | INFO | [homo_loca] [ 13 111]                                                                 
+2026-07-29 20:49:13.431 | INFO |            tile_center: 0.925 (good match)                                            
+2026-07-29 20:49:13.443 | INFO | 0.056s      edge_lines: 2 hori, 0 vert                                                
+2026-07-29 20:49:13.444 | INFO | Edges:  _    homo_loca: ( 52,  58)                                                    
+2026-07-29 20:49:13.449 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:13.451 | INFO | [homo_loca] [52 58]                                                                   
+2026-07-29 20:49:13.740 | INFO |            tile_center: 0.925 (good match)                                            
+2026-07-29 20:49:13.753 | INFO | 0.057s      edge_lines: 2 hori, 0 vert                                                
+2026-07-29 20:49:13.755 | INFO | Edges:  _    homo_loca: ( 52,  58)                                                    
+2026-07-29 20:49:13.760 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:13.762 | INFO | [homo_loca] [52 58]                                                                   
+2026-07-29 20:49:14.062 | INFO |            tile_center: 0.925 (good match)                                            
+2026-07-29 20:49:14.073 | INFO | 0.060s      edge_lines: 2 hori, 0 vert                                                
+2026-07-29 20:49:14.076 | INFO | Edges:  _    homo_loca: ( 52,  58)                                                    
+2026-07-29 20:49:14.080 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:14.083 | INFO | [homo_loca] [52 58]                                                                   
+2026-07-29 20:49:14.339 | INFO |            tile_center: 0.925 (good match)                                            
+2026-07-29 20:49:14.351 | INFO | 0.060s      edge_lines: 2 hori, 0 vert                                                
+2026-07-29 20:49:14.352 | INFO | Edges:  _    homo_loca: ( 52,  58)                                                    
+2026-07-29 20:49:14.357 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:14.359 | INFO | [homo_loca] [52 58]                                                                   
+2026-07-29 20:49:14.360 | INFO | Camera stabled                                                                        
+───────────────────────────────────────────────── MAP RESCAN CURRENT ──────────────────────────────────────────────────
+2026-07-29 20:49:14.362 | INFO | MAP RESCAN CURRENT                                                                    
+2026-07-29 20:49:14.364 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:49:14.365 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:49:14.366 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:49:14.369 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:49:14.530 | INFO |            tile_center: 0.925 (good match)                                            
+2026-07-29 20:49:14.541 | INFO | 0.051s      edge_lines: 2 hori, 1 vert                                                
+2026-07-29 20:49:14.543 | INFO | Edges: /_    homo_loca: ( 52,  58)                                                    
+2026-07-29 20:49:14.547 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:14.549 | INFO | [view.center_offset] [0.51604315 0.50640643]                                          
+2026-07-29 20:49:14.550 | INFO |       camera_corrected: E7 -> C10                                                     
+2026-07-29 20:49:14.552 | INFO |                 Camera: C10                                                           
+2026-07-29 20:49:14.572 | INFO | 0.019s         predict: 43                                                            
+2026-07-29 20:49:14.574 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:14.575 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:14.576 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:14.577 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:49:14.578 | INFO | -- -- FL -- -- -- -- -- ..                                                            
+2026-07-29 20:49:14.580 | INFO | No map event                                                                          
+─────────────────────────────────────────────────── MAP RESCAN FULL ───────────────────────────────────────────────────
+2026-07-29 20:49:14.582 | INFO | MAP RESCAN FULL                                                                       
+2026-07-29 20:49:14.583 | INFO | <<< MAP INIT >>>                                                                      
+2026-07-29 20:49:14.585 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:49:14.586 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:49:14.588 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:49:14.590 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:49:14.761 | INFO |            tile_center: 0.925 (good match)                                            
+2026-07-29 20:49:14.770 | INFO | 0.056s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:14.771 | INFO | Edges: /_    homo_loca: ( 52,  58)                                                    
+2026-07-29 20:49:14.777 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:14.779 | INFO | [view.center_offset] [0.51604315 0.50640643]                                          
+2026-07-29 20:49:14.780 | INFO |                 Camera: C10                                                           
+2026-07-29 20:49:14.800 | INFO | 0.019s         predict: 43                                                            
+2026-07-29 20:49:14.802 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:14.803 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:14.804 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:14.805 | INFO | -- -- -- -- -- -- -- -- ..                                                            
+2026-07-29 20:49:14.806 | INFO | -- -- FL -- -- -- -- -- ..                                                            
+2026-07-29 20:49:14.809 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:49:14.811 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:49:14.813 | INFO | Ensure edge in sight.                                                                 
+2026-07-29 20:49:14.815 | INFO | <<< MAP RESCAN E2 >>>                                                                 
+2026-07-29 20:49:14.817 | INFO | Focus to: E7                                                                          
+2026-07-29 20:49:14.818 | INFO | Map swipe: (2, -3)                                                                    
+2026-07-29 20:49:14.819 | INFO | Swipe ( 750,  325) -> ( 529,  562)                                                    
+2026-07-29 20:49:15.193 | INFO | [prev.center_offset] [0.51604315 0.50640643]                                          
+2026-07-29 20:49:15.386 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:15.395 | INFO | 0.062s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:15.397 | INFO | Edges: /     homo_loca: ( 61,  51)                                                    
+2026-07-29 20:49:15.404 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:15.406 | INFO | [view.center_offset] [0.45175743 0.5564065 ]                                          
+2026-07-29 20:49:15.407 | INFO |                 Camera: E7                                                            
+2026-07-29 20:49:15.409 | INFO |                 Camera: E7                                                            
+2026-07-29 20:49:15.444 | INFO | 0.034s         predict: 82                                                            
+2026-07-29 20:49:15.446 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:15.447 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:15.449 | INFO | -- -- -- -- -- FM -- -- -- -- --                                                      
+2026-07-29 20:49:15.450 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:15.451 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:15.452 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:15.454 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:15.455 | INFO | -- -- FL -- -- -- -- -- -- .. ..                                                      
+2026-07-29 20:49:15.457 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:49:15.459 | INFO | Found fleet mechanism on F3                                                           
+2026-07-29 20:49:15.460 | INFO | Click ( 739,  238) @ F3                                                               
+2026-07-29 20:49:15.512 | INFO | <<< WAIT UNTIL WALK STABLE >>>                                                        
+2026-07-29 20:49:15.517 | INFO | Screenshot interval set to 0.35s                                                      
+2026-07-29 20:49:15.747 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:15.757 | INFO | 0.048s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:15.759 | INFO | Edges: /_    homo_loca: ( 83,  31)                                                    
+2026-07-29 20:49:15.764 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:15.766 | INFO | [homo_loca] [83 31]                                                                   
+2026-07-29 20:49:16.081 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:16.090 | INFO | 0.048s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:16.092 | INFO | Edges: /_    homo_loca: ( 53,  70)                                                    
+2026-07-29 20:49:16.096 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:16.098 | INFO | [homo_loca] [53 70]                                                                   
+2026-07-29 20:49:16.445 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:16.455 | INFO | 0.046s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:16.457 | INFO | Edges: /_    homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:16.461 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:16.463 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:16.803 | INFO |            tile_center: 0.939 (good match)                                            
+2026-07-29 20:49:16.811 | INFO | 0.054s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:16.813 | INFO | Edges: /     homo_loca: ( 53,  57)                                                    
+2026-07-29 20:49:16.818 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:16.820 | INFO | [homo_loca] [53 57]                                                                   
+2026-07-29 20:49:17.137 | INFO |            tile_center: 0.970 (good match)                                            
+2026-07-29 20:49:17.145 | INFO | 0.044s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:17.146 | INFO | Edges: /     homo_loca: ( 53, 116)                                                    
+2026-07-29 20:49:17.151 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:17.153 | INFO | [homo_loca] [ 53 116]                                                                 
+2026-07-29 20:49:17.504 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:17.513 | INFO | 0.053s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:17.515 | INFO | Edges: /     homo_loca: (129,  58)                                                    
+2026-07-29 20:49:17.521 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:17.523 | INFO | [homo_loca] [129  58]                                                                 
+2026-07-29 20:49:17.852 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:17.861 | INFO | 0.055s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:17.863 | INFO | Edges: /     homo_loca: (  8,  58)                                                    
+2026-07-29 20:49:17.869 | INFO |            center_loca: (3, 4)                                                        
+2026-07-29 20:49:17.871 | INFO | [homo_loca] [ 8 58]                                                                   
+2026-07-29 20:49:18.214 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:18.223 | INFO | 0.054s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:18.225 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:18.231 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:18.233 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:18.523 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:18.532 | INFO | 0.041s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:18.534 | INFO | Edges:   \   homo_loca: ( 82,  58)                                                    
+2026-07-29 20:49:18.540 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:18.541 | INFO | [homo_loca] [82 58]                                                                   
+2026-07-29 20:49:18.895 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:18.904 | INFO | 0.059s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:18.906 | INFO | Edges:   \   homo_loca: ( 53,  25)                                                    
+2026-07-29 20:49:18.911 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:18.913 | INFO | [homo_loca] [53 25]                                                                   
+2026-07-29 20:49:19.212 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:19.222 | INFO | 0.051s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:19.224 | INFO | Edges:   \   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:19.229 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:19.230 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:19.592 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:19.603 | INFO | 0.054s  _   edge_lines: 3 hori, 1 vert                                                
+2026-07-29 20:49:19.605 | INFO | Edges:   \   homo_loca: ( 40,  58)                                                    
+2026-07-29 20:49:19.610 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:19.612 | INFO | [homo_loca] [40 58]                                                                   
+2026-07-29 20:49:19.954 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:19.966 | INFO | 0.056s  _   edge_lines: 3 hori, 1 vert                                                
+2026-07-29 20:49:19.968 | INFO | Edges:   \   homo_loca: ( 55,  58)                                                    
+2026-07-29 20:49:19.974 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:19.976 | INFO | [homo_loca] [55 58]                                                                   
+2026-07-29 20:49:20.286 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:20.297 | INFO | 0.052s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:20.298 | INFO | Edges:   \   homo_loca: ( 61,  56)                                                    
+2026-07-29 20:49:20.304 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:20.305 | INFO | [homo_loca] [61 56]                                                                   
+2026-07-29 20:49:20.643 | INFO |            tile_center: 0.920 (good match)                                            
+2026-07-29 20:49:20.653 | INFO | 0.056s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:20.655 | INFO | Edges: /     homo_loca: (108,  79)                                                    
+2026-07-29 20:49:20.659 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:20.661 | INFO | [homo_loca] [108  79]                                                                 
+2026-07-29 20:49:21.002 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:21.013 | INFO | 0.051s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:21.014 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:21.019 | INFO |            center_loca: (1, 4)                                                        
+2026-07-29 20:49:21.021 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:21.324 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:21.334 | INFO | 0.041s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:21.335 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:21.340 | INFO |            center_loca: (1, 4)                                                        
+2026-07-29 20:49:21.342 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:21.709 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:21.719 | INFO | 0.049s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:21.721 | INFO | Edges: /     homo_loca: ( 19, 139)                                                    
+2026-07-29 20:49:21.726 | INFO |            center_loca: (3, 3)                                                        
+2026-07-29 20:49:21.728 | INFO | [homo_loca] [ 19 139]                                                                 
+2026-07-29 20:49:22.044 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:22.057 | INFO | 0.054s  _   edge_lines: 3 hori, 1 vert                                                
+2026-07-29 20:49:22.059 | INFO | Edges:   \   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:22.065 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:22.067 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:22.396 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:22.408 | INFO | 0.053s  _   edge_lines: 3 hori, 1 vert                                                
+2026-07-29 20:49:22.410 | INFO | Edges:   \   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:22.415 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:22.417 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:22.756 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:22.766 | INFO | 0.055s  _   edge_lines: 2 hori, 1 vert                                                
+2026-07-29 20:49:22.768 | INFO | Edges:   \   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:22.773 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:22.775 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:23.097 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:23.107 | INFO | 0.055s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:23.109 | INFO | Edges:   \   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:23.114 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:23.116 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:23.451 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:23.460 | INFO | 0.051s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:23.462 | INFO | Edges:   \   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:23.468 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:23.470 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:23.813 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:23.823 | INFO | 0.057s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:23.825 | INFO | Edges:   \   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:23.831 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:23.832 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:23.834 | INFO | Walk stabled, result:                                                                 
+2026-07-29 20:49:23.835 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:49:23.836 | INFO | All fleet mechanism are solved                                                        
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-29 20:49:23.838 | INFO | OS AUTO SEARCH                                                                        
+2026-07-29 20:49:23.843 | INFO | Click (1240,  543) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:49:26.484 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:49:26.761 | INFO | [Story_options] 2                                                                     
+2026-07-29 20:49:26.764 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:49:26.768 | INFO | Click (1169,  253) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:49:27.048 | INFO | [Story_options] 3                                                                     
+2026-07-29 20:49:27.353 | INFO | [Story_options] 3                                                                     
+2026-07-29 20:49:27.355 | INFO | Click ( 591,  325) @ STORY_OPTION_2_OF_3                                              
+2026-07-29 20:49:31.539 | INFO | Click ( 664,  626) @ AUTO_SEARCH_REWARD                                               
+2026-07-29 20:49:33.050 | INFO | OS auto search finished                                                               
+2026-07-29 20:49:33.051 | INFO | Map rescan once end, result=True                                                      
+2026-07-29 20:49:33.054 | INFO | [Second_fleet] 1                                                                      
+2026-07-29 20:49:33.055 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:49:33.059 | INFO | Ensure fleet to be 1                                                                  
+2026-07-29 20:49:33.063 | INFO | Click ( 311,  687) @ FLEET_CHOOSE                                                     
+2026-07-29 20:49:33.348 | INFO | Click ( 210,  587) @ FLEET_BAR_INDEX_1                                                
+2026-07-29 20:49:33.663 | INFO | <<< WAIT UNTIL CAMERA STABLE >>>                                                      
+2026-07-29 20:49:33.714 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:33.722 | INFO | 0.053s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:33.724 | INFO | Edges: /     homo_loca: (124,  29)                                                    
+2026-07-29 20:49:33.729 | INFO |            center_loca: (2, 4)                                                        
+2026-07-29 20:49:33.731 | INFO | [homo_loca] [124  29]                                                                 
+2026-07-29 20:49:33.996 | INFO |            tile_center: 0.970 (good match)                                            
+2026-07-29 20:49:34.007 | INFO | 0.064s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:34.009 | INFO | Edges:  _\   homo_loca: ( 18,  83)                                                    
+2026-07-29 20:49:34.014 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:49:34.016 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:34.017 | INFO | [homo_loca] [18 83]                                                                   
+2026-07-29 20:49:34.304 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:34.313 | INFO | 0.058s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:34.316 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:34.321 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:34.323 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:34.598 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:34.608 | INFO | 0.052s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:34.609 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:34.614 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:34.616 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:34.903 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:34.912 | INFO | 0.051s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:34.915 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:34.919 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:34.921 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:35.158 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:35.169 | INFO | 0.054s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:35.170 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:35.175 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:35.177 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:49:35.179 | INFO | Camera stabled                                                                        
+───────────────────────────────────────────────── MAP RESCAN CURRENT ──────────────────────────────────────────────────
+2026-07-29 20:49:35.182 | INFO | MAP RESCAN CURRENT                                                                    
+2026-07-29 20:49:35.184 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:49:35.185 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:49:35.188 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:49:35.192 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:49:35.355 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:35.364 | INFO | 0.048s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:35.366 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:35.370 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:35.371 | INFO | [view.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:49:35.373 | INFO |       camera_corrected: E7 -> I9                                                      
+2026-07-29 20:49:35.374 | INFO |                 Camera: I9                                                            
+2026-07-29 20:49:35.390 | INFO | 0.015s         predict: 38                                                            
+2026-07-29 20:49:35.392 | INFO | -- -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.393 | INFO | -- -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.395 | INFO | .. -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.396 | INFO | .. -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.397 | INFO | .. -- -- -- -- FL --                                                                  
+2026-07-29 20:49:35.398 | INFO | .. -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.400 | INFO | No map event                                                                          
+─────────────────────────────────────────────────── MAP RESCAN FULL ───────────────────────────────────────────────────
+2026-07-29 20:49:35.402 | INFO | MAP RESCAN FULL                                                                       
+2026-07-29 20:49:35.403 | INFO | <<< MAP INIT >>>                                                                      
+2026-07-29 20:49:35.405 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:49:35.406 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:49:35.408 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:49:35.410 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:49:35.600 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:49:35.609 | INFO | 0.061s      edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:35.610 | INFO | Edges:  _\   homo_loca: ( 53,  58)                                                    
+2026-07-29 20:49:35.614 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:35.615 | INFO | [view.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:49:35.617 | INFO |                 Camera: I9                                                            
+2026-07-29 20:49:35.638 | INFO | 0.020s         predict: 38                                                            
+2026-07-29 20:49:35.640 | INFO | -- -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.641 | INFO | -- -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.643 | INFO | .. -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.644 | INFO | .. -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.646 | INFO | .. -- -- -- -- FL --                                                                  
+2026-07-29 20:49:35.647 | INFO | .. -- -- -- -- -- --                                                                  
+2026-07-29 20:49:35.649 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:49:35.651 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:49:35.654 | INFO | Ensure edge in sight.                                                                 
+2026-07-29 20:49:35.655 | INFO | <<< MAP RESCAN E2 >>>                                                                 
+2026-07-29 20:49:35.657 | INFO | Focus to: G7                                                                          
+2026-07-29 20:49:35.658 | INFO | Map swipe: (-2, -2)                                                                   
+2026-07-29 20:49:35.660 | INFO | Swipe ( 533,  373) -> ( 757,  531)                                                    
+2026-07-29 20:49:36.012 | INFO | [prev.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:49:36.198 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:49:36.208 | INFO | 0.056s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:36.210 | INFO | Edges:   \   homo_loca: ( 52,  55)                                                    
+2026-07-29 20:49:36.216 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:49:36.218 | INFO | [view.center_offset] [0.51604319 0.52783512]                                          
+2026-07-29 20:49:36.220 | INFO |                 Camera: G7                                                            
+2026-07-29 20:49:36.221 | INFO |                 Camera: G7                                                            
+2026-07-29 20:49:36.249 | INFO | 0.027s         predict: 65                                                            
+2026-07-29 20:49:36.251 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:36.252 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:36.254 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:36.255 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:36.256 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:36.258 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:36.259 | INFO | .. -- -- -- -- -- -- FL --                                                            
+2026-07-29 20:49:36.260 | INFO | .. .. -- -- -- -- -- -- --                                                            
+2026-07-29 20:49:36.261 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:49:36.263 | INFO | No map event                                                                          
+2026-07-29 20:49:36.264 | INFO | <<< MAP RESCAN E7 >>>                                                                 
+2026-07-29 20:49:36.265 | INFO | Focus to: E7                                                                          
+2026-07-29 20:49:36.267 | INFO | Map swipe: (-2, 0)                                                                    
+2026-07-29 20:49:36.269 | INFO | Swipe ( 441,  458) -> ( 665,  460)                                                    
+2026-07-29 20:49:36.597 | INFO | [prev.center_offset] [0.51604319 0.52783512]                                          
+2026-07-29 20:49:36.772 | INFO |            tile_center: 0.937 (good match)                                            
+2026-07-29 20:49:36.782 | INFO | 0.053s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:49:36.783 | INFO | Edges: /     homo_loca: ( 53,  57)                                                    
+2026-07-29 20:49:36.789 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:49:36.791 | INFO | [view.center_offset] [0.50890024 0.51354937]                                          
+2026-07-29 20:49:36.793 | INFO |                 Camera: E7                                                            
+2026-07-29 20:49:36.794 | INFO |                 Camera: E7                                                            
+2026-07-29 20:49:36.831 | INFO | 0.036s         predict: 82                                                            
+2026-07-29 20:49:36.833 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:36.834 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:36.836 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:49:36.837 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:36.838 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:36.840 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:36.841 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:36.842 | INFO | .. -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:49:36.844 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:49:36.845 | INFO | No map event                                                                          
+2026-07-29 20:49:36.847 | INFO | <<< MAP RESCAN G2 >>>                                                                 
+2026-07-29 20:49:36.849 | INFO | Focus to: E2                                                                          
+2026-07-29 20:49:36.852 | INFO | Map swipe: (0, -5)                                                                    
+2026-07-29 20:49:36.856 | INFO | Swipe ( 569,  157) -> ( 570,  553)                                                    
+2026-07-29 20:49:37.278 | INFO | [prev.center_offset] [0.50890024 0.51354937]                                          
+2026-07-29 20:49:37.472 | INFO |            tile_center: 0.968 (good match)                                            
+2026-07-29 20:49:37.481 | INFO | 0.051s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:37.483 | INFO | Edges: /     homo_loca: ( 54,  45)                                                    
+2026-07-29 20:49:37.487 | INFO |            center_loca: (4, 1)                                                        
+2026-07-29 20:49:37.489 | INFO | [view.center_offset] [0.50175751 0.59926364]                                          
+2026-07-29 20:49:37.490 | INFO |                 Camera: E2                                                            
+2026-07-29 20:49:37.491 | INFO |                 Camera: E2                                                            
+2026-07-29 20:49:37.512 | INFO | 0.019s         predict: 49                                                            
+2026-07-29 20:49:37.513 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:49:37.515 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:49:37.516 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:49:37.517 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:49:37.518 | INFO | .. -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:49:37.520 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:49:37.521 | INFO | No map event                                                                          
+2026-07-29 20:49:37.523 | INFO | <<< MAP RESCAN G2 >>>                                                                 
+2026-07-29 20:49:37.524 | INFO | Focus to: G2                                                                          
+2026-07-29 20:49:37.525 | INFO | Map swipe: (2, 0)                                                                     
+2026-07-29 20:49:37.527 | INFO | Swipe ( 789,  306) -> ( 567,  314)                                                    
+2026-07-29 20:49:37.839 | INFO | [prev.center_offset] [0.50175751 0.59926364]                                          
+2026-07-29 20:49:38.036 | INFO |            tile_center: 0.937 (good match)                                            
+2026-07-29 20:49:38.044 | INFO | 0.057s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:49:38.046 | INFO | Edges:   \   homo_loca: ( 56,  57)                                                    
+2026-07-29 20:49:38.049 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:49:38.051 | INFO |            center_loca: (4, 1)                                                        
+2026-07-29 20:49:38.053 | INFO | [view.center_offset] [0.48747177 0.51354922]                                          
+2026-07-29 20:49:38.054 | INFO |                 Camera: G2                                                            
+2026-07-29 20:49:38.056 | INFO |                 Camera: G2                                                            
+2026-07-29 20:49:38.072 | INFO | 0.016s         predict: 39                                                            
+2026-07-29 20:49:38.074 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:49:38.075 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:49:38.077 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:49:38.078 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:49:38.079 | INFO | .. -- -- -- -- -- -- --                                                               
+2026-07-29 20:49:38.080 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:49:38.082 | INFO | No map event                                                                          
+2026-07-29 20:49:38.083 | INFO | Map rescan once end, result=False                                                     
+2026-07-29 20:49:38.084 | INFO | [Solved_map_event] {'is_fleet_mechanism'}                                             
+2026-07-29 20:49:38.085 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:49:38.089 | INFO | It is fleet 1 already                                                                 
+2026-07-29 20:49:38.100 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 20:49:38.101 | INFO | Save config ./config/alas.json, OpsiExplore.OpsiExplore.LastZone=83                   
+2026-07-29 20:49:38.106 | INFO | Zone cleared: [83|NA Ocean W Sector C]                                                
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:49:38.109 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:49:38.111 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:49:38.114 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:49:38.116 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:49:38.118 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:49:38.119 | INFO | Handle after auto search finished, solved=False                                       
+2026-07-29 20:49:38.125 | INFO | Pending tasks: ['OpsiExplore', 'Minigame', 'OpsiAshBeacon', 'OpsiDaily', 'OpsiShop',  
+'OpsiVoucher', 'OpsiAbyssal', 'OpsiStronghold', 'OpsiObscure', 'Daily', 'Hard', 'OpsiAshAssist', 'CoalitionSp',        
+'OpsiMeowfficerFarming']                                                                                               
+2026-07-29 20:49:38.127 | INFO | [Task] OpsiExplore (Enable, 2026-07-29 17:14:03)                                      
+2026-07-29 20:49:38.129 | INFO | Continue task `OpsiExplore (Enable, 2026-07-29 17:14:03)`                             
+2026-07-29 20:49:38.130 | INFO | <<< GLOBE GOTO: [43|WEST CONTINENTAL SHELF C] >>>                                     
+2026-07-29 20:49:38.134 | INFO | Click (1168,  669) @ MAP_GOTO_GLOBE                                                   
+2026-07-29 20:49:40.756 | INFO | Swipe ( 479,  434) -> ( 523,  380)                                                    
+2026-07-29 20:49:42.392 | INFO |           globe_center: (1029.0, 870.0)                                               
+2026-07-29 20:49:42.394 | INFO | 0.074s      similarity: 0.588                                                         
+2026-07-29 20:49:42.395 | INFO | [Globe_center] 85                                                                     
+2026-07-29 20:49:42.396 | INFO | Globe focus_to: 43                                                                    
+2026-07-29 20:49:42.399 | INFO | Click ( 525,  249) @ ZONE_43                                                          
+2026-07-29 20:49:43.012 | INFO |           globe_center: (1019.0, 640.0)                                               
+2026-07-29 20:49:43.014 | INFO | 0.080s      similarity: 0.594                                                         
+2026-07-29 20:49:43.015 | INFO | [Globe_center] 81                                                                     
+2026-07-29 20:49:43.610 | INFO |           globe_center: (1019.0, 640.0)                                               
+2026-07-29 20:49:43.612 | INFO | 0.073s      similarity: 0.507                                                         
+2026-07-29 20:49:43.614 | INFO | [Globe_center] 81                                                                     
+2026-07-29 20:49:43.616 | INFO | [Globe_pinned] [43|West Continental Shelf C]                                          
+2026-07-29 20:49:43.619 | INFO | Zone has no type to select, skip                                                      
+2026-07-29 20:49:43.622 | INFO | Click ( 437,  302) @ ZONE_ENTRANCE                                                    
+2026-07-29 20:49:44.991 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-29 20:49:44.994 | INFO | Get zone name                                                                         
+2026-07-29 20:49:45.030 | INFO | [MAP_NAME 0.027s] 西大陆架C                                                           
+2026-07-29 20:49:45.043 | INFO | Map name processed: 西大陆架C                                                         
+2026-07-29 20:49:45.044 | INFO | [Zone] [43|West Continental Shelf C]                                                  
+════════════════════════════════════════════════════ OS EXPLORE 43 ════════════════════════════════════════════════════
+2026-07-29 20:49:45.047 | INFO | OS EXPLORE 43                                                                         
+2026-07-29 20:49:45.048 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:49:45.052 | INFO | It is fleet 1 already                                                                 
+2026-07-29 20:49:45.053 | INFO | Delay other OpSi tasks during OpsiExplore                                             
+2026-07-29 20:49:45.058 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 20:49:45.060 | INFO | Run auto search, question=True, rescan=full                                           
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-29 20:49:45.062 | INFO | OS AUTO SEARCH                                                                        
+2026-07-29 20:49:45.068 | INFO | Click (1256,  543) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:49:48.324 | INFO | Click (1241,  539) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:49:50.714 | INFO | [Loading] 26%                                                                         
+2026-07-29 20:49:50.717 | INFO | [battle_count] 1                                                                      
+2026-07-29 20:49:50.721 | INFO | Auto search combat loading                                                            
+2026-07-29 20:49:50.722 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:49:55.733 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:49:55.737 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:50:01.725 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:50:07.742 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:50:07.748 | INFO | Combat end.                                                                           
+2026-07-29 20:50:09.215 | INFO | [Loading] 9%                                                                          
+2026-07-29 20:50:09.218 | INFO | [battle_count] 2                                                                      
+2026-07-29 20:50:09.220 | INFO | Auto search combat loading                                                            
+2026-07-29 20:50:09.221 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:50:14.219 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:50:14.221 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:50:19.238 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:50:25.234 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:50:25.235 | INFO | Combat end.                                                                           
+2026-07-29 20:50:25.836 | INFO | [Loading] 19%                                                                         
+2026-07-29 20:50:25.838 | INFO | [battle_count] 3                                                                      
+2026-07-29 20:50:25.839 | INFO | Auto search combat loading                                                            
+2026-07-29 20:50:25.840 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:50:29.850 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:50:29.852 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:50:35.857 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:50:40.842 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:50:40.844 | INFO | Combat end.                                                                           
+2026-07-29 20:50:44.470 | INFO | [Loading] 16%                                                                         
+2026-07-29 20:50:44.472 | INFO | [battle_count] 4                                                                      
+2026-07-29 20:50:44.474 | INFO | Auto search combat loading                                                            
+2026-07-29 20:50:44.475 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:50:49.469 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:50:49.471 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:50:55.435 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:50:59.481 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:50:59.483 | INFO | Combat end.                                                                           
+2026-07-29 20:51:07.545 | INFO | [Loading] 13%                                                                         
+2026-07-29 20:51:07.546 | INFO | [battle_count] 5                                                                      
+2026-07-29 20:51:07.548 | INFO | Auto search combat loading                                                            
+2026-07-29 20:51:07.549 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:51:12.581 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:51:12.583 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:51:18.581 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:51:28.612 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:51:28.617 | INFO | Combat end.                                                                           
+2026-07-29 20:51:32.206 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:51:32.490 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:51:32.492 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:51:32.494 | INFO | Click (1145,  220) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:51:32.808 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:51:33.085 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:51:33.402 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:51:33.404 | INFO | Click ( 669,  337) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 20:51:36.985 | INFO | [Loading] 18%                                                                         
+2026-07-29 20:51:36.987 | INFO | [battle_count] 6                                                                      
+2026-07-29 20:51:36.990 | INFO | Auto search combat loading                                                            
+2026-07-29 20:51:36.994 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:51:42.000 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:51:42.005 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:51:47.025 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:51:58.067 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:51:58.069 | INFO | Combat end.                                                                           
+2026-07-29 20:52:01.898 | INFO | Click (1230,  543) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:52:04.896 | INFO | Click ( 648,  624) @ AUTO_SEARCH_REWARD                                               
+2026-07-29 20:52:06.410 | INFO | OS auto search finished                                                               
+2026-07-29 20:52:06.419 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:52:06.424 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:52:06.427 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:52:06.429 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:52:06.431 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:52:06.434 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:52:06.437 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:52:06.439 | INFO | Handle after auto search finished, solved=False                                       
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-29 20:52:06.441 | INFO | CLEAR QUESTION                                                                        
+2026-07-29 20:52:06.466 | INFO |             -- -- --                                                                  
+2026-07-29 20:52:06.467 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:06.468 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:52:06.470 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:52:06.471 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:06.472 | INFO | -- -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-29 20:52:06.473 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:06.474 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:52:06.476 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:52:06.477 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:06.478 | INFO |             -- -- --                                                                  
+2026-07-29 20:52:06.479 | INFO | No question mark above current fleet on this radar                                    
+2026-07-29 20:52:06.481 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:52:06.484 | INFO | It is fleet 1 already                                                                 
+───────────────────────────────────────────────── MAP RESCAN CURRENT ──────────────────────────────────────────────────
+2026-07-29 20:52:06.486 | INFO | MAP RESCAN CURRENT                                                                    
+2026-07-29 20:52:06.488 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:52:06.489 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:52:06.491 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:52:06.493 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:52:06.689 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:52:06.700 | INFO | 0.065s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:52:06.703 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 20:52:06.711 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:52:06.712 | INFO | [view.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:52:06.714 | INFO |       camera_corrected: G2 -> E5                                                      
+2026-07-29 20:52:06.715 | INFO |                 Camera: E5                                                            
+2026-07-29 20:52:06.754 | INFO | 0.037s         predict: 82                                                            
+2026-07-29 20:52:06.756 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:06.758 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:06.759 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:06.760 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:06.761 | INFO | -- -- -- -- FL -- -- -- -- -- ..                                                      
+2026-07-29 20:52:06.763 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:06.764 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:06.765 | INFO | .. -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:06.766 | INFO | No map event                                                                          
+─────────────────────────────────────────────────── MAP RESCAN FULL ───────────────────────────────────────────────────
+2026-07-29 20:52:06.770 | INFO | MAP RESCAN FULL                                                                       
+2026-07-29 20:52:06.772 | INFO | <<< MAP INIT >>>                                                                      
+2026-07-29 20:52:06.774 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:52:06.775 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:52:06.776 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:52:06.779 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:52:06.962 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:52:06.973 | INFO | 0.063s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:52:06.974 | INFO | Edges: /     homo_loca: ( 53,  58)                                                    
+2026-07-29 20:52:06.980 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:52:06.982 | INFO | [view.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:52:06.984 | INFO |                 Camera: E5                                                            
+2026-07-29 20:52:07.021 | INFO | 0.036s         predict: 82                                                            
+2026-07-29 20:52:07.023 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:07.024 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:07.026 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:07.027 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.028 | INFO | -- -- -- -- FL -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.029 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.030 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.032 | INFO | .. -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.034 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:52:07.037 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:52:07.039 | INFO | Ensure edge in sight.                                                                 
+2026-07-29 20:52:07.041 | INFO | <<< MAP RESCAN E2 >>>                                                                 
+2026-07-29 20:52:07.042 | INFO | Focus to: E7                                                                          
+2026-07-29 20:52:07.043 | INFO | Map swipe: (0, 2)                                                                     
+2026-07-29 20:52:07.045 | INFO | Swipe ( 680,  471) -> ( 681,  314)                                                    
+2026-07-29 20:52:07.322 | INFO | [prev.center_offset] [0.50890036 0.50640643]                                          
+2026-07-29 20:52:07.518 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:52:07.527 | INFO | 0.054s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:52:07.529 | INFO | Edges: /     homo_loca: ( 55,  56)                                                    
+2026-07-29 20:52:07.535 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:52:07.537 | INFO | [view.center_offset] [0.49461459 0.52069219]                                          
+2026-07-29 20:52:07.538 | INFO |                 Camera: E7                                                            
+2026-07-29 20:52:07.539 | INFO |                 Camera: E7                                                            
+2026-07-29 20:52:07.573 | INFO | 0.033s         predict: 82                                                            
+2026-07-29 20:52:07.575 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:07.576 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:52:07.577 | INFO | -- -- -- -- FL -- -- -- -- -- --                                                      
+2026-07-29 20:52:07.579 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.580 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.581 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.583 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.585 | INFO | .. -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:52:07.587 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:52:07.588 | INFO | No map event                                                                          
+2026-07-29 20:52:07.589 | INFO | <<< MAP RESCAN E2 >>>                                                                 
+2026-07-29 20:52:07.590 | INFO | Focus to: G7                                                                          
+2026-07-29 20:52:07.591 | INFO | Map swipe: (2, 0)                                                                     
+2026-07-29 20:52:07.593 | INFO | Swipe ( 611,  270) -> ( 388,  272)                                                    
+2026-07-29 20:52:07.908 | INFO | [prev.center_offset] [0.49461459 0.52069219]                                          
+2026-07-29 20:52:08.077 | INFO |            tile_center: 0.952 (good match)                                            
+2026-07-29 20:52:08.086 | INFO | 0.053s      edge_lines: 0 hori, 1 vert                                                
+2026-07-29 20:52:08.088 | INFO | Edges:   \   homo_loca: ( 55,  60)                                                    
+2026-07-29 20:52:08.093 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:52:08.094 | INFO | [view.center_offset] [0.49461453 0.49212078]                                          
+2026-07-29 20:52:08.096 | INFO |                 Camera: G7                                                            
+2026-07-29 20:52:08.097 | INFO |                 Camera: G7                                                            
+2026-07-29 20:52:08.124 | INFO | 0.025s         predict: 65                                                            
+2026-07-29 20:52:08.125 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:08.126 | INFO | -- -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:08.128 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:08.129 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:08.131 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:08.132 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:08.133 | INFO | .. -- -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:08.134 | INFO | .. .. -- -- -- -- -- -- --                                                            
+2026-07-29 20:52:08.135 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:52:08.137 | INFO | No map event                                                                          
+2026-07-29 20:52:08.138 | INFO | <<< MAP RESCAN E2 >>>                                                                 
+2026-07-29 20:52:08.139 | INFO | Focus to: G2                                                                          
+2026-07-29 20:52:08.141 | INFO | Map swipe: (0, -5)                                                                    
+2026-07-29 20:52:08.142 | INFO | Swipe ( 593,  172) -> ( 592,  567)                                                    
+2026-07-29 20:52:08.561 | INFO | [prev.center_offset] [0.49461453 0.49212078]                                          
+2026-07-29 20:52:08.749 | INFO |            tile_center: 0.920 (good match)                                            
+2026-07-29 20:52:08.760 | INFO | 0.058s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:52:08.762 | INFO | Edges:   \   homo_loca: ( 52,  44)                                                    
+2026-07-29 20:52:08.765 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:52:08.767 | INFO |            center_loca: (4, 1)                                                        
+2026-07-29 20:52:08.768 | INFO | [view.center_offset] [0.51604318 0.60640615]                                          
+2026-07-29 20:52:08.770 | INFO |                 Camera: G2                                                            
+2026-07-29 20:52:08.771 | INFO |                 Camera: G2                                                            
+2026-07-29 20:52:08.788 | INFO | 0.016s         predict: 39                                                            
+2026-07-29 20:52:08.790 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:52:08.791 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:52:08.793 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:52:08.794 | INFO | -- -- -- -- -- -- -- --                                                               
+2026-07-29 20:52:08.795 | INFO | .. -- FL -- -- -- -- --                                                               
+2026-07-29 20:52:08.796 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:52:08.798 | INFO | No map event                                                                          
+2026-07-29 20:52:08.799 | INFO | <<< MAP RESCAN E2 >>>                                                                 
+2026-07-29 20:52:08.801 | INFO | Focus to: E2                                                                          
+2026-07-29 20:52:08.802 | INFO | Map swipe: (-2, 0)                                                                    
+2026-07-29 20:52:08.803 | INFO | Swipe ( 349,  250) -> ( 573,  258)                                                    
+2026-07-29 20:52:09.120 | INFO | [prev.center_offset] [0.51604318 0.60640615]                                          
+2026-07-29 20:52:09.308 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:52:09.319 | INFO | 0.060s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:52:09.321 | INFO | Edges: /     homo_loca: ( 54,  58)                                                    
+2026-07-29 20:52:09.325 | INFO |            center_loca: (4, 1)                                                        
+2026-07-29 20:52:09.327 | INFO | [view.center_offset] [0.50175757 0.50640643]                                          
+2026-07-29 20:52:09.328 | INFO |                 Camera: E2                                                            
+2026-07-29 20:52:09.330 | INFO |                 Camera: E2                                                            
+2026-07-29 20:52:09.351 | INFO | 0.020s         predict: 49                                                            
+2026-07-29 20:52:09.353 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:52:09.355 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:52:09.356 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:52:09.358 | INFO | -- -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:52:09.359 | INFO | .. -- -- -- FL -- -- -- -- --                                                         
+2026-07-29 20:52:09.360 | INFO | Map swipe: (0, 0)                                                                     
+2026-07-29 20:52:09.362 | INFO | No map event                                                                          
+2026-07-29 20:52:09.363 | INFO | Map rescan once end, result=False                                                     
+2026-07-29 20:52:09.364 | INFO | [Solved_map_event] set()                                                              
+2026-07-29 20:52:09.365 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:52:09.369 | INFO | It is fleet 1 already                                                                 
+2026-07-29 20:52:09.375 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 20:52:09.376 | INFO | Save config ./config/alas.json, OpsiExplore.OpsiExplore.LastZone=43                   
+2026-07-29 20:52:09.382 | INFO | Zone cleared: [43|West Continental Shelf C]                                           
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:52:09.385 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:52:09.387 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:52:09.389 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:52:09.392 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:52:09.393 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:52:09.394 | INFO | Handle after auto search finished, solved=False                                       
+2026-07-29 20:52:09.402 | INFO | Pending tasks: ['OpsiExplore', 'Minigame', 'OpsiAshBeacon', 'OpsiDaily', 'OpsiShop',  
+'OpsiVoucher', 'OpsiAbyssal', 'OpsiStronghold', 'OpsiObscure', 'Daily', 'Hard', 'OpsiAshAssist', 'CoalitionSp',        
+'OpsiMeowfficerFarming']                                                                                               
+2026-07-29 20:52:09.404 | INFO | [Task] OpsiExplore (Enable, 2026-07-29 17:14:03)                                      
+2026-07-29 20:52:09.405 | INFO | Continue task `OpsiExplore (Enable, 2026-07-29 17:14:03)`                             
+2026-07-29 20:52:09.407 | INFO | <<< GLOBE GOTO: [81|NA OCEAN W SECTOR A] >>>                                          
+2026-07-29 20:52:09.412 | INFO | Click (1185,  686) @ MAP_GOTO_GLOBE                                                   
+2026-07-29 20:52:12.013 | INFO | Swipe ( 494,  434) -> ( 548,  382)                                                    
+2026-07-29 20:52:13.656 | INFO |           globe_center: (967.0, 698.0)                                                
+2026-07-29 20:52:13.658 | INFO | 0.075s      similarity: 0.611                                                         
+2026-07-29 20:52:13.660 | INFO | [Globe_center] 81                                                                     
+2026-07-29 20:52:13.661 | INFO | Globe focus_to: 81                                                                    
+2026-07-29 20:52:13.664 | INFO | Click ( 635,  318) @ ZONE_81                                                          
+2026-07-29 20:52:14.252 | INFO |           globe_center: (1091.0, 562.0)                                               
+2026-07-29 20:52:14.253 | INFO | 0.077s      similarity: 0.575                                                         
+2026-07-29 20:52:14.254 | INFO | [Globe_center] 91                                                                     
+2026-07-29 20:52:14.865 | INFO |           globe_center: (1091.0, 562.0)                                               
+2026-07-29 20:52:14.867 | INFO | 0.074s      similarity: 0.504                                                         
+2026-07-29 20:52:14.868 | INFO | [Globe_center] 91                                                                     
+2026-07-29 20:52:14.870 | INFO | [Globe_pinned] [81|NA Ocean W Sector A]                                               
+2026-07-29 20:52:14.872 | INFO | Zone has no type to select, skip                                                      
+2026-07-29 20:52:14.874 | INFO | Click ( 477,  288) @ ZONE_ENTRANCE                                                    
+2026-07-29 20:52:16.270 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-29 20:52:16.273 | INFO | Get zone name                                                                         
+2026-07-29 20:52:16.341 | INFO | [MAP_NAME 0.057s] NA海域西A                                                           
+2026-07-29 20:52:16.344 | INFO | Map name processed: NA海域西A                                                         
+2026-07-29 20:52:16.347 | INFO | [Zone] [81|NA Ocean W Sector A]                                                       
+════════════════════════════════════════════════════ OS EXPLORE 81 ════════════════════════════════════════════════════
+2026-07-29 20:52:16.350 | INFO | OS EXPLORE 81                                                                         
+2026-07-29 20:52:16.352 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:52:16.356 | INFO | It is fleet 1 already                                                                 
+2026-07-29 20:52:16.358 | INFO | Delay other OpSi tasks during OpsiExplore                                             
+2026-07-29 20:52:16.363 | INFO | Bind task ['General', 'Alas', 'OpsiGeneral', 'OpsiExplore']                           
+2026-07-29 20:52:16.364 | INFO | Run auto search, question=True, rescan=full                                           
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-29 20:52:16.366 | INFO | OS AUTO SEARCH                                                                        
+2026-07-29 20:52:16.372 | INFO | Click (1239,  537) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:52:19.594 | INFO | Click (1215,  537) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-29 20:52:21.673 | INFO | [Loading] 9%                                                                          
+2026-07-29 20:52:21.675 | INFO | [battle_count] 1                                                                      
+2026-07-29 20:52:21.676 | INFO | Auto search combat loading                                                            
+2026-07-29 20:52:21.677 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:52:26.700 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:52:26.702 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:52:32.668 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:52:36.706 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:52:36.708 | INFO | Combat end.                                                                           
+2026-07-29 20:52:37.894 | INFO | [Loading] 9%                                                                          
+2026-07-29 20:52:37.896 | INFO | [battle_count] 2                                                                      
+2026-07-29 20:52:37.897 | INFO | Auto search combat loading                                                            
+2026-07-29 20:52:37.899 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:52:42.929 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:52:42.931 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:52:48.907 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:52:55.922 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:52:55.923 | INFO | Combat end.                                                                           
+2026-07-29 20:52:58.604 | INFO | [Loading] 11%                                                                         
+2026-07-29 20:52:58.606 | INFO | [battle_count] 3                                                                      
+2026-07-29 20:52:58.608 | INFO | Auto search combat loading                                                            
+2026-07-29 20:52:58.609 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:53:03.614 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:53:03.616 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:53:08.620 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:53:14.655 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:53:14.659 | INFO | Combat end.                                                                           
+2026-07-29 20:53:17.916 | INFO | [Loading] 15%                                                                         
+2026-07-29 20:53:17.920 | INFO | [battle_count] 4                                                                      
+2026-07-29 20:53:17.921 | INFO | Auto search combat loading                                                            
+2026-07-29 20:53:17.923 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:53:21.928 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:53:21.930 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:53:27.921 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:53:32.961 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:53:32.964 | INFO | Combat end.                                                                           
+2026-07-29 20:53:37.104 | INFO | [Loading] 13%                                                                         
+2026-07-29 20:53:37.105 | INFO | [battle_count] 5                                                                      
+2026-07-29 20:53:37.107 | INFO | Auto search combat loading                                                            
+2026-07-29 20:53:37.109 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-29 20:53:42.149 | INFO | [BattleUI] PAUSE                                                                      
+2026-07-29 20:53:42.150 | INFO | Auto Search combat execute                                                            
+2026-07-29 20:53:48.116 | INFO | Submarine call timer reached                                                          
+2026-07-29 20:53:57.129 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-29 20:53:57.136 | INFO | Combat end.                                                                           
+2026-07-29 20:54:09.451 | INFO | Click ( 638,  610) @ AUTO_SEARCH_REWARD                                               
+2026-07-29 20:54:10.958 | INFO | OS auto search finished                                                               
+2026-07-29 20:54:10.968 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:54:10.973 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-29 20:54:10.976 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-29 20:54:10.982 | INFO | No EMP debuff on current fleet                                                        
+2026-07-29 20:54:10.987 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-29 20:54:10.991 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-29 20:54:10.995 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-29 20:54:10.998 | INFO | Handle after auto search finished, solved=False                                       
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-29 20:54:11.000 | INFO | CLEAR QUESTION                                                                        
+2026-07-29 20:54:11.017 | INFO |             -- -- --                                                                  
+2026-07-29 20:54:11.019 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:54:11.020 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:54:11.021 | INFO |    -- -- -- -- -- -- QU -- --                                                         
+2026-07-29 20:54:11.023 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:54:11.024 | INFO | -- -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-29 20:54:11.025 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:54:11.026 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:54:11.027 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-29 20:54:11.029 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-29 20:54:11.031 | INFO |             -- -- --                                                                  
+2026-07-29 20:54:11.033 | INFO | No question mark above current fleet on this radar                                    
+2026-07-29 20:54:11.034 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-29 20:54:11.038 | INFO | It is fleet 1 already                                                                 
+───────────────────────────────────────────────── MAP RESCAN CURRENT ──────────────────────────────────────────────────
+2026-07-29 20:54:11.040 | INFO | MAP RESCAN CURRENT                                                                    
+2026-07-29 20:54:11.042 | INFO | Load map_data, has_loop=False, use_loop=False                                         
+2026-07-29 20:54:11.043 | INFO | Load spawn_data, has_loop=False, use_loop=False                                       
+2026-07-29 20:54:11.045 | INFO | grid_connection: wall=False, portal=False                                             
+2026-07-29 20:54:11.048 | INFO | Load mechanism, land_base=False, maze=False, fortress=False, bouncing_enemy=False     
+2026-07-29 20:54:11.212 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:11.225 | INFO | 0.062s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:54:11.227 | INFO | Edges: /     homo_loca: ( 55,  58)                                                    
+2026-07-29 20:54:11.236 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:54:11.238 | INFO | [view.center_offset] [0.49461448 0.50640643]                                          
+2026-07-29 20:54:11.239 | INFO |       camera_corrected: E2 -> E5                                                      
+2026-07-29 20:54:11.240 | INFO |                 Camera: E5                                                            
+2026-07-29 20:54:11.282 | INFO | 0.041s         predict: 82                                                            
+2026-07-29 20:54:11.284 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:54:11.286 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-29 20:54:11.287 | INFO | -- -- -- -- -- -- SD -- -- -- --                                                      
+2026-07-29 20:54:11.289 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:54:11.290 | INFO | -- -- -- -- FL -- -- -- -- -- ..                                                      
+2026-07-29 20:54:11.291 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:54:11.292 | INFO | -- -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:54:11.293 | INFO | .. -- -- -- -- -- -- -- -- -- ..                                                      
+2026-07-29 20:54:11.294 | INFO | Found scanning device on G3                                                           
+2026-07-29 20:54:11.296 | INFO | Click ( 836,  226) @ G3                                                               
+2026-07-29 20:54:11.348 | INFO | <<< WAIT UNTIL WALK STABLE >>>                                                        
+2026-07-29 20:54:11.351 | INFO | Screenshot interval set to 0.35s                                                      
+2026-07-29 20:54:11.585 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:11.596 | INFO | 0.058s  _   edge_lines: 1 hori, 1 vert                                                
+2026-07-29 20:54:11.597 | INFO | Edges: /     homo_loca: ( 43,  58)                                                    
+2026-07-29 20:54:11.603 | INFO |            center_loca: (4, 4)                                                        
+2026-07-29 20:54:11.604 | INFO | [homo_loca] [43 58]                                                                   
+2026-07-29 20:54:11.961 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:11.972 | INFO | 0.061s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:11.974 | INFO | Edges:       homo_loca: ( 55,  74)                                                    
+2026-07-29 20:54:11.980 | INFO |            center_loca: (5, 4)                                                        
+2026-07-29 20:54:11.982 | INFO | [homo_loca] [55 74]                                                                   
+2026-07-29 20:54:12.274 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:54:12.286 | INFO | 0.045s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:12.288 | INFO | Edges:       homo_loca: ( 52,  63)                                                    
+2026-07-29 20:54:12.294 | INFO |            center_loca: (5, 3)                                                        
+2026-07-29 20:54:12.296 | INFO | [homo_loca] [52 63]                                                                   
+2026-07-29 20:54:12.654 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:12.665 | INFO | 0.066s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:12.666 | INFO | Edges:       homo_loca: ( 53,  58)                                                    
+2026-07-29 20:54:12.671 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:12.673 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:12.675 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:54:12.993 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:54:13.004 | INFO | 0.047s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:13.006 | INFO | Edges:       homo_loca: (101,  58)                                                    
+2026-07-29 20:54:13.011 | INFO |            center_loca: (5, 2)                                                        
+2026-07-29 20:54:13.013 | INFO | [homo_loca] [101  58]                                                                 
+2026-07-29 20:54:13.292 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:13.640 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:13.642 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:54:13.643 | INFO | Click (1148,  252) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:54:14.006 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:14.338 | INFO | [Story_options] 5                                                                     
+2026-07-29 20:54:14.694 | INFO | [Story_options] 5                                                                     
+2026-07-29 20:54:14.696 | INFO | Click ( 658,  433) @ STORY_OPTION_4_OF_5                                              
+2026-07-29 20:54:15.814 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:15.824 | INFO | 0.053s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:15.826 | INFO | Edges:       homo_loca: ( 53,  58)                                                    
+2026-07-29 20:54:15.830 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:15.832 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:15.833 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:54:16.159 | INFO |            tile_center: 0.955 (good match)                                            
+2026-07-29 20:54:16.168 | INFO | 0.058s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:16.170 | INFO | Edges:       homo_loca: ( 66,  58)                                                    
+2026-07-29 20:54:16.174 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:16.176 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:16.177 | INFO | [homo_loca] [66 58]                                                                   
+2026-07-29 20:54:16.790 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:17.137 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:17.139 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:54:17.143 | INFO | Click (1186,  244) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:54:17.507 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:17.856 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:18.190 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:18.547 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:18.902 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:19.254 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:19.256 | INFO | Click ( 551,  348) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 20:54:20.349 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:20.358 | INFO | 0.049s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:20.360 | INFO | Edges:       homo_loca: ( 53,  58)                                                    
+2026-07-29 20:54:20.364 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:20.366 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:20.368 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:54:20.703 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:20.712 | INFO | 0.043s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:20.713 | INFO | Edges:       homo_loca: ( 56,  58)                                                    
+2026-07-29 20:54:20.719 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:20.721 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:20.723 | INFO | [homo_loca] [56 58]                                                                   
+2026-07-29 20:54:21.371 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:21.707 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:21.709 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:54:21.712 | INFO | Click (1180,  266) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:54:22.054 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:22.409 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:22.752 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:23.107 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:23.461 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:23.808 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:23.813 | INFO | Click ( 653,  346) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 20:54:24.918 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:24.928 | INFO | 0.059s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:24.929 | INFO | Edges:       homo_loca: ( 53,  58)                                                    
+2026-07-29 20:54:24.934 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:24.936 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:24.937 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:54:25.225 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:25.234 | INFO | 0.044s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:25.236 | INFO | Edges:       homo_loca: ( 45,  58)                                                    
+2026-07-29 20:54:25.242 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:25.245 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:25.246 | INFO | [homo_loca] [45 58]                                                                   
+2026-07-29 20:54:25.902 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:26.255 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:26.257 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:54:26.258 | INFO | Click (1160,  241) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:54:26.600 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:26.957 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:27.300 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:27.656 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:28.017 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:28.365 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:28.368 | INFO | Click ( 533,  336) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 20:54:29.464 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:29.474 | INFO | 0.051s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:29.476 | INFO | Edges:       homo_loca: ( 53,  58)                                                    
+2026-07-29 20:54:29.481 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:29.483 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:29.484 | INFO | [homo_loca] [53 58]                                                                   
+2026-07-29 20:54:29.787 | INFO |            tile_center: 0.942 (good match)                                            
+2026-07-29 20:54:29.797 | INFO | 0.039s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:29.798 | INFO | Edges:       homo_loca: ( 33,  58)                                                    
+2026-07-29 20:54:29.803 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:29.804 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:29.806 | INFO | [homo_loca] [33 58]                                                                   
+2026-07-29 20:54:30.445 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:30.800 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:30.802 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:54:30.803 | INFO | Click (1129,  207) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:54:31.170 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:31.505 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:31.857 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:32.205 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:32.551 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:32.903 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:32.905 | INFO | Click ( 587,  337) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 20:54:33.669 | INFO |            tile_center: 0.952 (good match)                                            
+2026-07-29 20:54:33.678 | INFO | 0.054s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:33.680 | INFO | Edges:       homo_loca: ( 75,  58)                                                    
+2026-07-29 20:54:33.684 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:33.686 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:33.687 | INFO | [homo_loca] [75 58]                                                                   
+2026-07-29 20:54:34.021 | INFO |            tile_center: 0.952 (good match)                                            
+2026-07-29 20:54:34.030 | INFO | 0.057s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:34.032 | INFO | Edges:       homo_loca: ( 75,  58)                                                    
+2026-07-29 20:54:34.037 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:34.039 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:34.040 | INFO | [homo_loca] [75 58]                                                                   
+2026-07-29 20:54:35.008 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:35.356 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:35.359 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:54:35.364 | INFO | Click (1196,  207) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:54:35.702 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:36.098 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:36.413 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:36.764 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:37.123 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:37.470 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:37.472 | INFO | Click ( 650,  339) @ STORY_OPTION_1_OF_1                                              
+2026-07-29 20:54:38.209 | INFO |            tile_center: 0.952 (good match)                                            
+2026-07-29 20:54:38.219 | INFO | 0.055s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:38.221 | INFO | Edges:       homo_loca: ( 75,  58)                                                    
+2026-07-29 20:54:38.226 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:38.230 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:38.232 | INFO | [homo_loca] [75 58]                                                                   
+2026-07-29 20:54:38.565 | INFO |            tile_center: 0.952 (good match)                                            
+2026-07-29 20:54:38.575 | INFO | 0.056s  _   edge_lines: 1 hori, 0 vert                                                
+2026-07-29 20:54:38.576 | INFO | Edges:       homo_loca: ( 75,  58)                                                    
+2026-07-29 20:54:38.581 | INFO |           grids_offset: (1, 0)                                                        
+2026-07-29 20:54:38.583 | INFO |            center_loca: (4, 2)                                                        
+2026-07-29 20:54:38.584 | INFO | [homo_loca] [75 58]                                                                   
+2026-07-29 20:54:39.554 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:39.918 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:39.920 | INFO | STORY_SKIP_3 -> CLICK_SAFE_AREA                                                       
+2026-07-29 20:54:39.922 | INFO | Click (1128,  244) @ CLICK_SAFE_AREA                                                  
+2026-07-29 20:54:40.266 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:40.635 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:40.979 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:41.318 | INFO | [Story_options] 0                                                                     
+2026-07-29 20:54:41.667 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:42.020 | INFO | [Story_options] 1                                                                     
+2026-07-29 20:54:42.030 | INFO | Function calls:                                                                       
+      threading.py L890 _bootstrap()                                                                                   
+      threading.py L926 _bootstrap_inner()                                                                             
+      threading.py L870 run()                                                                                          
+    threadbased.py L254 run()                                                                                          
+         output.py L801 click_callback()                                                                               
+            app.py L457 <lambda>                                                                                       
+process_manager.py  L51 start()                                                                                        
+        process.py L112 start()                                                                                        
+        context.py L223 _Popen()                                                                                       
+        context.py L277 _Popen()                                                                                       
+     popen_fork.py  L20 __init__()                                                                                     
+     popen_fork.py  L74 _launch()                                                                                      
+        process.py L297 _bootstrap()                                                                                   
+        process.py  L99 run()                                                                                          
+process_manager.py L166 run_process()                                                                                  
+           alas.py L555 loop()                                                                                         
+           alas.py  L69 run()                                                                                          
+           alas.py L303 opsi_explore()                                                                                 
+         os_run.py  L19 opsi_explore()                                                                                 
+        explore.py L106 os_explore()                                                                                   
+        explore.py  L90 _os_explore()                                                                                  
+            map.py L756 run_auto_search()                                                                              
+            map.py L932 map_rescan()                                                                                   
+            map.py L893 map_rescan_once()                                                                              
+            map.py L831 map_rescan_current()                                                                           
+          fleet.py L295 wait_until_walk_stable()                                                                       
+      map_event.py L127 handle_map_event()                                                                             
+   info_handler.py L495 handle_story_skip()                                                                            
+   info_handler.py L445 story_skip()                                                                                   
+        control.py  L37 click()                                                                                        
+         device.py L269 handle_control_check()                                                                         
+         device.py L311 click_record_check()                                                                           
+         device.py  L43 show_function_call()                                                                           
+2026-07-29 20:54:42.039 | WARNING | Too many click between 2 buttons: CLICK_SAFE_AREA, STORY_OPTION_1_OF_1             
+2026-07-29 20:54:42.041 | WARNING | History click: ['G3', 'CLICK_SAFE_AREA', 'STORY_OPTION_4_OF_5', 'CLICK_SAFE_AREA', 
+'STORY_OPTION_1_OF_1', 'CLICK_SAFE_AREA', 'STORY_OPTION_1_OF_1', 'CLICK_SAFE_AREA', 'STORY_OPTION_1_OF_1',             
+'CLICK_SAFE_AREA', 'STORY_OPTION_1_OF_1', 'CLICK_SAFE_AREA', 'STORY_OPTION_1_OF_1', 'CLICK_SAFE_AREA',                 
+'STORY_OPTION_1_OF_1']                                                                                                 
+2026-07-29 20:54:42.043 | ERROR | GameTooManyClickError: Too many click between 2 buttons: CLICK_SAFE_AREA,            
+STORY_OPTION_1_OF_1                                                                                                    
+2026-07-29 20:54:42.045 | WARNING | Saving error: ./log/error/1785329682045                                            

@@ -1,0 +1,1135 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                         START                                                         
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+2026-07-31 06:40:01.022 | INFO | <<< LAUNCHER CONFIG >>>                                                               
+2026-07-31 06:40:01.026 | INFO | [Host] 0.0.0.0                                                                        
+2026-07-31 06:40:01.028 | INFO | [Port] 22267                                                                          
+2026-07-31 06:40:01.029 | INFO | [SSL] False                                                                           
+2026-07-31 06:40:01.030 | INFO | [Electron] False                                                                      
+2026-07-31 06:40:01.031 | INFO | [Reload] True                                                                         
+2026-07-31 06:40:01.314 | INFO | Patched ThreadPoolExecutor created                                                    
+2026-07-31 06:40:01.317 | INFO | <<< WEBUI CONFIGS >>>                                                                 
+2026-07-31 06:40:01.318 | INFO | [Theme] default                                                                       
+2026-07-31 06:40:01.319 | INFO | [Language] zh-CN                                                                      
+2026-07-31 06:40:01.320 | INFO | [Password] False                                                                      
+2026-07-31 06:40:01.321 | INFO | [CDN] False                                                                           
+2026-07-31 06:40:01.322 | INFO | [IS_ON_PHONE_CLOUD] False                                                             
+2026-07-31 06:40:01.336 | INFO | Add task <check_update (delay=300)>                                                   
+2026-07-31 06:40:01.338 | INFO | Add task <schedule_update (delay=86400)>                                              
+2026-07-31 06:40:01.339 | INFO | Start task handler                                                                    
+2026-07-31 06:40:01.340 | INFO | <<< RESTART ALAS >>>                                                                  
+2026-07-31 06:40:01.341 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 06:40:01.343 | INFO | Start alas complete                                                                   
+2026-07-31 06:40:01.344 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 06:40:01.346 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 06:40:02.373 | INFO | [Server] cn                                                                           
+2026-07-31 06:40:02.376 | INFO | Using template config, which is read only                                             
+2026-07-31 06:40:02.550 | INFO | Init config watcher done.                                                             
+2026-07-31 06:40:02.744 | INFO | Init config watcher done.                                                             
+2026-07-31 06:40:02.746 | INFO | Add task <Switch_state_refresh (delay=2)>                                             
+2026-07-31 06:40:02.747 | INFO | Add task <set_aside_status (delay=2)>                                                 
+2026-07-31 06:40:02.748 | INFO | Add task <Switch_visibility_state_refresh (delay=15)>                                 
+2026-07-31 06:40:02.749 | INFO | Add task <Switch_update_state_refresh (delay=1)>                                      
+2026-07-31 06:40:02.750 | INFO | Start task handler                                                                    
+2026-07-31 06:40:02.751 | INFO | [Server] cn                                                                           
+2026-07-31 06:40:02.756 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 06:40:02.908 | INFO | Init config watcher done.                                                             
+2026-07-31 06:40:02.959 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 06:40:02.962 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 06:40:02.964 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 06:40:02.966 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 06:40:11.922 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 06:40:11.928 | INFO | Already up to date                                                                    
+2026-07-31 06:40:11.936 | INFO | No update                                                                             
+2026-07-31 06:40:59.746 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 06:40:59.752 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 06:40:59.755 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 06:40:59.758 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 06:40:59.785 | INFO | End of task handler loop                                                              
+2026-07-31 06:40:59.787 | INFO | Finish task handler                                                                   
+2026-07-31 06:45:11.975 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 06:45:11.978 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 06:45:11.979 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 06:45:22.498 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 06:45:22.501 | INFO | Already up to date                                                                    
+2026-07-31 06:45:22.502 | INFO | No update                                                                             
+2026-07-31 06:50:22.476 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 06:50:22.489 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 06:50:22.494 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 06:50:33.016 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 06:50:33.025 | INFO | Already up to date                                                                    
+2026-07-31 06:50:33.029 | INFO | No update                                                                             
+2026-07-31 06:55:33.040 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 06:55:33.045 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 06:55:33.047 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 06:55:38.277 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 06:55:38.285 | INFO | Already up to date                                                                    
+2026-07-31 06:55:38.290 | INFO | No update                                                                             
+2026-07-31 07:00:38.285 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:00:38.287 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:00:38.288 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:00:48.776 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:00:48.778 | INFO | Already up to date                                                                    
+2026-07-31 07:00:48.779 | INFO | No update                                                                             
+2026-07-31 07:05:48.789 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:05:48.797 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:05:48.801 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:05:59.246 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:05:59.249 | INFO | Already up to date                                                                    
+2026-07-31 07:05:59.250 | INFO | No update                                                                             
+2026-07-31 07:10:59.263 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:10:59.265 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:10:59.267 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:11:09.763 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:11:09.766 | INFO | Already up to date                                                                    
+2026-07-31 07:11:09.767 | INFO | No update                                                                             
+2026-07-31 07:16:09.755 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:16:09.766 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:16:09.770 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:16:20.256 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:16:20.258 | INFO | Already up to date                                                                    
+2026-07-31 07:16:20.259 | INFO | No update                                                                             
+2026-07-31 07:21:20.279 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:21:20.290 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:21:20.291 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:21:25.513 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:21:25.518 | INFO | Already up to date                                                                    
+2026-07-31 07:21:25.520 | INFO | No update                                                                             
+2026-07-31 07:26:25.515 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:26:25.518 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:26:25.519 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:26:30.761 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:26:30.765 | INFO | Already up to date                                                                    
+2026-07-31 07:26:30.766 | INFO | No update                                                                             
+2026-07-31 07:31:30.762 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:31:30.768 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:31:30.772 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:31:36.036 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:31:36.039 | INFO | Already up to date                                                                    
+2026-07-31 07:31:36.041 | INFO | No update                                                                             
+2026-07-31 07:36:36.029 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:36:36.031 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:36:36.032 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:36:41.272 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:36:41.277 | INFO | Already up to date                                                                    
+2026-07-31 07:36:41.278 | INFO | No update                                                                             
+2026-07-31 07:41:41.289 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:41:41.291 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:41:41.292 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:41:46.522 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:41:46.524 | INFO | Already up to date                                                                    
+2026-07-31 07:41:46.526 | INFO | No update                                                                             
+2026-07-31 07:46:46.516 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:46:46.520 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:46:46.525 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:46:51.771 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:46:51.776 | INFO | Already up to date                                                                    
+2026-07-31 07:46:51.779 | INFO | No update                                                                             
+2026-07-31 07:51:51.819 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:51:51.826 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:51:51.830 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:52:02.515 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:52:02.520 | INFO | Already up to date                                                                    
+2026-07-31 07:52:02.521 | INFO | No update                                                                             
+2026-07-31 07:57:02.505 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 07:57:02.514 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 07:57:02.518 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 07:57:07.775 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 07:57:07.779 | INFO | Already up to date                                                                    
+2026-07-31 07:57:07.783 | INFO | No update                                                                             
+2026-07-31 08:02:07.795 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:02:07.800 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:02:07.803 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:02:13.030 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:02:13.037 | INFO | Already up to date                                                                    
+2026-07-31 08:02:13.042 | INFO | No update                                                                             
+2026-07-31 08:07:06.748 | INFO | [Server] cn                                                                           
+2026-07-31 08:07:06.751 | INFO | Using template config, which is read only                                             
+2026-07-31 08:07:06.955 | INFO | Init config watcher done.                                                             
+2026-07-31 08:07:07.208 | INFO | Init config watcher done.                                                             
+2026-07-31 08:07:07.209 | INFO | Add task <Switch_state_refresh (delay=2)>                                             
+2026-07-31 08:07:07.211 | INFO | Add task <set_aside_status (delay=2)>                                                 
+2026-07-31 08:07:07.212 | INFO | Add task <Switch_visibility_state_refresh (delay=15)>                                 
+2026-07-31 08:07:07.213 | INFO | Add task <Switch_update_state_refresh (delay=1)>                                      
+2026-07-31 08:07:07.215 | INFO | Start task handler                                                                    
+2026-07-31 08:07:07.217 | INFO | [Server] cn                                                                           
+2026-07-31 08:07:07.223 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 08:07:07.454 | INFO | Init config watcher done.                                                             
+2026-07-31 08:07:07.520 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 08:07:07.525 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 08:07:07.529 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 08:07:07.533 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 08:07:13.025 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:07:13.032 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:07:13.038 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:07:13.929 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 08:07:13.934 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 08:07:13.939 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 08:07:13.944 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 08:07:18.266 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:07:18.267 | INFO | Already up to date                                                                    
+2026-07-31 08:07:18.268 | INFO | No update                                                                             
+2026-07-31 08:07:30.592 | INFO | Save config ./config/alas.json,                                                       
+OpsiMeowfficerFarming.OpsiMeowfficerFarming.ActionPointPreserve=0                                                      
+2026-07-31 08:07:48.289 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 08:07:48.293 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 08:07:48.296 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 08:07:48.298 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 08:08:23.832 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 08:08:23.835 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 08:08:23.838 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 08:08:23.841 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 08:08:23.894 | INFO | End of task handler loop                                                              
+2026-07-31 08:08:23.895 | INFO | Finish task handler                                                                   
+2026-07-31 08:12:18.305 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:12:18.307 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:12:18.309 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:12:23.532 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:12:23.539 | INFO | Already up to date                                                                    
+2026-07-31 08:12:23.541 | INFO | No update                                                                             
+2026-07-31 08:17:23.527 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:17:23.529 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:17:23.530 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:17:28.824 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:17:28.826 | INFO | Already up to date                                                                    
+2026-07-31 08:17:28.827 | INFO | No update                                                                             
+2026-07-31 08:22:28.832 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:22:28.839 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:22:28.845 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:22:34.323 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:22:34.324 | INFO | Already up to date                                                                    
+2026-07-31 08:22:34.325 | INFO | No update                                                                             
+2026-07-31 08:27:34.313 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:27:34.326 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:27:34.331 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:27:45.000 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:27:45.001 | INFO | Already up to date                                                                    
+2026-07-31 08:27:45.002 | INFO | No update                                                                             
+2026-07-31 08:32:45.015 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:32:45.017 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:32:45.020 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:32:55.514 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:32:55.518 | INFO | Already up to date                                                                    
+2026-07-31 08:32:55.521 | INFO | No update                                                                             
+2026-07-31 08:37:55.523 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:37:55.534 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:37:55.538 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:38:06.007 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:38:06.010 | INFO | Already up to date                                                                    
+2026-07-31 08:38:06.011 | INFO | No update                                                                             
+2026-07-31 08:43:06.008 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:43:06.012 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:43:06.013 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:43:11.272 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:43:11.279 | INFO | Already up to date                                                                    
+2026-07-31 08:43:11.283 | INFO | No update                                                                             
+2026-07-31 08:48:11.315 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:48:11.322 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:48:11.326 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:48:16.778 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:48:16.782 | INFO | Already up to date                                                                    
+2026-07-31 08:48:16.783 | INFO | No update                                                                             
+2026-07-31 08:53:16.762 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:53:16.764 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:53:16.766 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:53:22.017 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:53:22.023 | INFO | Already up to date                                                                    
+2026-07-31 08:53:22.027 | INFO | No update                                                                             
+2026-07-31 08:58:22.036 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 08:58:22.044 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 08:58:22.045 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 08:58:27.279 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 08:58:27.282 | INFO | Already up to date                                                                    
+2026-07-31 08:58:27.284 | INFO | No update                                                                             
+2026-07-31 09:03:27.286 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:03:27.292 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:03:27.296 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:03:32.528 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:03:32.534 | INFO | Already up to date                                                                    
+2026-07-31 09:03:32.537 | INFO | No update                                                                             
+2026-07-31 09:08:32.542 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:08:32.544 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:08:32.545 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:08:37.763 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:08:37.766 | INFO | Already up to date                                                                    
+2026-07-31 09:08:37.767 | INFO | No update                                                                             
+2026-07-31 09:13:37.729 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:13:37.737 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:13:37.741 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:13:43.010 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:13:43.013 | INFO | Already up to date                                                                    
+2026-07-31 09:13:43.015 | INFO | No update                                                                             
+2026-07-31 09:18:43.016 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:18:43.026 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:18:43.028 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:18:48.275 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:18:48.280 | INFO | Already up to date                                                                    
+2026-07-31 09:18:48.283 | INFO | No update                                                                             
+2026-07-31 09:23:48.306 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:23:48.314 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:23:48.317 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:23:53.801 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:23:53.808 | INFO | Already up to date                                                                    
+2026-07-31 09:23:53.812 | INFO | No update                                                                             
+2026-07-31 09:28:53.835 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:28:53.838 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:28:53.839 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:28:59.258 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:28:59.260 | INFO | Already up to date                                                                    
+2026-07-31 09:28:59.261 | INFO | No update                                                                             
+2026-07-31 09:33:59.241 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:33:59.245 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:33:59.249 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:34:09.762 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:34:09.770 | INFO | Already up to date                                                                    
+2026-07-31 09:34:09.774 | INFO | No update                                                                             
+2026-07-31 09:39:09.759 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:39:09.770 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:39:09.773 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:39:20.313 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:39:20.318 | INFO | Already up to date                                                                    
+2026-07-31 09:39:20.322 | INFO | No update                                                                             
+2026-07-31 09:44:20.374 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:44:20.384 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:44:20.388 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:44:25.776 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:44:25.783 | INFO | Already up to date                                                                    
+2026-07-31 09:44:25.786 | INFO | No update                                                                             
+2026-07-31 09:49:25.774 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:49:25.782 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:49:25.786 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:49:31.022 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:49:31.026 | INFO | Already up to date                                                                    
+2026-07-31 09:49:31.030 | INFO | No update                                                                             
+2026-07-31 09:54:31.018 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:54:31.020 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:54:31.021 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:54:36.278 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:54:36.280 | INFO | Already up to date                                                                    
+2026-07-31 09:54:36.281 | INFO | No update                                                                             
+2026-07-31 09:59:36.292 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 09:59:36.296 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 09:59:36.297 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 09:59:41.531 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 09:59:41.537 | INFO | Already up to date                                                                    
+2026-07-31 09:59:41.539 | INFO | No update                                                                             
+2026-07-31 10:04:41.546 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:04:41.550 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:04:41.553 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:04:46.767 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:04:46.769 | INFO | Already up to date                                                                    
+2026-07-31 10:04:46.770 | INFO | No update                                                                             
+2026-07-31 10:09:46.773 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:09:46.777 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:09:46.780 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:09:52.015 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:09:52.019 | INFO | Already up to date                                                                    
+2026-07-31 10:09:52.021 | INFO | No update                                                                             
+2026-07-31 10:13:55.383 | INFO | [Server] cn                                                                           
+2026-07-31 10:13:55.386 | INFO | Using template config, which is read only                                             
+2026-07-31 10:13:55.565 | INFO | Init config watcher done.                                                             
+2026-07-31 10:13:55.776 | INFO | Init config watcher done.                                                             
+2026-07-31 10:13:55.777 | INFO | Add task <Switch_state_refresh (delay=2)>                                             
+2026-07-31 10:13:55.778 | INFO | Add task <set_aside_status (delay=2)>                                                 
+2026-07-31 10:13:55.779 | INFO | Add task <Switch_visibility_state_refresh (delay=15)>                                 
+2026-07-31 10:13:55.780 | INFO | Add task <Switch_update_state_refresh (delay=1)>                                      
+2026-07-31 10:13:55.781 | INFO | Start task handler                                                                    
+2026-07-31 10:13:55.782 | INFO | [Server] cn                                                                           
+2026-07-31 10:13:55.788 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 10:13:55.953 | INFO | Init config watcher done.                                                             
+2026-07-31 10:13:56.002 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 10:13:56.006 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 10:13:56.008 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 10:13:56.011 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 10:14:29.900 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 10:14:29.904 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 10:14:29.909 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 10:14:29.913 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 10:14:52.014 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:14:52.017 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:14:52.021 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:14:57.268 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:14:57.272 | INFO | Already up to date                                                                    
+2026-07-31 10:14:57.273 | INFO | No update                                                                             
+2026-07-31 10:17:00.176 | INFO | Save config ./config/alas.json, Main.Fleet.FleetOrder='fleet1_standby_fleet2_all'     
+2026-07-31 10:17:08.608 | INFO | Save config ./config/alas.json, Main.Fleet.FleetOrder='fleet1_all_fleet2_standby'     
+2026-07-31 10:17:10.960 | INFO | Save config ./config/alas.json, Main.Fleet.Fleet1=2                                   
+2026-07-31 10:17:12.713 | INFO | Save config ./config/alas.json, Main.Fleet.Fleet2=1                                   
+2026-07-31 10:17:25.711 | INFO | Save config ./config/alas.json, Main.Scheduler.Enable=True                            
+2026-07-31 10:17:54.031 | INFO | Save config ./config/alas.json, ShopOnce.Scheduler.Enable=True                        
+2026-07-31 10:17:58.498 | INFO | Save config ./config/alas.json, ShopFrequent.Scheduler.Enable=True                    
+2026-07-31 10:18:18.860 | INFO | Save config ./config/alas.json, Gacha.Scheduler.Enable=True                           
+2026-07-31 10:19:06.545 | INFO | Save config ./config/alas.json, OpsiArchive.Scheduler.Enable=True                     
+2026-07-31 10:19:57.279 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:19:57.285 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:19:57.289 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:20:02.519 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:20:02.521 | INFO | Already up to date                                                                    
+2026-07-31 10:20:02.523 | INFO | No update                                                                             
+2026-07-31 10:20:08.932 | INFO | [Server] cn                                                                           
+2026-07-31 10:20:08.958 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 10:20:09.169 | INFO | Init config watcher done.                                                             
+2026-07-31 10:20:09.217 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 10:20:09.219 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 10:20:09.221 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 10:20:09.222 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 10:20:24.222 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 10:20:24.228 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 10:20:24.232 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 10:20:24.235 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 10:20:24.290 | INFO | End of task handler loop                                                              
+2026-07-31 10:20:24.291 | INFO | Finish task handler                                                                   
+2026-07-31 10:25:02.528 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:25:02.531 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:25:02.532 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:25:12.989 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:25:12.991 | INFO | Already up to date                                                                    
+2026-07-31 10:25:12.992 | INFO | No update                                                                             
+2026-07-31 10:30:13.001 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:30:13.008 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:30:13.010 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:30:23.496 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:30:23.498 | INFO | Already up to date                                                                    
+2026-07-31 10:30:23.499 | INFO | No update                                                                             
+2026-07-31 10:35:23.479 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:35:23.481 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:35:23.482 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:35:34.024 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:35:34.029 | INFO | Already up to date                                                                    
+2026-07-31 10:35:34.031 | INFO | No update                                                                             
+2026-07-31 10:40:34.026 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:40:34.028 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:40:34.030 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:40:39.297 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:40:39.302 | INFO | Already up to date                                                                    
+2026-07-31 10:40:39.304 | INFO | No update                                                                             
+2026-07-31 10:45:39.330 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:45:39.339 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:45:39.342 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:45:44.798 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:45:44.800 | INFO | Already up to date                                                                    
+2026-07-31 10:45:44.801 | INFO | No update                                                                             
+2026-07-31 10:50:44.787 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:50:44.790 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:50:44.791 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:50:50.009 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:50:50.011 | INFO | Already up to date                                                                    
+2026-07-31 10:50:50.012 | INFO | No update                                                                             
+2026-07-31 10:55:22.937 | INFO | [Server] cn                                                                           
+2026-07-31 10:55:22.939 | INFO | Using template config, which is read only                                             
+2026-07-31 10:55:23.144 | INFO | Init config watcher done.                                                             
+2026-07-31 10:55:23.375 | INFO | Init config watcher done.                                                             
+2026-07-31 10:55:23.376 | INFO | Add task <Switch_state_refresh (delay=2)>                                             
+2026-07-31 10:55:23.377 | INFO | Add task <set_aside_status (delay=2)>                                                 
+2026-07-31 10:55:23.379 | INFO | Add task <Switch_visibility_state_refresh (delay=15)>                                 
+2026-07-31 10:55:23.380 | INFO | Add task <Switch_update_state_refresh (delay=1)>                                      
+2026-07-31 10:55:23.381 | INFO | Start task handler                                                                    
+2026-07-31 10:55:23.383 | INFO | [Server] cn                                                                           
+2026-07-31 10:55:23.388 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 10:55:23.583 | INFO | Init config watcher done.                                                             
+2026-07-31 10:55:23.648 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 10:55:23.652 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 10:55:23.671 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 10:55:23.672 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 10:55:50.041 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 10:55:50.047 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 10:55:50.051 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 10:55:55.272 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 10:55:55.277 | INFO | Already up to date                                                                    
+2026-07-31 10:55:55.280 | INFO | No update                                                                             
+2026-07-31 11:00:55.239 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 11:00:55.244 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 11:00:55.246 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 11:01:00.507 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 11:01:00.513 | INFO | Already up to date                                                                    
+2026-07-31 11:01:00.516 | INFO | No update                                                                             
+2026-07-31 11:06:00.535 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 11:06:00.538 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 11:06:00.541 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 11:06:05.855 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 11:06:05.860 | INFO | Already up to date                                                                    
+2026-07-31 11:06:05.865 | INFO | No update                                                                             
+2026-07-31 11:11:05.869 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 11:11:05.878 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 11:11:05.882 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 11:11:16.500 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 11:11:16.502 | INFO | Already up to date                                                                    
+2026-07-31 11:11:16.503 | INFO | No update                                                                             
+2026-07-31 11:16:16.507 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 11:16:16.509 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 11:16:16.510 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 11:16:21.724 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 11:16:21.731 | INFO | Already up to date                                                                    
+2026-07-31 11:16:21.735 | INFO | No update                                                                             
+2026-07-31 11:21:21.744 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 11:21:21.748 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 11:21:21.749 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 11:21:32.265 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 11:21:32.271 | INFO | Already up to date                                                                    
+2026-07-31 11:21:32.275 | INFO | No update                                                                             
+2026-07-31 11:23:21.645 | INFO | End of log queue handler loop                                                         
+2026-07-31 11:23:21.649 | INFO | [alas] exited                                                                         
+2026-07-31 11:23:24.402 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 11:23:24.407 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 11:23:24.410 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 11:23:24.412 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 11:23:24.450 | INFO | End of task handler loop                                                              
+2026-07-31 11:23:24.453 | INFO | Finish task handler                                                                   
+2026-07-31 11:23:40.795 | INFO | Start clearup                                                                         
+2026-07-31 11:23:40.798 | INFO | [alas] exited                                                                         
+2026-07-31 11:23:40.826 | INFO | End of task handler loop                                                              
+2026-07-31 11:23:40.830 | INFO | Finish task handler                                                                   
+2026-07-31 11:23:40.833 | INFO | Alas closed.                                                                          
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                         START                                                         
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+2026-07-31 16:43:05.227 | INFO | <<< LAUNCHER CONFIG >>>                                                               
+2026-07-31 16:43:05.229 | INFO | [Host] 0.0.0.0                                                                        
+2026-07-31 16:43:05.232 | INFO | [Port] 22267                                                                          
+2026-07-31 16:43:05.234 | INFO | [SSL] False                                                                           
+2026-07-31 16:43:05.235 | INFO | [Electron] False                                                                      
+2026-07-31 16:43:05.236 | INFO | [Reload] True                                                                         
+2026-07-31 16:43:05.595 | INFO | Patched ThreadPoolExecutor created                                                    
+2026-07-31 16:43:05.598 | INFO | <<< WEBUI CONFIGS >>>                                                                 
+2026-07-31 16:43:05.599 | INFO | [Theme] default                                                                       
+2026-07-31 16:43:05.600 | INFO | [Language] zh-CN                                                                      
+2026-07-31 16:43:05.601 | INFO | [Password] False                                                                      
+2026-07-31 16:43:05.602 | INFO | [CDN] False                                                                           
+2026-07-31 16:43:05.604 | INFO | [IS_ON_PHONE_CLOUD] False                                                             
+2026-07-31 16:43:05.623 | INFO | Add task <check_update (delay=300)>                                                   
+2026-07-31 16:43:05.625 | INFO | Add task <schedule_update (delay=86400)>                                              
+2026-07-31 16:43:05.626 | INFO | Start task handler                                                                    
+2026-07-31 16:43:05.627 | INFO | <<< RESTART ALAS >>>                                                                  
+2026-07-31 16:43:05.628 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 16:43:05.631 | INFO | Start alas complete                                                                   
+2026-07-31 16:43:05.632 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 16:43:05.634 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 16:43:06.137 | INFO | [Server] cn                                                                           
+2026-07-31 16:43:06.139 | INFO | Using template config, which is read only                                             
+2026-07-31 16:43:06.326 | INFO | Init config watcher done.                                                             
+2026-07-31 16:43:06.538 | INFO | Init config watcher done.                                                             
+2026-07-31 16:43:06.540 | INFO | Add task <Switch_state_refresh (delay=2)>                                             
+2026-07-31 16:43:06.541 | INFO | Add task <set_aside_status (delay=2)>                                                 
+2026-07-31 16:43:06.542 | INFO | Add task <Switch_visibility_state_refresh (delay=15)>                                 
+2026-07-31 16:43:06.544 | INFO | Add task <Switch_update_state_refresh (delay=1)>                                      
+2026-07-31 16:43:06.546 | INFO | Start task handler                                                                    
+2026-07-31 16:43:06.547 | INFO | [Server] cn                                                                           
+2026-07-31 16:43:06.553 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 16:43:06.741 | INFO | Init config watcher done.                                                             
+2026-07-31 16:43:06.791 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 16:43:06.794 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 16:43:06.796 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 16:43:06.799 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 16:43:15.958 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 16:43:15.964 | INFO | Already up to date                                                                    
+2026-07-31 16:43:15.968 | INFO | No update                                                                             
+2026-07-31 16:44:11.561 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 16:44:11.570 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 16:44:11.574 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 16:44:11.576 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 16:44:11.596 | INFO | End of task handler loop                                                              
+2026-07-31 16:44:11.598 | INFO | Finish task handler                                                                   
+2026-07-31 16:48:15.975 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 16:48:15.983 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 16:48:15.985 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 16:48:26.638 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 16:48:26.639 | INFO | Already up to date                                                                    
+2026-07-31 16:48:26.640 | INFO | No update                                                                             
+2026-07-31 16:53:26.679 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 16:53:26.681 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 16:53:26.682 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 16:53:37.159 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 16:53:37.161 | INFO | Already up to date                                                                    
+2026-07-31 16:53:37.163 | INFO | No update                                                                             
+2026-07-31 16:58:37.164 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 16:58:37.166 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 16:58:37.167 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 16:58:42.392 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 16:58:42.398 | INFO | Already up to date                                                                    
+2026-07-31 16:58:42.402 | INFO | No update                                                                             
+2026-07-31 17:03:42.412 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:03:42.414 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:03:42.415 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:03:52.877 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:03:52.885 | INFO | Already up to date                                                                    
+2026-07-31 17:03:52.889 | INFO | No update                                                                             
+2026-07-31 17:08:52.852 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:08:52.856 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:08:52.857 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:08:58.182 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:08:58.184 | INFO | Already up to date                                                                    
+2026-07-31 17:08:58.185 | INFO | No update                                                                             
+2026-07-31 17:13:58.210 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:13:58.213 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:13:58.214 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:14:08.886 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:14:08.893 | INFO | Already up to date                                                                    
+2026-07-31 17:14:08.898 | INFO | No update                                                                             
+2026-07-31 17:19:08.877 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:19:08.884 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:19:08.888 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:19:14.155 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:19:14.157 | INFO | Already up to date                                                                    
+2026-07-31 17:19:14.158 | INFO | No update                                                                             
+2026-07-31 17:24:14.157 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:24:14.163 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:24:14.167 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:24:19.414 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:24:19.422 | INFO | Already up to date                                                                    
+2026-07-31 17:24:19.426 | INFO | No update                                                                             
+2026-07-31 17:29:19.453 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:29:19.460 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:29:19.464 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:29:24.974 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:29:24.981 | INFO | Already up to date                                                                    
+2026-07-31 17:29:24.985 | INFO | No update                                                                             
+2026-07-31 17:34:24.993 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:34:25.000 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:34:25.005 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:34:30.405 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:34:30.412 | INFO | Already up to date                                                                    
+2026-07-31 17:34:30.416 | INFO | No update                                                                             
+2026-07-31 17:38:01.973 | INFO | [Server] cn                                                                           
+2026-07-31 17:38:01.976 | INFO | Using template config, which is read only                                             
+2026-07-31 17:38:02.153 | INFO | Init config watcher done.                                                             
+2026-07-31 17:38:02.388 | INFO | Init config watcher done.                                                             
+2026-07-31 17:38:02.390 | INFO | Add task <Switch_state_refresh (delay=2)>                                             
+2026-07-31 17:38:02.391 | INFO | Add task <set_aside_status (delay=2)>                                                 
+2026-07-31 17:38:02.393 | INFO | Add task <Switch_visibility_state_refresh (delay=15)>                                 
+2026-07-31 17:38:02.395 | INFO | Add task <Switch_update_state_refresh (delay=1)>                                      
+2026-07-31 17:38:02.397 | INFO | Start task handler                                                                    
+2026-07-31 17:38:02.399 | INFO | [Server] cn                                                                           
+2026-07-31 17:38:02.405 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 17:38:02.603 | INFO | Init config watcher done.                                                             
+2026-07-31 17:38:02.659 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 17:38:02.660 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 17:38:02.662 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 17:38:02.663 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 17:38:07.739 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 17:38:07.746 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 17:38:07.751 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 17:38:07.757 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 17:38:54.016 | INFO | Save config ./config/alas.json, OpsiAbyssal.OpsiAbyssal.ForceRun=True                 
+2026-07-31 17:39:05.747 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 17:39:05.749 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 17:39:05.752 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 17:39:05.755 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 17:39:10.348 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 17:39:10.355 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 17:39:10.362 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 17:39:10.365 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 17:39:30.427 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:39:30.434 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:39:30.438 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:39:35.688 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:39:35.695 | INFO | Already up to date                                                                    
+2026-07-31 17:39:35.699 | INFO | No update                                                                             
+2026-07-31 17:39:40.164 | INFO | Save config ./config/alas.json, OpsiAbyssal.OpsiAbyssal.ForceRun=False                
+2026-07-31 17:39:44.578 | INFO | Save config ./config/alas.json, OpsiAbyssal.OpsiFleetFilter.Filter='Fleet-2 >         
+CallSubmarine > Fleet-2 > Fleet-3 > Fleet-1'                                                                           
+2026-07-31 17:39:47.194 | INFO | Save config ./config/alas.json, OpsiAbyssal.OpsiFleetFilter.Filter='Fleet-2 >         
+CallSubmarine > Fleet-3 > Fleet-3 > Fleet-1'                                                                           
+2026-07-31 17:39:49.894 | INFO | Save config ./config/alas.json, OpsiAbyssal.OpsiFleetFilter.Filter='Fleet-2 >         
+CallSubmarine > Fleet-3 > Fleet-1 > Fleet-1'                                                                           
+2026-07-31 17:39:54.024 | INFO | Save config ./config/alas.json, OpsiAbyssal.OpsiFleetFilter.Filter='Fleet-2 >         
+CallSubmarine > Fleet-3 > Fleet-1 > Fleet-4'                                                                           
+2026-07-31 17:40:06.864 | INFO | Save config ./config/alas.json, OpsiAbyssal.Scheduler.Enable=True                     
+2026-07-31 17:40:15.502 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 17:40:15.505 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 17:40:15.506 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 17:40:15.508 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 17:41:30.058 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 17:41:30.064 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 17:41:30.070 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 17:41:30.076 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 17:42:01.355 | INFO | Save config ./config/alas.json, OpsiAbyssal.OpsiAbyssal.ForceRun=True                 
+2026-07-31 17:42:26.158 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 17:42:26.160 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 17:42:26.161 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 17:42:26.162 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 17:42:29.401 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 17:42:29.408 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 17:42:29.415 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 17:42:29.419 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 17:42:40.849 | INFO | Save config ./config/alas.json, OpsiAbyssal.Scheduler.NextRun='2020-01-01 00:00:00',  
+OpsiAbyssal.Scheduler.Enable=True                                                                                      
+2026-07-31 17:43:16.747 | INFO | Save config ./config/alas.json, OpsiAbyssal.Scheduler.NextRun='2020-01-01 00:00:00'   
+2026-07-31 17:43:50.763 | INFO | End of task handler loop                                                              
+2026-07-31 17:43:50.765 | INFO | Finish task handler                                                                   
+2026-07-31 17:44:35.683 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:44:35.686 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:44:35.688 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:44:46.158 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:44:46.161 | INFO | Already up to date                                                                    
+2026-07-31 17:44:46.162 | INFO | No update                                                                             
+2026-07-31 17:49:46.142 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:49:46.152 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:49:46.155 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:49:56.889 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:49:56.891 | INFO | Already up to date                                                                    
+2026-07-31 17:49:56.893 | INFO | No update                                                                             
+2026-07-31 17:54:56.928 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 17:54:56.930 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 17:54:56.931 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 17:55:07.379 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 17:55:07.382 | INFO | Already up to date                                                                    
+2026-07-31 17:55:07.386 | INFO | No update                                                                             
+2026-07-31 18:00:07.404 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:00:07.406 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:00:07.407 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:00:17.868 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:00:17.871 | INFO | Already up to date                                                                    
+2026-07-31 18:00:17.872 | INFO | No update                                                                             
+2026-07-31 18:05:17.829 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:05:17.839 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:05:17.841 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:05:28.396 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:05:28.400 | INFO | Already up to date                                                                    
+2026-07-31 18:05:28.403 | INFO | No update                                                                             
+2026-07-31 18:10:28.421 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:10:28.424 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:10:28.426 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:10:38.851 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:10:38.856 | INFO | Already up to date                                                                    
+2026-07-31 18:10:38.858 | INFO | No update                                                                             
+2026-07-31 18:15:38.849 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:15:38.851 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:15:38.855 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:15:49.381 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:15:49.386 | INFO | Already up to date                                                                    
+2026-07-31 18:15:49.389 | INFO | No update                                                                             
+2026-07-31 18:20:49.401 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:20:49.403 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:20:49.404 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:20:59.887 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:20:59.889 | INFO | Already up to date                                                                    
+2026-07-31 18:20:59.890 | INFO | No update                                                                             
+2026-07-31 18:21:35.792 | INFO | [Server] cn                                                                           
+2026-07-31 18:21:35.794 | INFO | Using template config, which is read only                                             
+2026-07-31 18:21:35.975 | INFO | Init config watcher done.                                                             
+2026-07-31 18:21:36.227 | INFO | Init config watcher done.                                                             
+2026-07-31 18:21:36.229 | INFO | Add task <Switch_state_refresh (delay=2)>                                             
+2026-07-31 18:21:36.230 | INFO | Add task <set_aside_status (delay=2)>                                                 
+2026-07-31 18:21:36.231 | INFO | Add task <Switch_visibility_state_refresh (delay=15)>                                 
+2026-07-31 18:21:36.232 | INFO | Add task <Switch_update_state_refresh (delay=1)>                                      
+2026-07-31 18:21:36.233 | INFO | Start task handler                                                                    
+2026-07-31 18:21:36.234 | INFO | [Server] cn                                                                           
+2026-07-31 18:21:36.240 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 18:21:36.408 | INFO | Init config watcher done.                                                             
+2026-07-31 18:21:36.458 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 18:21:36.461 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 18:21:36.463 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 18:21:36.465 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 18:21:51.478 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 18:21:51.484 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 18:21:51.491 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 18:21:51.497 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 18:21:58.835 | INFO | Save config ./config/alas.json, OpsiAbyssal.Scheduler.NextRun='2020-01-01 00:00:00'   
+2026-07-31 18:25:59.892 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:25:59.899 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:25:59.903 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:26:05.150 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:26:05.155 | INFO | Already up to date                                                                    
+2026-07-31 18:26:05.158 | INFO | No update                                                                             
+2026-07-31 18:31:05.170 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:31:05.178 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:31:05.187 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:31:10.394 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:31:10.399 | INFO | Already up to date                                                                    
+2026-07-31 18:31:10.401 | INFO | No update                                                                             
+2026-07-31 18:33:59.202 | INFO | [Server] cn                                                                           
+2026-07-31 18:33:59.215 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 18:33:59.424 | INFO | Init config watcher done.                                                             
+2026-07-31 18:33:59.458 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 18:33:59.459 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 18:33:59.460 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 18:33:59.462 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 18:34:04.763 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 18:34:04.770 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 18:34:04.776 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 18:34:04.782 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 18:34:12.686 | INFO | Save config ./config/alas.json, OpsiAbyssal.Scheduler.NextRun='2020-01-01 00:00:00'   
+2026-07-31 18:36:10.410 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:36:10.413 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:36:10.414 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:36:20.903 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:36:20.904 | INFO | Already up to date                                                                    
+2026-07-31 18:36:20.905 | INFO | No update                                                                             
+2026-07-31 18:41:20.897 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:41:20.903 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:41:20.907 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:41:31.387 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:41:31.393 | INFO | Already up to date                                                                    
+2026-07-31 18:41:31.398 | INFO | No update                                                                             
+2026-07-31 18:45:33.888 | INFO | [Server] cn                                                                           
+2026-07-31 18:45:33.909 | INFO | Bind task ['General', 'Alas', '']                                                     
+2026-07-31 18:45:34.142 | INFO | Init config watcher done.                                                             
+2026-07-31 18:45:34.192 | INFO | Add task <Switch_scheduler_btn_refresh (delay=1)>                                     
+2026-07-31 18:45:34.194 | INFO | Add task <Switch_log_scroll_btn_refresh (delay=1)>                                    
+2026-07-31 18:45:34.195 | INFO | Add task <alas_update_overview_task (delay=10)>                                       
+2026-07-31 18:45:34.196 | INFO | Add task <put_log (delay=0.25)>                                                       
+2026-07-31 18:45:35.913 | INFO | End of log queue handler loop                                                         
+2026-07-31 18:45:35.917 | INFO | [alas] exited                                                                         
+2026-07-31 18:45:38.127 | INFO | Task <Switch_scheduler_btn_refresh (delay=1)> removed.                                
+2026-07-31 18:45:38.131 | INFO | Task <Switch_log_scroll_btn_refresh (delay=1)> removed.                               
+2026-07-31 18:45:38.134 | INFO | Task <alas_update_overview_task (delay=10)> removed.                                  
+2026-07-31 18:45:38.136 | INFO | Task <put_log (delay=0.25)> removed.                                                  
+2026-07-31 18:45:38.159 | INFO | End of task handler loop                                                              
+2026-07-31 18:45:38.162 | INFO | Finish task handler                                                                   
+2026-07-31 18:46:31.407 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:46:31.411 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:46:31.413 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:46:36.646 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:46:36.652 | INFO | Already up to date                                                                    
+2026-07-31 18:46:36.657 | INFO | No update                                                                             
+2026-07-31 18:51:36.676 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:51:36.683 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:51:36.687 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:51:47.139 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:51:47.147 | INFO | Already up to date                                                                    
+2026-07-31 18:51:47.151 | INFO | No update                                                                             
+2026-07-31 18:56:47.150 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 18:56:47.155 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 18:56:47.158 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 18:56:57.634 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 18:56:57.637 | INFO | Already up to date                                                                    
+2026-07-31 18:56:57.639 | INFO | No update                                                                             
+2026-07-31 19:01:57.627 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:01:57.634 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:01:57.637 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:02:02.912 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:02:02.918 | INFO | Already up to date                                                                    
+2026-07-31 19:02:02.923 | INFO | No update                                                                             
+2026-07-31 19:07:02.948 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:07:02.952 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:07:02.956 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:07:13.643 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:07:13.648 | INFO | Already up to date                                                                    
+2026-07-31 19:07:13.651 | INFO | No update                                                                             
+2026-07-31 19:12:13.609 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:12:13.617 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:12:13.623 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:12:18.953 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:12:18.960 | INFO | Already up to date                                                                    
+2026-07-31 19:12:18.963 | INFO | No update                                                                             
+2026-07-31 19:17:18.987 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:17:18.992 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:17:18.997 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:17:24.431 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:17:24.437 | INFO | Already up to date                                                                    
+2026-07-31 19:17:24.440 | INFO | No update                                                                             
+2026-07-31 19:22:24.431 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:22:24.438 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:22:24.440 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:22:29.709 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:22:29.716 | INFO | Already up to date                                                                    
+2026-07-31 19:22:29.718 | INFO | No update                                                                             
+2026-07-31 19:27:29.725 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:27:29.728 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:27:29.733 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:27:35.157 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:27:35.162 | INFO | Already up to date                                                                    
+2026-07-31 19:27:35.164 | INFO | No update                                                                             
+2026-07-31 19:32:35.199 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:32:35.205 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:32:35.208 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:32:40.660 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:32:40.666 | INFO | Already up to date                                                                    
+2026-07-31 19:32:40.669 | INFO | No update                                                                             
+2026-07-31 19:37:40.642 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:37:40.646 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:37:40.648 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:37:45.976 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:37:45.978 | INFO | Already up to date                                                                    
+2026-07-31 19:37:45.980 | INFO | No update                                                                             
+2026-07-31 19:42:45.983 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:42:45.989 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:42:45.992 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:42:56.634 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:42:56.641 | INFO | Already up to date                                                                    
+2026-07-31 19:42:56.645 | INFO | No update                                                                             
+2026-07-31 19:47:56.638 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:47:56.642 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:47:56.646 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:48:01.908 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:48:01.909 | INFO | Already up to date                                                                    
+2026-07-31 19:48:01.911 | INFO | No update                                                                             
+2026-07-31 19:53:01.914 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:53:01.919 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:53:01.922 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:53:12.397 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:53:12.399 | INFO | Already up to date                                                                    
+2026-07-31 19:53:12.400 | INFO | No update                                                                             
+2026-07-31 19:58:12.435 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 19:58:12.442 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 19:58:12.446 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 19:58:23.152 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 19:58:23.156 | INFO | Already up to date                                                                    
+2026-07-31 19:58:23.160 | INFO | No update                                                                             
+2026-07-31 20:03:23.142 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:03:23.145 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:03:23.146 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:03:33.633 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:03:33.639 | INFO | Already up to date                                                                    
+2026-07-31 20:03:33.642 | INFO | No update                                                                             
+2026-07-31 20:08:33.649 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:08:33.655 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:08:33.660 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:08:44.170 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:08:44.176 | INFO | Already up to date                                                                    
+2026-07-31 20:08:44.181 | INFO | No update                                                                             
+2026-07-31 20:13:44.165 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:13:44.170 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:13:44.172 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:13:49.402 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:13:49.407 | INFO | Already up to date                                                                    
+2026-07-31 20:13:49.410 | INFO | No update                                                                             
+2026-07-31 20:18:49.435 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:18:49.441 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:18:49.445 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:18:54.915 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:18:54.922 | INFO | Already up to date                                                                    
+2026-07-31 20:18:54.926 | INFO | No update                                                                             
+2026-07-31 20:23:54.927 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:23:54.933 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:23:54.937 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:24:00.180 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:24:00.186 | INFO | Already up to date                                                                    
+2026-07-31 20:24:00.190 | INFO | No update                                                                             
+2026-07-31 20:29:00.180 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:29:00.186 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:29:00.190 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:29:05.404 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:29:05.410 | INFO | Already up to date                                                                    
+2026-07-31 20:29:05.413 | INFO | No update                                                                             
+2026-07-31 20:34:05.443 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:34:05.449 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:34:05.453 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:34:16.171 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:34:16.177 | INFO | Already up to date                                                                    
+2026-07-31 20:34:16.181 | INFO | No update                                                                             
+2026-07-31 20:39:16.185 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:39:16.191 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:39:16.196 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:39:26.891 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:39:26.898 | INFO | Already up to date                                                                    
+2026-07-31 20:39:26.902 | INFO | No update                                                                             
+2026-07-31 20:44:26.886 | ERROR | Failed to get local commit: [Errno 2] No such file or directory:                     
+'/home/lrp/Games/AzurLaneAutoScript/.git/refs/remotes/origin/master'                                                   
+2026-07-31 20:44:26.888 | INFO | [CurrentCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                              
+2026-07-31 20:44:26.889 | INFO | Fetch url:                                                                            
+https://1818706573.cdn.123clouddisk.com/1818706573/pack/LmeSzinc_AzurLaneAutoScript_master/latest.json                 
+2026-07-31 20:44:32.139 | INFO | [LatestCommit] 82e195c3a9ee5a5f23d073c57dc88069c8f0a074                               
+2026-07-31 20:44:32.141 | INFO | Already up to date                                                                    
+2026-07-31 20:44:32.143 | INFO | No update                                                                             
+2026-07-31 20:44:35.568 | INFO | Start clearup                                                                         
+2026-07-31 20:44:35.570 | INFO | [alas] exited                                                                         
+2026-07-31 20:44:35.602 | INFO | End of task handler loop                                                              
+2026-07-31 20:44:35.603 | INFO | Finish task handler                                                                   
+2026-07-31 20:44:35.605 | INFO | Alas closed.                                                                          

@@ -1,0 +1,110 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                      OPSIOBSCURE                                                      
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════ OS INIT ═══════════════════════════════════════════════════════
+2026-07-30 10:00:06.178 | INFO | OS INIT                                                                               
+2026-07-30 10:00:06.182 | INFO | Already in os map                                                                     
+2026-07-30 10:00:06.183 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-30 10:00:06.187 | INFO | Get zone name                                                                         
+2026-07-30 10:00:06.207 | INFO | [MAP_NAME 0.012s] 利维浦                                                              
+2026-07-30 10:00:06.209 | INFO | Map name processed: 利维浦                                                            
+2026-07-30 10:00:06.212 | INFO | [Zone] [1|Liverpool]                                                                  
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-30 10:00:06.215 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-30 10:00:06.220 | INFO | No EMP debuff on current fleet                                                        
+2026-07-30 10:00:06.223 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-30 10:00:06.226 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-30 10:00:06.228 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-30 10:00:06.229 | INFO | Handle after auto search finished, solved=False                                       
+2026-07-30 10:00:06.231 | INFO | Current fleet is not afflicted with the low resolve debuff                            
+2026-07-30 10:00:06.232 | INFO | Ash beacon status: light                                                              
+2026-07-30 10:00:06.246 | INFO | [ASH_COLLECT_STATUS 0.012s] 200/200                                                   
+2026-07-30 10:00:06.258 | INFO | [ASH_DAILY_STATUS 0.010s] 100/200                                                     
+2026-07-30 10:00:06.260 | INFO | Ash beacon data reached the holding limit                                             
+2026-07-30 10:00:06.262 | INFO | Run auto search, question=True, rescan=False                                          
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-30 10:00:06.264 | INFO | OS AUTO SEARCH                                                                        
+2026-07-30 10:00:06.274 | INFO | Click (1247,  537) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-30 10:00:08.287 | INFO | OS auto search finished                                                               
+2026-07-30 10:00:08.290 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-30 10:00:08.294 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-30 10:00:08.298 | INFO | CLEAR QUESTION                                                                        
+2026-07-30 10:00:08.321 | WARNING | Wrong radar prediction is_question (1, 3) QU near (1, 2) PO                        
+2026-07-30 10:00:08.323 | INFO |             -- -- --                                                                  
+2026-07-30 10:00:08.324 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-30 10:00:08.325 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-30 10:00:08.326 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-30 10:00:08.327 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-30 10:00:08.329 | INFO | -- -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-30 10:00:08.330 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-30 10:00:08.331 | INFO |    -- -- -- -- -- PO -- -- --                                                         
+2026-07-30 10:00:08.332 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-30 10:00:08.334 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-30 10:00:08.335 | INFO |             -- -- --                                                                  
+2026-07-30 10:00:08.337 | INFO | No question mark above current fleet on this radar                                    
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-30 10:00:08.339 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-30 10:00:08.341 | INFO | No EMP debuff on current fleet                                                        
+2026-07-30 10:00:08.343 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-30 10:00:08.346 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-30 10:00:08.347 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-30 10:00:08.349 | INFO | Handle after auto search finished, solved=False                                       
+══════════════════════════════════════════════════ OS CLEAR OBSCURE ═══════════════════════════════════════════════════
+2026-07-30 10:00:08.351 | INFO | OS CLEAR OBSCURE                                                                      
+2026-07-30 10:00:08.352 | INFO | <<< OS GET NEXT OBSCURE >>>                                                           
+2026-07-30 10:00:08.354 | INFO | Storage enter                                                                         
+2026-07-30 10:00:08.358 | INFO | Click ( 661,  678) @ STORAGE_ENTER                                                    
+2026-07-30 10:00:09.464 | INFO | <<< STORAGE LOGGER USE ALL >>>                                                        
+2026-07-30 10:00:09.468 | INFO | STORATE_SCROLL set to 1.0                                                             
+2026-07-30 10:00:09.472 | INFO | [STORATE_SCROLL] 0.00 (128.5-129.0)/(487-258)                                         
+2026-07-30 10:00:09.476 | INFO | Swipe (1258,  222) -> (1264,  574)                                                    
+2026-07-30 10:00:09.992 | INFO | [STORATE_SCROLL] 1.00 (357.0-129.5)/(487-259)                                         
+2026-07-30 10:00:10.076 | INFO | [Storage_logger] 0                                                                    
+2026-07-30 10:00:10.078 | INFO | All loggers in storage have been used                                                 
+2026-07-30 10:00:10.079 | INFO | <<< STORAGE CHECKOUT ITEM OBSCURE >>>                                                 
+2026-07-30 10:00:10.081 | INFO | STORATE_SCROLL set to 0.0                                                             
+2026-07-30 10:00:10.083 | INFO | [STORATE_SCROLL] 1.00 (357.0-129.5)/(487-259)                                         
+2026-07-30 10:00:10.084 | INFO | Swipe (1258,  447) -> (1263,  117)                                                    
+2026-07-30 10:00:10.597 | INFO | [STORATE_SCROLL] 0.00 (128.5-129.0)/(487-258)                                         
+2026-07-30 10:00:10.615 | INFO | [Storage_OBSCURE] 20                                                                  
+2026-07-30 10:00:10.617 | INFO | Click ( 204,  165) @ TEMPLATE_STORAGE_OBSCURE                                         
+2026-07-30 10:00:10.901 | INFO | Click ( 609,  502) @ STORAGE_COORDINATE_CHECKOUT                                      
+2026-07-30 10:01:10.939 | INFO | Function calls:                                                                       
+      threading.py L890 _bootstrap()                                                                                   
+      threading.py L926 _bootstrap_inner()                                                                             
+      threading.py L870 run()                                                                                          
+    threadbased.py L254 run()                                                                                          
+         output.py L801 click_callback()                                                                               
+            app.py L457 <lambda>                                                                                       
+process_manager.py  L51 start()                                                                                        
+        process.py L112 start()                                                                                        
+        context.py L223 _Popen()                                                                                       
+        context.py L277 _Popen()                                                                                       
+     popen_fork.py  L20 __init__()                                                                                     
+     popen_fork.py  L74 _launch()                                                                                      
+        process.py L297 _bootstrap()                                                                                   
+        process.py  L99 run()                                                                                          
+process_manager.py L166 run_process()                                                                                  
+           alas.py L555 loop()                                                                                         
+           alas.py  L69 run()                                                                                          
+           alas.py L319 opsi_obscure()                                                                                 
+         os_run.py  L69 opsi_obscure()                                                                                 
+        obscure.py  L44 os_obscure()                                                                                   
+        obscure.py  L17 clear_obscure()                                                                                
+        storage.py L253 storage_get_next_item()                                                                        
+        storage.py L227 storage_checkout_item()                                                                        
+        storage.py L169 _storage_coordinate_checkout()                                                                 
+           base.py L169 loop()                                                                                         
+         device.py L194 screenshot()                                                                                   
+         device.py L256 stuck_record_check()                                                                           
+         device.py  L43 show_function_call()                                                                           
+2026-07-30 10:01:10.950 | WARNING | Wait too long                                                                      
+2026-07-30 10:01:10.951 | WARNING | Waiting for {'STORAGE_COORDINATE_CHECKOUT', 'ZONE_DANGEROUS', 'ZONE_SAFE',         
+'ZONE_OBSCURE', 'ZONE_ABYSSAL', 'POPUP_CONFIRM_WHITE', 'ZONE_STRONGHOLD', 'POPUP_CANCEL', 'ZONE_ARCHIVE',              
+'STORAGE_CHECK'}                                                                                                       
+2026-07-30 10:01:10.971 | INFO | newCommandTimeout updated to 168h0m0s                                                 
+2026-07-30 10:01:10.973 | INFO | [u2.Device] Device(atx_agent_url=http://127.0.0.1:48289)                              
+2026-07-30 10:01:11.149 | INFO | [Package_name] com.bilibili.blhx.mi                                                   
+2026-07-30 10:01:11.153 | ERROR | GameStuckError: Wait too long                                                        
+2026-07-30 10:01:11.156 | WARNING | Saving error: ./log/error/1785376871156                                            

@@ -1,0 +1,62 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                        RESTART                                                        
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+2026-07-30 10:01:21.492 | INFO | <<< APP RESTART >>>                                                                   
+2026-07-30 10:01:21.499 | INFO | App stop: com.bilibili.blhx.mi                                                        
+2026-07-30 10:01:21.596 | INFO | App start: com.bilibili.blhx.mi                                                       
+2026-07-30 10:01:21.612 | INFO | [ro.product.brand] waydroid                                                           
+2026-07-30 10:01:21.660 | INFO | handle_app_login                                                                      
+2026-07-30 10:01:21.662 | INFO | Screenshot interval set to 1.0s                                                       
+2026-07-30 10:01:21.663 | INFO | <<< APP LOGIN >>>                                                                     
+2026-07-30 10:01:21.719 | INFO | [Device Orientation] 0 (Normal)                                                       
+2026-07-30 10:01:27.501 | INFO | [Device Orientation] 0 (Normal)                                                       
+2026-07-30 10:01:32.554 | INFO | [Device Orientation] 0 (Normal)                                                       
+2026-07-30 10:01:38.542 | INFO | [Device Orientation] 0 (Normal)                                                       
+2026-07-30 10:01:44.542 | INFO | [Device Orientation] 0 (Normal)                                                       
+2026-07-30 10:01:50.548 | INFO | [Device Orientation] 0 (Normal)                                                       
+2026-07-30 10:01:51.531 | INFO | Click ( 779,  514) @ POPUP_CONFIRM_LOGIN                                              
+2026-07-30 10:01:52.525 | INFO | Click ( 463,  340) @ LOGIN_CHECK                                                      
+2026-07-30 10:01:52.578 | INFO | Login success                                                                         
+2026-07-30 10:01:57.530 | INFO | Click ( 464,  350) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:02.544 | INFO | Click ( 486,  340) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:08.536 | INFO | Click ( 482,  376) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:13.540 | INFO | Click ( 498,  377) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:18.557 | INFO | Click ( 497,  369) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:24.540 | INFO | Click ( 483,  348) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:30.545 | INFO | Click ( 467,  358) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:35.560 | INFO | Click ( 457,  370) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:40.568 | INFO | Click ( 473,  364) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:46.570 | INFO | Click ( 466,  338) @ LOGIN_CHECK                                                      
+2026-07-30 10:02:52.577 | INFO | Function calls:                                                                       
+      threading.py L890 _bootstrap()                                                                                   
+      threading.py L926 _bootstrap_inner()                                                                             
+      threading.py L870 run()                                                                                          
+    threadbased.py L254 run()                                                                                          
+         output.py L801 click_callback()                                                                               
+            app.py L457 <lambda>                                                                                       
+process_manager.py  L51 start()                                                                                        
+        process.py L112 start()                                                                                        
+        context.py L223 _Popen()                                                                                       
+        context.py L277 _Popen()                                                                                       
+     popen_fork.py  L20 __init__()                                                                                     
+     popen_fork.py  L74 _launch()                                                                                      
+        process.py L297 _bootstrap()                                                                                   
+        process.py  L99 run()                                                                                          
+process_manager.py L166 run_process()                                                                                  
+           alas.py L555 loop()                                                                                         
+           alas.py  L69 run()                                                                                          
+           alas.py L167 restart()                                                                                      
+          login.py L168 app_restart()                                                                                  
+          login.py L150 handle_app_login()                                                                             
+          login.py  L59 _handle_app_login()                                                                            
+        control.py  L37 click()                                                                                        
+         device.py L269 handle_control_check()                                                                         
+         device.py L305 click_record_check()                                                                           
+         device.py  L43 show_function_call()                                                                           
+2026-07-30 10:02:52.586 | WARNING | Too many click for a button: LOGIN_CHECK                                           
+2026-07-30 10:02:52.588 | WARNING | History click: ['POPUP_CONFIRM_LOGIN', 'LOGIN_CHECK', 'LOGIN_CHECK', 'LOGIN_CHECK',
+'LOGIN_CHECK', 'LOGIN_CHECK', 'LOGIN_CHECK', 'LOGIN_CHECK', 'LOGIN_CHECK', 'LOGIN_CHECK', 'LOGIN_CHECK', 'LOGIN_CHECK',
+'LOGIN_CHECK']                                                                                                         
+2026-07-30 10:02:52.590 | INFO | Screenshot interval set to 0.3s                                                       
+2026-07-30 10:02:52.592 | ERROR | GameTooManyClickError: Too many click for a button: LOGIN_CHECK                      
+2026-07-30 10:02:52.594 | WARNING | Saving error: ./log/error/1785376972594                                            

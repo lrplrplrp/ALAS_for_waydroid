@@ -1,0 +1,70 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                     OPSIASHBEACON                                                     
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+2026-07-30 08:56:24.592 | INFO | <<< UI ENSURE >>>                                                                     
+2026-07-30 08:56:24.595 | INFO | UI get current page                                                                   
+2026-07-30 08:56:24.607 | INFO | [UI] page_mission                                                                     
+2026-07-30 08:56:24.609 | INFO | Goto page_reward                                                                      
+2026-07-30 08:56:24.611 | INFO | <<< UI GOTO PAGE_REWARD >>>                                                           
+2026-07-30 08:56:24.620 | INFO | Page switch: page_mission -> page_main                                                
+2026-07-30 08:56:24.622 | INFO | Click (1252,   28) @ GOTO_MAIN                                                        
+2026-07-30 08:56:25.479 | INFO | Page switch: page_main_white -> page_reward                                           
+2026-07-30 08:56:25.482 | INFO | Click (  23,  243) @ MAIN_GOTO_REWARD_WHITE                                           
+2026-07-30 08:56:25.776 | INFO | Page arrive: page_reward                                                              
+2026-07-30 08:56:25.781 | INFO | <<< META BEACON ATTACK >>>                                                            
+2026-07-30 08:56:25.785 | INFO | Ensure beacon attack page                                                             
+2026-07-30 08:56:26.096 | INFO | Click ( 614,  351) @ META_ENTRANCE                                                    
+2026-07-30 08:56:26.670 | INFO | In meta page                                                                          
+2026-07-30 08:56:26.686 | INFO | Meta state:ATTACKING                                                                  
+2026-07-30 08:56:26.689 | INFO | Click ( 940,  664) @ HELP_ENTER                                                       
+2026-07-30 08:56:26.990 | INFO | Click ( 882,  302) @ HELP_3                                                           
+2026-07-30 08:56:27.270 | INFO | Click ( 684,  377) @ HELP_2                                                           
+2026-07-30 08:56:27.483 | INFO | Click ( 459,  345) @ HELP_1                                                           
+2026-07-30 08:56:27.538 | INFO | Click ( 852,  519) @ HELP_CONFIRM                                                     
+2026-07-30 08:56:27.737 | INFO | In meta details page, should switch to damage page                                    
+2026-07-30 08:56:27.740 | INFO | Click ( 982,  116) @ META_INNER_PAGE_NOT_DAMAGE                                       
+2026-07-30 08:56:28.305 | INFO | Already in meta damage page                                                           
+2026-07-30 08:56:28.322 | INFO | [META_DAMAGE 0.015s] 0                                                                
+────────────────────────────────────────────────── BEGIN META COMBAT ──────────────────────────────────────────────────
+2026-07-30 08:56:28.330 | INFO | BEGIN META COMBAT                                                                     
+2026-07-30 08:56:28.333 | INFO | Combat preparation.                                                                   
+2026-07-30 08:56:28.351 | INFO | Click (1094,  668) @ ASH_START                                                        
+2026-07-30 08:56:28.908 | INFO | [Automation] ON                                                                       
+2026-07-30 08:56:28.913 | INFO | Click (1135,  638) @ BATTLE_PREPARATION                                               
+2026-07-30 08:59:29.034 | INFO | Function calls:                                                                       
+      threading.py L890 _bootstrap()                                                                                   
+      threading.py L926 _bootstrap_inner()                                                                             
+      threading.py L870 run()                                                                                          
+    threadbased.py L254 run()                                                                                          
+         output.py L801 click_callback()                                                                               
+            app.py L457 <lambda>                                                                                       
+process_manager.py  L51 start()                                                                                        
+        process.py L112 start()                                                                                        
+        context.py L223 _Popen()                                                                                       
+        context.py L277 _Popen()                                                                                       
+     popen_fork.py  L20 __init__()                                                                                     
+     popen_fork.py  L74 _launch()                                                                                      
+        process.py L297 _bootstrap()                                                                                   
+        process.py  L99 run()                                                                                          
+process_manager.py L166 run_process()                                                                                  
+           alas.py L555 loop()                                                                                         
+           alas.py  L69 run()                                                                                          
+           alas.py L299 opsi_ash_beacon()                                                                              
+           meta.py L497 run()                                                                                          
+           meta.py L493 _begin_beacon()                                                                                
+           meta.py L126 _attack_meta()                                                                                 
+           meta.py L167 _make_an_attack()                                                                              
+            ash.py  L80 combat()                                                                                       
+         combat.py L665 combat()                                                                                       
+         combat.py L242 combat_preparation()                                                                           
+           base.py L169 loop()                                                                                         
+         device.py L194 screenshot()                                                                                   
+         device.py L256 stuck_record_check()                                                                           
+         device.py  L43 show_function_call()                                                                           
+2026-07-30 08:59:29.041 | WARNING | Wait too long                                                                      
+2026-07-30 08:59:29.042 | WARNING | Waiting for {'AUTOMATION_CONFIRM_CHECK', 'GAME_TIPS4', 'GAME_TIPS3', 'GAME_TIPS',  
+'GET_ITEMS_1', 'BEACON_EMPTY', 'BATTLE_PREPARATION', 'ASH_SHOWDOWN', 'ASH_START', 'GET_ITEMS_3', 'BEACON_REWARD',      
+'RETIRE_APPEAR_1', 'PAUSE', 'GET_ITEMS_2', 'STORY_CLOSE', 'STORY_SKIP_3', 'IN_RETIREMENT_CHECK'}                       
+2026-07-30 08:59:29.091 | INFO | [Package_name] com.bilibili.blhx.mi                                                   
+2026-07-30 08:59:29.092 | ERROR | GameStuckError: Wait too long                                                        
+2026-07-30 08:59:29.094 | WARNING | Saving error: ./log/error/1785373169094                                            

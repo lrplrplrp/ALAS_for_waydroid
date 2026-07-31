@@ -1,0 +1,151 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                 OPSIMEOWFFICERFARMING                                                 
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════ OS INIT ═══════════════════════════════════════════════════════
+2026-07-31 09:36:39.959 | INFO | OS INIT                                                                               
+2026-07-31 09:36:39.963 | INFO | Already in os map                                                                     
+2026-07-31 09:36:39.966 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-31 09:36:39.971 | INFO | Get zone name                                                                         
+2026-07-31 09:36:40.008 | INFO | [MAP_NAME 0.023s] 直布罗特                                                            
+2026-07-31 09:36:40.012 | INFO | Map name processed: 直布罗特                                                          
+2026-07-31 09:36:40.017 | INFO | [Zone] [2|Gibraltar]                                                                  
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-31 09:36:40.023 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-31 09:36:40.029 | INFO | No EMP debuff on current fleet                                                        
+2026-07-31 09:36:40.033 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-31 09:36:40.036 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-31 09:36:40.038 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-31 09:36:40.039 | INFO | Handle after auto search finished, solved=False                                       
+2026-07-31 09:36:40.041 | INFO | Current fleet is not afflicted with the low resolve debuff                            
+2026-07-31 09:36:40.042 | INFO | Ash beacon status: light                                                              
+2026-07-31 09:36:40.052 | INFO | [ASH_COLLECT_STATUS 0.009s] 200/200                                                   
+2026-07-31 09:36:40.062 | INFO | [ASH_DAILY_STATUS 0.008s] 0/200                                                       
+2026-07-31 09:36:40.064 | INFO | Ash beacon data reached the holding limit                                             
+2026-07-31 09:36:40.065 | INFO | Run auto search, question=True, rescan=False                                          
+─────────────────────────────────────────────────── OS AUTO SEARCH ────────────────────────────────────────────────────
+2026-07-31 09:36:40.067 | INFO | OS AUTO SEARCH                                                                        
+2026-07-31 09:36:40.077 | INFO | Click (1254,  542) @ AUTO_SEARCH_OS_MAP_OPTION_OFF                                    
+2026-07-31 09:36:42.054 | INFO | OS auto search finished                                                               
+2026-07-31 09:36:42.057 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-31 09:36:42.060 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+─────────────────────────────────────────────────── CLEAR QUESTION ────────────────────────────────────────────────────
+2026-07-31 09:36:42.063 | INFO | CLEAR QUESTION                                                                        
+2026-07-31 09:36:42.084 | WARNING | Wrong radar prediction is_question (-5, 1) QU near (-5, 0) PO                      
+2026-07-31 09:36:42.087 | INFO |             -- -- --                                                                  
+2026-07-31 09:36:42.088 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-31 09:36:42.090 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-31 09:36:42.091 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-31 09:36:42.092 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-31 09:36:42.093 | INFO | PO -- -- -- -- FL -- -- -- -- --                                                      
+2026-07-31 09:36:42.095 | INFO | -- -- -- -- -- -- -- -- -- -- --                                                      
+2026-07-31 09:36:42.096 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-31 09:36:42.097 | INFO |    -- -- -- -- -- -- -- -- --                                                         
+2026-07-31 09:36:42.098 | INFO |       -- -- -- -- -- -- --                                                            
+2026-07-31 09:36:42.100 | INFO |             -- -- --                                                                  
+2026-07-31 09:36:42.101 | INFO | No question mark above current fleet on this radar                                    
+────────────────────────────────────────────────── AFTER AUTO SEARCH ──────────────────────────────────────────────────
+2026-07-31 09:36:42.104 | INFO | AFTER AUTO SEARCH                                                                     
+2026-07-31 09:36:42.106 | INFO | No EMP debuff on current fleet                                                        
+2026-07-31 09:36:42.108 | INFO | [HP]  98%  98%  98%  98%  98%  98%                                                    
+2026-07-31 09:36:42.110 | INFO | [Repair icon] [False, False, False, False, False, False]                              
+2026-07-31 09:36:42.112 | INFO | No ship found to be below threshold 40%, continue OS exploration                      
+2026-07-31 09:36:42.114 | INFO | Handle after auto search finished, solved=False                                       
+════════════════════════════════════════ OS MEOWFFICER FARMING, HAZARD_LEVEL=5 ════════════════════════════════════════
+2026-07-31 09:36:42.117 | INFO | OS MEOWFFICER FARMING, HAZARD_LEVEL=5                                                 
+2026-07-31 09:36:42.118 | INFO | [OpsiNextReset] 2026-08-01 00:00:00                                                   
+2026-07-31 09:36:42.120 | INFO | [ResetRemain] 0                                                                       
+2026-07-31 09:36:42.121 | INFO | Just less than 1 day to OpSi reset, set ActionPointPreserve to 0 temporarily          
+2026-07-31 09:36:42.122 | INFO | [OpsiNextReset] 2026-08-01 00:00:00                                                   
+2026-07-31 09:36:42.123 | INFO | [OpsiExplore] (True, datetime.datetime(2026, 8, 1, 0, 0))                             
+2026-07-31 09:36:42.125 | INFO | Not in OpsiExplore, able to do OpsiDaily                                              
+2026-07-31 09:36:42.126 | INFO | [OS_ACTION_POINT_PRESERVE] 0                                                          
+2026-07-31 09:36:42.130 | INFO | Click ( 907,   39) @ ACTION_POINT_REMAIN_OS                                           
+2026-07-31 09:36:43.303 | INFO | [Amount_ocr 0.038s] [24820, 3, 0, 0]                                                  
+2026-07-31 09:36:43.315 | INFO | [ACTION_POINT_REMAIN 0.009s] 30                                                       
+2026-07-31 09:36:43.318 | INFO | Action points: 30(90), oil: 24820                                                     
+2026-07-31 09:36:43.319 | INFO | Having enough action points                                                           
+2026-07-31 09:36:43.324 | INFO | Click ( 444,  545) @ ACTION_POINT_CANCEL                                              
+══════════════════════════════════════════ OS MEOWFFICER FARMING, ZONE_ID=73 ══════════════════════════════════════════
+2026-07-31 09:36:43.580 | INFO | OS MEOWFFICER FARMING, ZONE_ID=73                                                     
+2026-07-31 09:36:43.583 | INFO | <<< GLOBE GOTO: [73|MEDITERRANEE C] >>>                                               
+2026-07-31 09:36:43.594 | INFO | Click (1022,  667) @ MAP_GOTO_GLOBE                                                   
+2026-07-31 09:36:46.253 | INFO | Swipe ( 471,  444) -> ( 521,  391)                                                    
+2026-07-31 09:36:47.802 | INFO | Loading OS globe map                                                                  
+2026-07-31 09:36:47.998 | INFO | [homo_storage] ((4, 3), [(445, 180), (879, 180), (376, 497), (963, 497)])             
+2026-07-31 09:36:48.077 | INFO |           globe_center: (1871.0, 1048.0)                                              
+2026-07-31 09:36:48.078 | INFO | 0.077s      similarity: 0.523                                                         
+2026-07-31 09:36:48.080 | INFO | [Globe_center] 2                                                                      
+2026-07-31 09:36:48.081 | INFO | Globe focus_to: 73                                                                    
+2026-07-31 09:36:48.083 | INFO | Swipe ( 766,  512) -> ( 593,  459)                                                    
+2026-07-31 09:36:48.897 | INFO |           globe_center: (2029.0, 1106.0)                                              
+2026-07-31 09:36:48.898 | INFO | 0.084s      similarity: 0.469                                                         
+2026-07-31 09:36:48.900 | INFO | [Globe_center] 71                                                                     
+2026-07-31 09:36:48.901 | INFO | Click ( 912,  396) @ ZONE_73                                                          
+2026-07-31 09:36:49.493 | INFO |           globe_center: (2381.0, 1076.0)                                              
+2026-07-31 09:36:49.495 | INFO | 0.085s      similarity: 0.375                                                         
+2026-07-31 09:36:49.496 | INFO | [Globe_center] 72                                                                     
+2026-07-31 09:36:50.090 | INFO |           globe_center: (2445.0, 1070.0)                                              
+2026-07-31 09:36:50.092 | INFO | 0.086s      similarity: 0.184                                                         
+2026-07-31 09:36:50.093 | INFO | [Globe_center] 72                                                                     
+2026-07-31 09:36:50.702 | INFO |           globe_center: (2445.0, 1070.0)                                              
+2026-07-31 09:36:50.704 | INFO | 0.083s      similarity: 0.177                                                         
+2026-07-31 09:36:50.705 | INFO | [Globe_center] 72                                                                     
+2026-07-31 09:36:50.708 | INFO | [Globe_pinned] [73|Mediterranee C]                                                    
+2026-07-31 09:36:50.712 | INFO | <<< UI CLICK >>>                                                                      
+2026-07-31 09:36:50.728 | INFO | Click ( 140,  348) @ ZONE_SWITCH                                                      
+2026-07-31 09:36:51.524 | INFO | [Zone_selection] [SELECT_DANGEROUS, SELECT_SAFE, SELECT_OBSCURE, SELECT_ABYSSAL]      
+2026-07-31 09:36:51.526 | INFO | Zone select: SELECT_SAFE                                                              
+2026-07-31 09:36:51.530 | INFO | Click ( 143,  394) @ SELECT_SAFE                                                      
+2026-07-31 09:36:52.120 | INFO | Click ( 487,  303) @ ZONE_ENTRANCE                                                    
+2026-07-31 09:36:53.311 | INFO | <<< ZONE INIT >>>                                                                     
+2026-07-31 09:36:53.315 | INFO | Get zone name                                                                         
+2026-07-31 09:36:53.358 | INFO | [MAP_NAME 0.033s] 陆间海C-安全海域                                                    
+2026-07-31 09:36:53.363 | INFO | Map name processed: 陆间海C                                                           
+2026-07-31 09:36:53.366 | INFO | [Zone] [73|Mediterranee C]                                                            
+2026-07-31 09:36:53.369 | INFO | <<< FLEET SET TO 1 >>>                                                                
+2026-07-31 09:36:53.380 | INFO | Ensure fleet to be 1                                                                  
+2026-07-31 09:36:53.384 | INFO | Click ( 299,  665) @ FLEET_CHOOSE                                                     
+2026-07-31 09:36:56.621 | INFO | Click ( 299,  667) @ FLEET_CHOOSE                                                     
+2026-07-31 09:36:59.930 | INFO | Click ( 323,  673) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:03.225 | INFO | Click ( 312,  671) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:06.530 | INFO | Click ( 326,  673) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:09.851 | INFO | Click ( 297,  668) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:13.128 | INFO | Click ( 336,  663) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:16.431 | INFO | Click ( 320,  660) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:19.742 | INFO | Click ( 313,  666) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:23.049 | INFO | Click ( 318,  681) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:26.340 | INFO | Click ( 299,  670) @ FLEET_CHOOSE                                                     
+2026-07-31 09:37:29.653 | INFO | Function calls:                                                                       
+         threading.py L890 _bootstrap()                                                                                
+         threading.py L926 _bootstrap_inner()                                                                          
+         threading.py L870 run()                                                                                       
+       threadbased.py L254 run()                                                                                       
+            output.py L801 click_callback()                                                                            
+               app.py L457 <lambda>                                                                                    
+   process_manager.py  L51 start()                                                                                     
+           process.py L112 start()                                                                                     
+           context.py L223 _Popen()                                                                                    
+           context.py L277 _Popen()                                                                                    
+        popen_fork.py  L20 __init__()                                                                                  
+        popen_fork.py  L74 _launch()                                                                                   
+           process.py L297 _bootstrap()                                                                                
+           process.py  L99 run()                                                                                       
+   process_manager.py L166 run_process()                                                                               
+              alas.py L555 loop()                                                                                      
+              alas.py  L69 run()                                                                                       
+              alas.py L339 opsi_meowfficer_farming()                                                                   
+            os_run.py  L47 opsi_meowfficer_farming()                                                                   
+meowfficer_farming.py  L87 os_meowfficer_farming()                                                                     
+             fleet.py L498 fleet_set()                                                                                 
+map_fleet_selector.py L184 ensure_to_be()                                                                              
+map_fleet_selector.py L111 open()                                                                                      
+           control.py  L37 click()                                                                                     
+            device.py L269 handle_control_check()                                                                      
+            device.py L305 click_record_check()                                                                        
+            device.py  L43 show_function_call()                                                                        
+2026-07-31 09:37:29.667 | WARNING | Too many click for a button: FLEET_CHOOSE                                          
+2026-07-31 09:37:29.672 | WARNING | History click: ['ZONE_SWITCH', 'SELECT_SAFE', 'ZONE_ENTRANCE', 'FLEET_CHOOSE',     
+'FLEET_CHOOSE', 'FLEET_CHOOSE', 'FLEET_CHOOSE', 'FLEET_CHOOSE', 'FLEET_CHOOSE', 'FLEET_CHOOSE', 'FLEET_CHOOSE',        
+'FLEET_CHOOSE', 'FLEET_CHOOSE', 'FLEET_CHOOSE', 'FLEET_CHOOSE']                                                        
+2026-07-31 09:37:29.676 | ERROR | GameTooManyClickError: Too many click for a button: FLEET_CHOOSE                     
+2026-07-31 09:37:29.679 | WARNING | Saving error: ./log/error/1785461849679                                            

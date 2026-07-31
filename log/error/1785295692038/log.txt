@@ -1,0 +1,810 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                                      COMMISSION                                                       
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+2026-07-29 11:28:08.320 | INFO | Current hosts: ['192.168.21.8', '172.18.0.1', '192.168.240.1']                        
+2026-07-29 11:28:08.321 | INFO | Connecting to local network device, using host 192.168.240.1                          
+2026-07-29 11:28:08.323 | INFO | Reverse server listening on 192.168.240.1:20996, client can send data to              
+192.168.240.1:20996                                                                                                    
+2026-07-29 11:28:08.327 | INFO | [Device Orientation] 0 (Normal)                                                       
+2026-07-29 11:28:08.332 | INFO | [nc command] ['nc']                                                                   
+2026-07-29 11:28:08.431 | INFO | ^ 10 1280 720 255                                                                     
+2026-07-29 11:28:08.433 | INFO | $ 255                                                                                 
+2026-07-29 11:28:08.435 | INFO | MaaTouch stream connected                                                             
+2026-07-29 11:28:08.436 | INFO | max_contact: 10; max_x: 1280; max_y: 720; max_pressure: 255                           
+2026-07-29 11:28:08.443 | INFO | [Screen_size] 1280x720                                                                
+2026-07-29 11:28:08.560 | INFO | early_ocr_import call                                                                 
+2026-07-29 11:28:08.562 | INFO | early_ocr_import start                                                                
+2026-07-29 11:28:08.563 | INFO | <<< UI ENSURE >>>                                                                     
+2026-07-29 11:28:08.566 | INFO | UI get current page                                                                   
+2026-07-29 11:28:08.567 | INFO | Loading OCR dependencies                                                              
+2026-07-29 11:28:08.580 | INFO | [UI] page_main                                                                        
+2026-07-29 11:28:08.586 | INFO | Goto page_reward                                                                      
+2026-07-29 11:28:08.590 | INFO | <<< UI GOTO PAGE_REWARD >>>                                                           
+2026-07-29 11:28:08.605 | INFO | Page switch: page_main_white -> page_reward                                           
+2026-07-29 11:28:08.606 | INFO | Click (  21,  247) @ MAIN_GOTO_REWARD_WHITE                                           
+2026-07-29 11:28:09.094 | INFO | Page arrive: page_reward                                                              
+2026-07-29 11:28:09.096 | INFO | <<< REWARD RECEIVE >>>                                                                
+2026-07-29 11:28:09.104 | INFO | Click ( 455,  285) @ REWARD_GOTO_COMMISSION_WHITE                                     
+═══════════════════════════════════════════════════ COMMISSION SCAN ═══════════════════════════════════════════════════
+2026-07-29 11:28:09.690 | INFO | COMMISSION SCAN                                                                       
+2026-07-29 11:28:09.692 | INFO | Commission_switch set to urgent                                                       
+2026-07-29 11:28:09.693 | INFO | [Commission_switch] daily                                                             
+2026-07-29 11:28:09.694 | INFO | Click (  58,  262) @ COMMISSION_URGENT                                                
+2026-07-29 11:28:09.990 | INFO | [Commission_switch] unknown                                                           
+2026-07-29 11:28:10.297 | INFO | [Commission_switch] urgent                                                            
+───────────────────────────────────────────────────── SCAN DAILY ──────────────────────────────────────────────────────
+2026-07-29 11:28:10.303 | INFO | SCAN DAILY                                                                            
+2026-07-29 11:28:10.305 | INFO | Commission_switch set to daily                                                        
+2026-07-29 11:28:10.306 | INFO | [Commission_switch] urgent                                                            
+2026-07-29 11:28:10.308 | INFO | Click (  49,  171) @ COMMISSION_DAILY                                                 
+2026-07-29 11:28:10.601 | INFO | [Commission_switch] daily                                                             
+2026-07-29 11:28:10.604 | INFO | [COMMISSION_SCROLL_AREA] 0.01 (253.0-252.5)/(599-505)                                 
+2026-07-29 11:28:10.920 | INFO | COMMISSION_SCROLL_AREA set to 0.0                                                     
+2026-07-29 11:28:10.925 | INFO | [COMMISSION_SCROLL_AREA] 0.01 (253.0-252.5)/(599-505)                                 
+2026-07-29 11:28:10.931 | INFO | <<< COMMISSION DETECT >>>                                                             
+2026-07-29 11:28:10.937 | INFO | Loading OCR dependencies                                                              
+2026-07-29 11:28:10.944 | ERROR | OSError:                                                                             
+/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/libmxnet.so: cannot enable executable stack as      
+shared object requires: Invalid argument                                                                               
+╭───────────────────────────────────────── Traceback (most recent call last) ─────────────────────────────────────────╮
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/alas.py:69 in run                                                                │
+│                                                                                                                     │
+│    66 │   │   try:                                                                                                  │
+│    67 │   │   │   if not skip_first_screenshot:                                                                     │
+│    68 │   │   │   │   self.device.screenshot()                                                                      │
+│ ❱  69 │   │   │   self.__getattribute__(command)()                                                                  │
+│    70 │   │   │   return True                                                                                       │
+│    71 │   │   except TaskEnd:                                                                                       │
+│    72 │   │   │   return True                                                                                       │
+│                                                                                                                     │
+│ ╭──────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────╮ │
+│ │               command = 'commission'                                                                            │ │
+│ │                     e = OSError('/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/libmxnet.s… │ │
+│ │                         cannot enable executable stack as shared object requires: Invalid argument')            │ │
+│ │                  self = <alas.AzurLaneAutoScript object at 0x7f05ab586c50>                                      │ │
+│ │ skip_first_screenshot = False                                                                                   │ │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│ /home/lrp/Games/AzurLaneAutoScript/alas.py:190 in commission                                                        │
+│                                                                                                                     │
+│   187 │                                                                                                             │
+│   188 │   def commission(self):                                                                                     │
+│   189 │   │   from module.commission.commission import RewardCommission                                             │
+│ ❱ 190 │   │   RewardCommission(config=self.config, device=self.device).run()                                        │
+│   191 │                                                                                                             │
+│   192 │   def tactical(self):                                                                                       │
+│   193 │   │   from module.tactical.tactical_class import RewardTacticalClass                                        │
+│                                                                                                                     │
+│ ╭────────────────────────────────── locals ──────────────────────────────────╮                                      │
+│ │ RewardCommission = <class 'module.commission.commission.RewardCommission'> │                                      │
+│ │             self = <alas.AzurLaneAutoScript object at 0x7f05ab586c50>      │                                      │
+│ ╰────────────────────────────────────────────────────────────────────────────╯                                      │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/commission/commission.py:615 in run                                       │
+│                                                                                                                     │
+│   612 │   │   # info_bar appears when get ship in Launch Ceremony commissions                                       │
+│   613 │   │   # This is a game bug, the info_bar shows get ship, will appear over and over                          │
+│       again, until you click get_ship.                                                                              │
+│   614 │   │   self.handle_info_bar()                                                                                │
+│ ❱ 615 │   │   self.commission_start()                                                                               │
+│   616 │   │                                                                                                         │
+│   617 │   │   # Scheduler                                                                                           │
+│   618 │   │   total = self.daily.add_by_eq(self.urgent)                                                             │
+│                                                                                                                     │
+│ ╭──────────────────────────────────── locals ─────────────────────────────────────╮                                 │
+│ │ self = <module.commission.commission.RewardCommission object at 0x7f0565b4ad90> │                                 │
+│ ╰─────────────────────────────────────────────────────────────────────────────────╯                                 │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/commission/commission.py:474 in commission_start                          │
+│                                                                                                                     │
+│   471 │   │   │   in: page_commission                                                                               │
+│   472 │   │   │   out: page_commission                                                                              │
+│   473 │   │   """                                                                                                   │
+│ ❱ 474 │   │   self._commission_scan_all()                                                                           │
+│   475 │   │                                                                                                         │
+│   476 │   │   logger.hr('Commission run', level=1)                                                                  │
+│   477 │   │   if self.daily_choose:                                                                                 │
+│                                                                                                                     │
+│ ╭──────────────────────────────────── locals ─────────────────────────────────────╮                                 │
+│ │ self = <module.commission.commission.RewardCommission object at 0x7f0565b4ad90> │                                 │
+│ ╰─────────────────────────────────────────────────────────────────────────────────╯                                 │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/commission/commission.py:288 in _commission_scan_all                      │
+│                                                                                                                     │
+│   285 │   │   logger.hr('Scan daily', level=2)                                                                      │
+│   286 │   │   self._commission_ensure_mode('daily')                                                                 │
+│   287 │   │   self._commission_swipe_to_top()                                                                       │
+│ ❱ 288 │   │   daily = self._commission_scan_list()                                                                  │
+│   289 │   │                                                                                                         │
+│   290 │   │   urgent = SelectedGrids([])                                                                            │
+│   291 │   │   for _ in range(2):                                                                                    │
+│                                                                                                                     │
+│ ╭──────────────────────────────────── locals ─────────────────────────────────────╮                                 │
+│ │ self = <module.commission.commission.RewardCommission object at 0x7f0565b4ad90> │                                 │
+│ ╰─────────────────────────────────────────────────────────────────────────────────╯                                 │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/commission/commission.py:265 in _commission_scan_list                     │
+│                                                                                                                     │
+│   262 │   │   self.device.click_record_clear()                                                                      │
+│   263 │   │   commission = SelectedGrids([])                                                                        │
+│   264 │   │   for _ in range(15):                                                                                   │
+│ ❱ 265 │   │   │   new = self.commission_detect(trial=2)                                                             │
+│   266 │   │   │   commission = commission.add_by_eq(new)                                                            │
+│   267 │   │   │                                                                                                     │
+│   268 │   │   │   # End                                                                                             │
+│                                                                                                                     │
+│ ╭─────────────────────────────────────── locals ────────────────────────────────────────╮                           │
+│ │          _ = 0                                                                        │                           │
+│ │ commission = <module.map.map_grids.SelectedGrids object at 0x7f055a6a9750>            │                           │
+│ │       self = <module.commission.commission.RewardCommission object at 0x7f0565b4ad90> │                           │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────╯                           │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/commission/commission.py:102 in commission_detect                         │
+│                                                                                                                     │
+│    99 │   │   │   image = self.device.image                                                                         │
+│   100 │   │   │   if area is not None:                                                                              │
+│   101 │   │   │   │   image = crop(image, area, copy=False)                                                         │
+│ ❱ 102 │   │   │   commissions = self._commission_detect(image)                                                      │
+│   103 │   │   │                                                                                                     │
+│   104 │   │   │   if commissions.count >= 2 and commissions.select(valid=False).count == 1:                         │
+│   105 │   │   │   │   logger.warning('Found 1 invalid commission, retry commission detect')                         │
+│                                                                                                                     │
+│ ╭───────────────────────────────────────────── locals ─────────────────────────────────────────────╮                │
+│ │                     _ = 0                                                                        │                │
+│ │                  area = None                                                                     │                │
+│ │           commissions = <module.map.map_grids.SelectedGrids object at 0x7f055a6a91d0>            │                │
+│ │                 image = array([[[37, 36, 42],                                                    │                │
+│ │                         │   │   [37, 36, 42],                                                    │                │
+│ │                         │   │   [37, 36, 42],                                                    │                │
+│ │                         │   │   ...,                                                             │                │
+│ │                         │   │   [46, 44, 64],                                                    │                │
+│ │                         │   │   [45, 43, 64],                                                    │                │
+│ │                         │   │   [45, 43, 64]],                                                   │                │
+│ │                         │                                                                        │                │
+│ │                         │      [[37, 36, 42],                                                    │                │
+│ │                         │   │   [37, 36, 42],                                                    │                │
+│ │                         │   │   [37, 36, 42],                                                    │                │
+│ │                         │   │   ...,                                                             │                │
+│ │                         │   │   [46, 44, 64],                                                    │                │
+│ │                         │   │   [45, 43, 64],                                                    │                │
+│ │                         │   │   [45, 43, 64]],                                                   │                │
+│ │                         │                                                                        │                │
+│ │                         │      [[37, 36, 42],                                                    │                │
+│ │                         │   │   [37, 36, 42],                                                    │                │
+│ │                         │   │   [37, 36, 42],                                                    │                │
+│ │                         │   │   ...,                                                             │                │
+│ │                         │   │   [46, 44, 64],                                                    │                │
+│ │                         │   │   [45, 43, 64],                                                    │                │
+│ │                         │   │   [45, 43, 64]],                                                   │                │
+│ │                         │                                                                        │                │
+│ │                         │      ...,                                                              │                │
+│ │                         │                                                                        │                │
+│ │                         │      [[36, 36, 43],                                                    │                │
+│ │                         │   │   [36, 36, 43],                                                    │                │
+│ │                         │   │   [36, 36, 43],                                                    │                │
+│ │                         │   │   ...,                                                             │                │
+│ │                         │   │   [35, 37, 51],                                                    │                │
+│ │                         │   │   [35, 37, 52],                                                    │                │
+│ │                         │   │   [35, 37, 52]],                                                   │                │
+│ │                         │                                                                        │                │
+│ │                         │      [[44, 43, 53],                                                    │                │
+│ │                         │   │   [44, 43, 53],                                                    │                │
+│ │                         │   │   [44, 43, 53],                                                    │                │
+│ │                         │   │   ...,                                                             │                │
+│ │                         │   │   [35, 37, 51],                                                    │                │
+│ │                         │   │   [35, 37, 52],                                                    │                │
+│ │                         │   │   [35, 37, 52]],                                                   │                │
+│ │                         │                                                                        │                │
+│ │                         │      [[44, 43, 53],                                                    │                │
+│ │                         │   │   [44, 43, 53],                                                    │                │
+│ │                         │   │   [44, 43, 53],                                                    │                │
+│ │                         │   │   ...,                                                             │                │
+│ │                         │   │   [35, 37, 51],                                                    │                │
+│ │                         │   │   [35, 37, 52],                                                    │                │
+│ │                         │   │   [35, 37, 52]]], dtype=uint8)                                     │                │
+│ │                  self = <module.commission.commission.RewardCommission object at 0x7f0565b4ad90> │                │
+│ │ skip_first_screenshot = False                                                                    │                │
+│ │                 trial = 2                                                                        │                │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────╯                │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/commission/commission.py:73 in _commission_detect                         │
+│                                                                                                                     │
+│    70 │   │   logger.hr('Commission detect')                                                                        │
+│    71 │   │   commission = []                                                                                       │
+│    72 │   │   for y in lines_detect(image):                                                                         │
+│ ❱  73 │   │   │   comm = Commission(image, y=y, config=self.config)                                                 │
+│    74 │   │   │   logger.attr('Commission', comm)                                                                   │
+│    75 │   │   │   repeat = len([c for c in commission if c == comm])                                                │
+│    76 │   │   │   comm.repeat_count += repeat                                                                       │
+│                                                                                                                     │
+│ ╭─────────────────────────────────────── locals ────────────────────────────────────────╮                           │
+│ │ commission = []                                                                       │                           │
+│ │      image = array([[[37, 36, 42],                                                    │                           │
+│ │              │   │   [37, 36, 42],                                                    │                           │
+│ │              │   │   [37, 36, 42],                                                    │                           │
+│ │              │   │   ...,                                                             │                           │
+│ │              │   │   [46, 44, 64],                                                    │                           │
+│ │              │   │   [45, 43, 64],                                                    │                           │
+│ │              │   │   [45, 43, 64]],                                                   │                           │
+│ │              │                                                                        │                           │
+│ │              │      [[37, 36, 42],                                                    │                           │
+│ │              │   │   [37, 36, 42],                                                    │                           │
+│ │              │   │   [37, 36, 42],                                                    │                           │
+│ │              │   │   ...,                                                             │                           │
+│ │              │   │   [46, 44, 64],                                                    │                           │
+│ │              │   │   [45, 43, 64],                                                    │                           │
+│ │              │   │   [45, 43, 64]],                                                   │                           │
+│ │              │                                                                        │                           │
+│ │              │      [[37, 36, 42],                                                    │                           │
+│ │              │   │   [37, 36, 42],                                                    │                           │
+│ │              │   │   [37, 36, 42],                                                    │                           │
+│ │              │   │   ...,                                                             │                           │
+│ │              │   │   [46, 44, 64],                                                    │                           │
+│ │              │   │   [45, 43, 64],                                                    │                           │
+│ │              │   │   [45, 43, 64]],                                                   │                           │
+│ │              │                                                                        │                           │
+│ │              │      ...,                                                              │                           │
+│ │              │                                                                        │                           │
+│ │              │      [[36, 36, 43],                                                    │                           │
+│ │              │   │   [36, 36, 43],                                                    │                           │
+│ │              │   │   [36, 36, 43],                                                    │                           │
+│ │              │   │   ...,                                                             │                           │
+│ │              │   │   [35, 37, 51],                                                    │                           │
+│ │              │   │   [35, 37, 52],                                                    │                           │
+│ │              │   │   [35, 37, 52]],                                                   │                           │
+│ │              │                                                                        │                           │
+│ │              │      [[44, 43, 53],                                                    │                           │
+│ │              │   │   [44, 43, 53],                                                    │                           │
+│ │              │   │   [44, 43, 53],                                                    │                           │
+│ │              │   │   ...,                                                             │                           │
+│ │              │   │   [35, 37, 51],                                                    │                           │
+│ │              │   │   [35, 37, 52],                                                    │                           │
+│ │              │   │   [35, 37, 52]],                                                   │                           │
+│ │              │                                                                        │                           │
+│ │              │      [[44, 43, 53],                                                    │                           │
+│ │              │   │   [44, 43, 53],                                                    │                           │
+│ │              │   │   [44, 43, 53],                                                    │                           │
+│ │              │   │   ...,                                                             │                           │
+│ │              │   │   [35, 37, 51],                                                    │                           │
+│ │              │   │   [35, 37, 52],                                                    │                           │
+│ │              │   │   [35, 37, 52]]], dtype=uint8)                                     │                           │
+│ │       self = <module.commission.commission.RewardCommission object at 0x7f0565b4ad90> │                           │
+│ │          y = 205                                                                      │                           │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────╯                           │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/commission/project.py:115 in __init__                                     │
+│                                                                                                                     │
+│   112 │   │   self.area = (188, y - 119, 1199, y)                                                                   │
+│   113 │   │   self.image = image                                                                                    │
+│   114 │   │   self.valid = True                                                                                     │
+│ ❱ 115 │   │   self.commission_parse()                                                                               │
+│   116 │   │                                                                                                         │
+│   117 │   │   if not self.duration.total_seconds():                                                                 │
+│   118 │   │   │   self.valid = False                                                                                │
+│                                                                                                                     │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮                                        │
+│ │ config = <module.config.config.AzurLaneConfig object at 0x7f05ab3a9c10>  │                                        │
+│ │  image = array([[[37, 36, 42],                                           │                                        │
+│ │          │   │   [37, 36, 42],                                           │                                        │
+│ │          │   │   [37, 36, 42],                                           │                                        │
+│ │          │   │   ...,                                                    │                                        │
+│ │          │   │   [46, 44, 64],                                           │                                        │
+│ │          │   │   [45, 43, 64],                                           │                                        │
+│ │          │   │   [45, 43, 64]],                                          │                                        │
+│ │          │                                                               │                                        │
+│ │          │      [[37, 36, 42],                                           │                                        │
+│ │          │   │   [37, 36, 42],                                           │                                        │
+│ │          │   │   [37, 36, 42],                                           │                                        │
+│ │          │   │   ...,                                                    │                                        │
+│ │          │   │   [46, 44, 64],                                           │                                        │
+│ │          │   │   [45, 43, 64],                                           │                                        │
+│ │          │   │   [45, 43, 64]],                                          │                                        │
+│ │          │                                                               │                                        │
+│ │          │      [[37, 36, 42],                                           │                                        │
+│ │          │   │   [37, 36, 42],                                           │                                        │
+│ │          │   │   [37, 36, 42],                                           │                                        │
+│ │          │   │   ...,                                                    │                                        │
+│ │          │   │   [46, 44, 64],                                           │                                        │
+│ │          │   │   [45, 43, 64],                                           │                                        │
+│ │          │   │   [45, 43, 64]],                                          │                                        │
+│ │          │                                                               │                                        │
+│ │          │      ...,                                                     │                                        │
+│ │          │                                                               │                                        │
+│ │          │      [[36, 36, 43],                                           │                                        │
+│ │          │   │   [36, 36, 43],                                           │                                        │
+│ │          │   │   [36, 36, 43],                                           │                                        │
+│ │          │   │   ...,                                                    │                                        │
+│ │          │   │   [35, 37, 51],                                           │                                        │
+│ │          │   │   [35, 37, 52],                                           │                                        │
+│ │          │   │   [35, 37, 52]],                                          │                                        │
+│ │          │                                                               │                                        │
+│ │          │      [[44, 43, 53],                                           │                                        │
+│ │          │   │   [44, 43, 53],                                           │                                        │
+│ │          │   │   [44, 43, 53],                                           │                                        │
+│ │          │   │   ...,                                                    │                                        │
+│ │          │   │   [35, 37, 51],                                           │                                        │
+│ │          │   │   [35, 37, 52],                                           │                                        │
+│ │          │   │   [35, 37, 52]],                                          │                                        │
+│ │          │                                                               │                                        │
+│ │          │      [[44, 43, 53],                                           │                                        │
+│ │          │   │   [44, 43, 53],                                           │                                        │
+│ │          │   │   [44, 43, 53],                                           │                                        │
+│ │          │   │   ...,                                                    │                                        │
+│ │          │   │   [35, 37, 51],                                           │                                        │
+│ │          │   │   [35, 37, 52],                                           │                                        │
+│ │          │   │   [35, 37, 52]]], dtype=uint8)                            │                                        │
+│ │   self = <module.commission.project.Commission object at 0x7f055a6a9b50> │                                        │
+│ │      y = 205                                                             │                                        │
+│ ╰──────────────────────────────────────────────────────────────────────────╯                                        │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/base/decorator.py:70 in wrapper                                           │
+│                                                                                                                     │
+│    67 │   │   │   │   │   if not all(flag):                                                                         │
+│    68 │   │   │   │   │   │   continue                                                                              │
+│    69 │   │   │   │   │                                                                                             │
+│ ❱  70 │   │   │   │   │   return record['func'](self, *args, **kwargs)                                              │
+│    71 │   │   │   │                                                                                                 │
+│    72 │   │   │   │   logger.warning(f'No option fits for {name}, using the last define                             │
+│       func.')                                                                                                       │
+│    73 │   │   │   │   return func(self, *args, **kwargs)                                                            │
+│                                                                                                                     │
+│ ╭───────────────────────────────────────────────── locals ─────────────────────────────────────────────────╮        │
+│ │   args = ()                                                                                              │        │
+│ │    cls = <class 'module.base.decorator.Config'>                                                          │        │
+│ │   flag = [True]                                                                                          │        │
+│ │   func = <function Commission.commission_parse at 0x7f055aed6b00>                                        │        │
+│ │ kwargs = {}                                                                                              │        │
+│ │ logger = <Logger alas (INFO)>                                                                            │        │
+│ │   name = 'commission_parse'                                                                              │        │
+│ │ record = {'options': {'SERVER': None}, 'func': <function Commission.commission_parse at 0x7f055aed6b00>} │        │
+│ │   self = <module.commission.project.Commission object at 0x7f055a6a9b50>                                 │        │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────╯        │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/commission/project.py:285 in commission_parse                             │
+│                                                                                                                     │
+│   282 │   │   button = Button(area=area, color=(), button=area, name='COMMISSION')                                  │
+│   283 │   │   ocr = Ocr(button, lang='cnocr', threshold=256)                                                        │
+│   284 │   │   self.button = button                                                                                  │
+│ ❱ 285 │   │   result = ocr.ocr(self.image).upper()                                                                  │
+│   286 │   │   self.name = result                                                                                    │
+│   287 │   │   self.genre = self.commission_name_parse(self.name)                                                    │
+│   288                                                                                                               │
+│                                                                                                                     │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮                                        │
+│ │   area = (364, 109, 608, 139)                                            │                                        │
+│ │ button = COMMISSION                                                      │                                        │
+│ │    ocr = <module.ocr.ocr.Ocr object at 0x7f055a6a94d0>                   │                                        │
+│ │   self = <module.commission.project.Commission object at 0x7f055a6a9b50> │                                        │
+│ ╰──────────────────────────────────────────────────────────────────────────╯                                        │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/ocr/ocr.py:101 in ocr                                                     │
+│                                                                                                                     │
+│    98 │   │   # This will show the images feed to OCR model                                                         │
+│    99 │   │   # self.cnocr.debug(image_list)                                                                        │
+│   100 │   │                                                                                                         │
+│ ❱ 101 │   │   result_list = self.cnocr.atomic_ocr_for_single_lines(image_list, self.alphabet)                       │
+│   102 │   │   result_list = [''.join(result) for result in result_list]                                             │
+│   103 │   │   result_list = [self.after_process(result) for result in result_list]                                  │
+│   104                                                                                                               │
+│                                                                                                                     │
+│ ╭──────────────────────────────── locals ────────────────────────────────╮                                          │
+│ │ direct_ocr = False                                                     │                                          │
+│ │      image = array([[[37, 36, 42],                                     │                                          │
+│ │              │   │   [37, 36, 42],                                     │                                          │
+│ │              │   │   [37, 36, 42],                                     │                                          │
+│ │              │   │   ...,                                              │                                          │
+│ │              │   │   [46, 44, 64],                                     │                                          │
+│ │              │   │   [45, 43, 64],                                     │                                          │
+│ │              │   │   [45, 43, 64]],                                    │                                          │
+│ │              │                                                         │                                          │
+│ │              │      [[37, 36, 42],                                     │                                          │
+│ │              │   │   [37, 36, 42],                                     │                                          │
+│ │              │   │   [37, 36, 42],                                     │                                          │
+│ │              │   │   ...,                                              │                                          │
+│ │              │   │   [46, 44, 64],                                     │                                          │
+│ │              │   │   [45, 43, 64],                                     │                                          │
+│ │              │   │   [45, 43, 64]],                                    │                                          │
+│ │              │                                                         │                                          │
+│ │              │      [[37, 36, 42],                                     │                                          │
+│ │              │   │   [37, 36, 42],                                     │                                          │
+│ │              │   │   [37, 36, 42],                                     │                                          │
+│ │              │   │   ...,                                              │                                          │
+│ │              │   │   [46, 44, 64],                                     │                                          │
+│ │              │   │   [45, 43, 64],                                     │                                          │
+│ │              │   │   [45, 43, 64]],                                    │                                          │
+│ │              │                                                         │                                          │
+│ │              │      ...,                                               │                                          │
+│ │              │                                                         │                                          │
+│ │              │      [[36, 36, 43],                                     │                                          │
+│ │              │   │   [36, 36, 43],                                     │                                          │
+│ │              │   │   [36, 36, 43],                                     │                                          │
+│ │              │   │   ...,                                              │                                          │
+│ │              │   │   [35, 37, 51],                                     │                                          │
+│ │              │   │   [35, 37, 52],                                     │                                          │
+│ │              │   │   [35, 37, 52]],                                    │                                          │
+│ │              │                                                         │                                          │
+│ │              │      [[44, 43, 53],                                     │                                          │
+│ │              │   │   [44, 43, 53],                                     │                                          │
+│ │              │   │   [44, 43, 53],                                     │                                          │
+│ │              │   │   ...,                                              │                                          │
+│ │              │   │   [35, 37, 51],                                     │                                          │
+│ │              │   │   [35, 37, 52],                                     │                                          │
+│ │              │   │   [35, 37, 52]],                                    │                                          │
+│ │              │                                                         │                                          │
+│ │              │      [[44, 43, 53],                                     │                                          │
+│ │              │   │   [44, 43, 53],                                     │                                          │
+│ │              │   │   [44, 43, 53],                                     │                                          │
+│ │              │   │   ...,                                              │                                          │
+│ │              │   │   [35, 37, 51],                                     │                                          │
+│ │              │   │   [35, 37, 52],                                     │                                          │
+│ │              │   │   [35, 37, 52]]], dtype=uint8)                      │                                          │
+│ │ image_list = [                                                         │                                          │
+│ │              │   array([[192, 192, 192, ..., 175, 175, 175],           │                                          │
+│ │              │      [192, 192, 192, ..., 175, 175, 175],               │                                          │
+│ │              │      [192, 192, 192, ..., 175, 175, 175],               │                                          │
+│ │              │      ...,                                               │                                          │
+│ │              │      [191, 188, 177, ..., 176, 176, 176],               │                                          │
+│ │              │      [188, 173, 188, ..., 176, 176, 176],               │                                          │
+│ │              │      [177, 187, 192, ..., 177, 177, 177]], dtype=uint8) │                                          │
+│ │              ]                                                         │                                          │
+│ │       self = <module.ocr.ocr.Ocr object at 0x7f055a6a94d0>             │                                          │
+│ │ start_time = 1785295690.9368641                                        │                                          │
+│ ╰────────────────────────────────────────────────────────────────────────╯                                          │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/ocr/ocr.py:47 in cnocr                                                    │
+│                                                                                                                     │
+│    44 │                                                                                                             │
+│    45 │   @property                                                                                                 │
+│    46 │   def cnocr(self) -> "AlOcr":                                                                               │
+│ ❱  47 │   │   return OCR_MODEL.__getattribute__(self.lang)                                                          │
+│    48 │                                                                                                             │
+│    49 │   @property                                                                                                 │
+│    50 │   def buttons(self):                                                                                        │
+│                                                                                                                     │
+│ ╭─────────────────────── locals ───────────────────────╮                                                            │
+│ │ self = <module.ocr.ocr.Ocr object at 0x7f055a6a94d0> │                                                            │
+│ ╰──────────────────────────────────────────────────────╯                                                            │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/base/decorator.py:97 in __get__                                           │
+│                                                                                                                     │
+│    94 │   │   if obj is None:                                                                                       │
+│    95 │   │   │   return self                                                                                       │
+│    96 │   │                                                                                                         │
+│ ❱  97 │   │   value = obj.__dict__[self.func.__name__] = self.func(obj)                                             │
+│    98 │   │   return value                                                                                          │
+│    99                                                                                                               │
+│   100                                                                                                               │
+│                                                                                                                     │
+│ ╭──────────────────────────────── locals ─────────────────────────────────╮                                         │
+│ │  cls = <class 'module.ocr.models.OcrModel'>                             │                                         │
+│ │  obj = <module.ocr.models.OcrModel object at 0x7f056ffdc350>            │                                         │
+│ │ self = <module.base.decorator.cached_property object at 0x7f056ffdc150> │                                         │
+│ ╰─────────────────────────────────────────────────────────────────────────╯                                         │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/ocr/models.py:43 in cnocr                                                 │
+│                                                                                                                     │
+│   40 │   │   # Font: Various                                                                                        │
+│   41 │   │   # Charset: Number, English character, Chinese character, symbols, <space>                              │
+│   42 │   │   # _num_classes: 6426                                                                                   │
+│ ❱ 43 │   │   from module.ocr.al_ocr import AlOcr                                                                    │
+│   44 │   │   return AlOcr(model_name='densenet-lite-gru', model_epoch=39,                                           │
+│      root='./bin/cnocr_models/cnocr', name='cnocr')                                                                 │
+│   45 │                                                                                                              │
+│   46 │   @cached_property                                                                                           │
+│                                                                                                                     │
+│ ╭─────────────────────────── locals ───────────────────────────╮                                                    │
+│ │ self = <module.ocr.models.OcrModel object at 0x7f056ffdc350> │                                                    │
+│ ╰──────────────────────────────────────────────────────────────╯                                                    │
+│                                                                                                                     │
+│ /home/lrp/Games/AzurLaneAutoScript/module/ocr/al_ocr.py:11 in <module>                                              │
+│                                                                                                                     │
+│     8 from module.logger import logger                                                                              │
+│     9                                                                                                               │
+│    10 logger.info('Loading OCR dependencies')                                                                       │
+│ ❱  11 from cnocr import CnOcr                                                                                       │
+│    12 from cnocr.cn_ocr import (check_model_name, data_dir, gen_network, load_module,                               │
+│    13 │   │   │   │   │   │     read_charset)                                                                       │
+│    14 from cnocr.fit.ctc_metrics import CtcMetrics                                                                  │
+│                                                                                                                     │
+│ ╭──────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────╮ │
+│ │         __builtins__ = {                                                                                        │ │
+│ │                        │   '__name__': 'builtins',                                                              │ │
+│ │                        │   '__doc__': 'Built-in functions, exceptions, and other objects.\n\nNoteworthy: None   │ │
+│ │                        is the `nil'+46,                                                                         │ │
+│ │                        │   '__package__': '',                                                                   │ │
+│ │                        │   '__loader__': <class '_frozen_importlib.BuiltinImporter'>,                           │ │
+│ │                        │   '__spec__': ModuleSpec(name='builtins', loader=<class                                │ │
+│ │                        '_frozen_importlib.BuiltinImporter'>),                                                   │ │
+│ │                        │   '__build_class__': <built-in function __build_class__>,                              │ │
+│ │                        │   '__import__': <built-in function __import__>,                                        │ │
+│ │                        │   'abs': <built-in function abs>,                                                      │ │
+│ │                        │   'all': <built-in function all>,                                                      │ │
+│ │                        │   'any': <built-in function any>,                                                      │ │
+│ │                        │   ... +143                                                                             │ │
+│ │                        }                                                                                        │ │
+│ │           __cached__ = '/home/lrp/Games/AzurLaneAutoScript/module/ocr/__pycache__/al_ocr.cpython-37.pyc'        │ │
+│ │              __doc__ = None                                                                                     │ │
+│ │             __file__ = '/home/lrp/Games/AzurLaneAutoScript/module/ocr/al_ocr.py'                                │ │
+│ │           __loader__ = <_frozen_importlib_external.SourceFileLoader object at 0x7f055a6bed50>                   │ │
+│ │             __name__ = 'module.ocr.al_ocr'                                                                      │ │
+│ │          __package__ = 'module.ocr'                                                                             │ │
+│ │             __spec__ = ModuleSpec(name='module.ocr.al_ocr', loader=<_frozen_importlib_external.SourceFileLoader │ │
+│ │                        object at 0x7f055a6bed50>,                                                               │ │
+│ │                        origin='/home/lrp/Games/AzurLaneAutoScript/module/ocr/al_ocr.py')                        │ │
+│ │                  cv2 = <module 'cv2' from                                                                       │ │
+│ │                        '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cv2/__init__.py'>          │ │
+│ │                Image = <module 'PIL.Image' from                                                                 │ │
+│ │                        '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/PIL/Image.py'>             │ │
+│ │               logger = <Logger alas (INFO)>                                                                     │ │
+│ │                   np = <module 'numpy' from                                                                     │ │
+│ │                        '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/numpy/__init__.py'>        │ │
+│ │                   os = <module 'os' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/os.py'>                 │ │
+│ │ RequestHumanTakeover = <class 'module.exception.RequestHumanTakeover'>                                          │ │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                     │
+│ /home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr/__init__.py:1 in <module>                        │
+│                                                                                                                     │
+│ ❱ 1 from .cn_ocr import CnOcr                                                                                       │
+│   2 from .consts import MODEL_VERSION, AVAILABLE_MODELS, NUMBERS, ENG_LETTERS                                       │
+│   3                                                                                                                 │
+│                                                                                                                     │
+│ ╭──────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────╮ │
+│ │ __builtins__ = {                                                                                                │ │
+│ │                │   '__name__': 'builtins',                                                                      │ │
+│ │                │   '__doc__': 'Built-in functions, exceptions, and other objects.\n\nNoteworthy: None is the    │ │
+│ │                `nil'+46,                                                                                        │ │
+│ │                │   '__package__': '',                                                                           │ │
+│ │                │   '__loader__': <class '_frozen_importlib.BuiltinImporter'>,                                   │ │
+│ │                │   '__spec__': ModuleSpec(name='builtins', loader=<class '_frozen_importlib.BuiltinImporter'>), │ │
+│ │                │   '__build_class__': <built-in function __build_class__>,                                      │ │
+│ │                │   '__import__': <built-in function __import__>,                                                │ │
+│ │                │   'abs': <built-in function abs>,                                                              │ │
+│ │                │   'all': <built-in function all>,                                                              │ │
+│ │                │   'any': <built-in function any>,                                                              │ │
+│ │                │   ... +143                                                                                     │ │
+│ │                }                                                                                                │ │
+│ │   __cached__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr/__pycache__/_'+22            │ │
+│ │      __doc__ = None                                                                                             │ │
+│ │     __file__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr/__init__.py'                 │ │
+│ │   __loader__ = <_frozen_importlib_external.SourceFileLoader object at 0x7f055a64c790>                           │ │
+│ │     __name__ = 'cnocr'                                                                                          │ │
+│ │  __package__ = 'cnocr'                                                                                          │ │
+│ │     __path__ = ['/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr']                           │ │
+│ │     __spec__ = ModuleSpec(name='cnocr', loader=<_frozen_importlib_external.SourceFileLoader object at           │ │
+│ │                0x7f055a64c790>,                                                                                 │ │
+│ │                origin='/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr/__init__.py',         │ │
+│ │                submodule_search_locations=['/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr… │ │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                     │
+│ /home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr/cn_ocr.py:21 in <module>                         │
+│                                                                                                                     │
+│    18 import os                                                                                                     │
+│    19 import re                                                                                                     │
+│    20 import logging                                                                                                │
+│ ❱  21 import mxnet as mx                                                                                            │
+│    22 import numpy as np                                                                                            │
+│    23 from PIL import Image                                                                                         │
+│    24                                                                                                               │
+│                                                                                                                     │
+│ ╭──────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────╮ │
+│ │ __builtins__ = {                                                                                                │ │
+│ │                │   '__name__': 'builtins',                                                                      │ │
+│ │                │   '__doc__': 'Built-in functions, exceptions, and other objects.\n\nNoteworthy: None is the    │ │
+│ │                `nil'+46,                                                                                        │ │
+│ │                │   '__package__': '',                                                                           │ │
+│ │                │   '__loader__': <class '_frozen_importlib.BuiltinImporter'>,                                   │ │
+│ │                │   '__spec__': ModuleSpec(name='builtins', loader=<class '_frozen_importlib.BuiltinImporter'>), │ │
+│ │                │   '__build_class__': <built-in function __build_class__>,                                      │ │
+│ │                │   '__import__': <built-in function __import__>,                                                │ │
+│ │                │   'abs': <built-in function abs>,                                                              │ │
+│ │                │   'all': <built-in function all>,                                                              │ │
+│ │                │   'any': <built-in function any>,                                                              │ │
+│ │                │   ... +143                                                                                     │ │
+│ │                }                                                                                                │ │
+│ │   __cached__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr/__pycache__/c'+20            │ │
+│ │      __doc__ = None                                                                                             │ │
+│ │     __file__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr/cn_ocr.py'                   │ │
+│ │   __loader__ = <_frozen_importlib_external.SourceFileLoader object at 0x7f055a64c750>                           │ │
+│ │     __name__ = 'cnocr.cn_ocr'                                                                                   │ │
+│ │  __package__ = 'cnocr'                                                                                          │ │
+│ │     __spec__ = ModuleSpec(name='cnocr.cn_ocr', loader=<_frozen_importlib_external.SourceFileLoader object at    │ │
+│ │                0x7f055a64c750>,                                                                                 │ │
+│ │                origin='/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/cnocr/cn_ocr.py')           │ │
+│ │      logging = <module 'logging' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/logging/__init__.py'>      │ │
+│ │           os = <module 'os' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/os.py'>                         │ │
+│ │           re = <module 're' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/re.py'>                         │ │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                     │
+│ /home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/__init__.py:24 in <module>                       │
+│                                                                                                                     │
+│    21 """MXNet: a concise, fast and flexible framework for deep learning."""                                        │
+│    22 from __future__ import absolute_import                                                                        │
+│    23                                                                                                               │
+│ ❱  24 from .context import Context, current_context, cpu, gpu, cpu_pinned                                           │
+│    25 from . import engine                                                                                          │
+│    26 from .base import MXNetError                                                                                  │
+│    27 from .util import is_np_shape, set_np_shape, np_shape, use_np_shape                                           │
+│                                                                                                                     │
+│ ╭──────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────╮ │
+│ │    __builtins__ = {                                                                                             │ │
+│ │                   │   '__name__': 'builtins',                                                                   │ │
+│ │                   │   '__doc__': 'Built-in functions, exceptions, and other objects.\n\nNoteworthy: None is the │ │
+│ │                   `nil'+46,                                                                                     │ │
+│ │                   │   '__package__': '',                                                                        │ │
+│ │                   │   '__loader__': <class '_frozen_importlib.BuiltinImporter'>,                                │ │
+│ │                   │   '__spec__': ModuleSpec(name='builtins', loader=<class                                     │ │
+│ │                   '_frozen_importlib.BuiltinImporter'>),                                                        │ │
+│ │                   │   '__build_class__': <built-in function __build_class__>,                                   │ │
+│ │                   │   '__import__': <built-in function __import__>,                                             │ │
+│ │                   │   'abs': <built-in function abs>,                                                           │ │
+│ │                   │   'all': <built-in function all>,                                                           │ │
+│ │                   │   'any': <built-in function any>,                                                           │ │
+│ │                   │   ... +143                                                                                  │ │
+│ │                   }                                                                                             │ │
+│ │      __cached__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/__pycache__/_'+22         │ │
+│ │         __doc__ = 'MXNet: a concise, fast and flexible framework for deep learning.'                            │ │
+│ │        __file__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/__init__.py'              │ │
+│ │      __loader__ = <_frozen_importlib_external.SourceFileLoader object at 0x7f055a64ee50>                        │ │
+│ │        __name__ = 'mxnet'                                                                                       │ │
+│ │     __package__ = 'mxnet'                                                                                       │ │
+│ │        __path__ = ['/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet']                        │ │
+│ │        __spec__ = ModuleSpec(name='mxnet', loader=<_frozen_importlib_external.SourceFileLoader object at        │ │
+│ │                   0x7f055a64ee50>,                                                                              │ │
+│ │                   origin='/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/__init__.py',      │ │
+│ │                   submodule_search_locations=['/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mx… │ │
+│ │ absolute_import = _Feature((2, 5, 0, 'alpha', 1), (3, 0, 0, 'alpha', 0), 16384)                                 │ │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                     │
+│ /home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/context.py:24 in <module>                        │
+│                                                                                                                     │
+│    21 import threading                                                                                              │
+│    22 import warnings                                                                                               │
+│    23 import ctypes                                                                                                 │
+│ ❱  24 from .base import classproperty, with_metaclass, _MXClassPropertyMetaClass                                    │
+│    25 from .base import _LIB                                                                                        │
+│    26 from .base import check_call                                                                                  │
+│    27                                                                                                               │
+│                                                                                                                     │
+│ ╭──────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────╮ │
+│ │    __builtins__ = {                                                                                             │ │
+│ │                   │   '__name__': 'builtins',                                                                   │ │
+│ │                   │   '__doc__': 'Built-in functions, exceptions, and other objects.\n\nNoteworthy: None is the │ │
+│ │                   `nil'+46,                                                                                     │ │
+│ │                   │   '__package__': '',                                                                        │ │
+│ │                   │   '__loader__': <class '_frozen_importlib.BuiltinImporter'>,                                │ │
+│ │                   │   '__spec__': ModuleSpec(name='builtins', loader=<class                                     │ │
+│ │                   '_frozen_importlib.BuiltinImporter'>),                                                        │ │
+│ │                   │   '__build_class__': <built-in function __build_class__>,                                   │ │
+│ │                   │   '__import__': <built-in function __import__>,                                             │ │
+│ │                   │   'abs': <built-in function abs>,                                                           │ │
+│ │                   │   'all': <built-in function all>,                                                           │ │
+│ │                   │   'any': <built-in function any>,                                                           │ │
+│ │                   │   ... +143                                                                                  │ │
+│ │                   }                                                                                             │ │
+│ │      __cached__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/__pycache__/c'+21         │ │
+│ │         __doc__ = 'Context management API of mxnet.'                                                            │ │
+│ │        __file__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/context.py'               │ │
+│ │      __loader__ = <_frozen_importlib_external.SourceFileLoader object at 0x7f055a652790>                        │ │
+│ │        __name__ = 'mxnet.context'                                                                               │ │
+│ │     __package__ = 'mxnet'                                                                                       │ │
+│ │        __spec__ = ModuleSpec(name='mxnet.context', loader=<_frozen_importlib_external.SourceFileLoader object   │ │
+│ │                   at 0x7f055a652790>,                                                                           │ │
+│ │                   origin='/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/context.py')       │ │
+│ │ absolute_import = _Feature((2, 5, 0, 'alpha', 1), (3, 0, 0, 'alpha', 0), 16384)                                 │ │
+│ │          ctypes = <module 'ctypes' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/ctypes/__init__.py'>     │ │
+│ │       threading = <module 'threading' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/threading.py'>        │ │
+│ │        warnings = <module 'warnings' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/warnings.py'>          │ │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                     │
+│ /home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/base.py:214 in <module>                          │
+│                                                                                                                     │
+│   211 # version number                                                                                              │
+│   212 __version__ = libinfo.__version__                                                                             │
+│   213 # library instance of mxnet                                                                                   │
+│ ❱ 214 _LIB = _load_lib()                                                                                            │
+│   215                                                                                                               │
+│   216 # type definitions                                                                                            │
+│   217 mx_int = ctypes.c_int                                                                                         │
+│                                                                                                                     │
+│ ╭──────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────╮ │
+│ │                      __all__ = ['MXNetError']                                                                   │ │
+│ │                 __builtins__ = {                                                                                │ │
+│ │                                │   '__name__': 'builtins',                                                      │ │
+│ │                                │   '__doc__': 'Built-in functions, exceptions, and other                        │ │
+│ │                                objects.\n\nNoteworthy: None is the `nil'+46,                                    │ │
+│ │                                │   '__package__': '',                                                           │ │
+│ │                                │   '__loader__': <class '_frozen_importlib.BuiltinImporter'>,                   │ │
+│ │                                │   '__spec__': ModuleSpec(name='builtins', loader=<class                        │ │
+│ │                                '_frozen_importlib.BuiltinImporter'>),                                           │ │
+│ │                                │   '__build_class__': <built-in function __build_class__>,                      │ │
+│ │                                │   '__import__': <built-in function __import__>,                                │ │
+│ │                                │   'abs': <built-in function abs>,                                              │ │
+│ │                                │   'all': <built-in function all>,                                              │ │
+│ │                                │   'any': <built-in function any>,                                              │ │
+│ │                                │   ... +143                                                                     │ │
+│ │                                }                                                                                │ │
+│ │                   __cached__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/__pycache__… │ │
+│ │                      __doc__ = 'ctypes library of mxnet and helper functions.'                                  │ │
+│ │                     __file__ = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/base.py'     │ │
+│ │                   __loader__ = <_frozen_importlib_external.SourceFileLoader object at 0x7f055a652f50>           │ │
+│ │                     __name__ = 'mxnet.base'                                                                     │ │
+│ │                  __package__ = 'mxnet'                                                                          │ │
+│ │                     __spec__ = ModuleSpec(name='mxnet.base',                                                    │ │
+│ │                                loader=<_frozen_importlib_external.SourceFileLoader object at 0x7f055a652f50>,   │ │
+│ │                                origin='/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/base… │ │
+│ │                  __version__ = '1.6.0'                                                                          │ │
+│ │                    _load_lib = <function _load_lib at 0x7f055a65def0>                                           │ │
+│ │   _MXClassPropertyDescriptor = <class 'mxnet.base._MXClassPropertyDescriptor'>                                  │ │
+│ │    _MXClassPropertyMetaClass = <class 'mxnet.base._MXClassPropertyMetaClass'>                                   │ │
+│ │                          _np = <module 'numpy' from                                                             │ │
+│ │                                '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/numpy/__init__.py… │ │
+│ │                        _Null = _Null                                                                            │ │
+│ │                    _NullType = <class 'mxnet.base._NullType'>                                                   │ │
+│ │              absolute_import = _Feature((2, 5, 0, 'alpha', 1), (3, 0, 0, 'alpha', 0), 16384)                    │ │
+│ │                       atexit = <module 'atexit' (built-in)>                                                     │ │
+│ │                   basestring = <class 'str'>                                                                    │ │
+│ │                classproperty = <function classproperty at 0x7f055a65de60>                                       │ │
+│ │                       ctypes = <module 'ctypes' from                                                            │ │
+│ │                                '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/ctypes/__init__.py'>              │ │
+│ │                     data_dir = <function data_dir at 0x7f055a65d7a0>                                            │ │
+│ │             data_dir_default = <function data_dir_default at 0x7f055a654680>                                    │ │
+│ │                      inspect = <module 'inspect' from                                                           │ │
+│ │                                '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/inspect.py'>                      │ │
+│ │                integer_types = (<class 'int'>, <class 'int'>, <class 'numpy.int32'>, <class 'numpy.int64'>)     │ │
+│ │                      libinfo = <module 'mxnet.libinfo' from                                                     │ │
+│ │                                '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/libinfo.py'> │ │
+│ │                         long = <class 'int'>                                                                    │ │
+│ │               MXCallbackList = <class 'mxnet.base.MXCallbackList'>                                              │ │
+│ │                   MXNetError = <class 'mxnet.base.MXNetError'>                                                  │ │
+│ │      NotImplementedForSymbol = <class 'mxnet.base.NotImplementedForSymbol'>                                     │ │
+│ │ NotSupportedForSparseNDArray = <class 'mxnet.base.NotSupportedForSparseNDArray'>                                │ │
+│ │                numeric_types = (<class 'float'>, <class 'int'>, <class 'int'>, <class 'numpy.generic'>)         │ │
+│ │                           os = <module 'os' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/os.py'>         │ │
+│ │                     platform = <module 'platform' from                                                          │ │
+│ │                                '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/platform.py'>                     │ │
+│ │                       py_str = <function <lambda> at 0x7f055a651b00>                                            │ │
+│ │                           re = <module 're' from '/home/lrp/.pyenv/versions/3.7.6/lib/python3.7/re.py'>         │ │
+│ │                 string_types = (<class 'str'>,)                                                                 │ │
+│ │                          sys = <module 'sys' (built-in)>                                                        │ │
+│ │               with_metaclass = <function with_metaclass at 0x7f055a65d830>                                      │ │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                     │
+│ /home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/base.py:205 in _load_lib                         │
+│                                                                                                                     │
+│   202 def _load_lib():                                                                                              │
+│   203 │   """Load library by searching possible path."""                                                            │
+│   204 │   lib_path = libinfo.find_lib_path()                                                                        │
+│ ❱ 205 │   lib = ctypes.CDLL(lib_path[0], ctypes.RTLD_LOCAL)                                                         │
+│   206 │   # DMatrix functions                                                                                       │
+│   207 │   lib.MXGetLastError.restype = ctypes.c_char_p                                                              │
+│   208 │   return lib                                                                                                │
+│                                                                                                                     │
+│ ╭─────────────────────────────────────────── locals ────────────────────────────────────────────╮                   │
+│ │ lib_path = ['/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/libmxnet.so'] │                   │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────╯                   │
+│                                                                                                                     │
+│ /home/lrp/.pyenv/versions/3.7.6/lib/python3.7/ctypes/__init__.py:364 in __init__                                    │
+│                                                                                                                     │
+│   361 │   │   self._FuncPtr = _FuncPtr                                                                              │
+│   362 │   │                                                                                                         │
+│   363 │   │   if handle is None:                                                                                    │
+│ ❱ 364 │   │   │   self._handle = _dlopen(self._name, mode)                                                          │
+│   365 │   │   else:                                                                                                 │
+│   366 │   │   │   self._handle = handle                                                                             │
+│   367                                                                                                               │
+│                                                                                                                     │
+│ ╭──────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────╮ │
+│ │       _FuncPtr = <class 'ctypes.CDLL.__init__.<locals>._FuncPtr'>                                               │ │
+│ │          flags = 1                                                                                              │ │
+│ │         handle = None                                                                                           │ │
+│ │           mode = 0                                                                                              │ │
+│ │           name = '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/libmxnet.so'               │ │
+│ │           self = <CDLL '/home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/libmxnet.so', handle │ │
+│ │                  0 at 0x7f055a661210>                                                                           │ │
+│ │      use_errno = False                                                                                          │ │
+│ │ use_last_error = False                                                                                          │ │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+OSError: /home/lrp/.pyenv/versions/alas37/lib/python3.7/site-packages/mxnet/libmxnet.so: cannot enable executable stack
+as shared object requires: Invalid argument                                                                            
+2026-07-29 11:28:12.038 | WARNING | Saving error: ./log/error/1785295692038                                            

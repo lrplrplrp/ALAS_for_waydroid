@@ -1,0 +1,153 @@
+Deploy:
+  Git:
+    # 仓库地址
+    # [CN user] Use 'git://git.lyoko.io/AzurLaneAutoScript' for faster and more stable download
+    # [Other] Use 'https://github.com/LmeSzinc/AzurLaneAutoScript'
+    Repository: git://git.lyoko.io/AzurLaneAutoScript
+    # 分支
+    # [开发者] Use 'dev', 'app', etc, to try new features
+    # [其他] Use 'master', the stable branch
+    Branch: master
+    # git 可执行文件路径
+    # [Linux/Waydroid] Use '/usr/bin/git'
+    GitExecutable: /usr/bin/git
+    # git 代理
+    # [CN user] Use your local http proxy (http://127.0.0.1:{port}) or socks5 proxy (socks5://127.0.0.1:{port})
+    # [Other] Use null
+    GitProxy: null
+    # SSL 验证
+    # [多数情况] Use true
+    # [其他] Use false to when connected to an untrusted network
+    SSLVerify: true
+    # 启动时更新
+    # [多数情况] Use true
+    AutoUpdate: true
+
+  Python:
+    # python 可执行文件路径
+    # [Linux/Waydroid] Use 'python3' or the absolute path of your python interpreter
+    PythonExecutable: python3
+    # pypi 镜像
+    # [CN user] Use 'https://mirrors.aliyun.com/pypi/simple' for faster and more stable download
+    # [Other] Use null
+    PypiMirror: https://mirrors.aliyun.com/pypi/simple
+    # 启动时安装依赖
+    # [多数情况] Use true
+    InstallDependencies: true
+    # requirements.txt 路径
+    # [Linux/Waydroid] Use './deploy/headless/requirements.txt' (headless 变体不含 GUI 依赖)
+    RequirementsFile: ./deploy/headless/requirements.txt
+
+  Adb:
+    # ADB 可执行文件路径
+    # [Linux/Waydroid] Use '/usr/bin/adb' (apt install adb)
+    # 在 Waydroid 中开启 ADB over TCP 后, ADB 暴露在 127.0.0.1:5555:
+    #   sudo waydroid prop set ro.adb.secure 0
+    #   sudo waydroid prop set service.adb.tcp.port 5555
+    #   sudo systemctl restart waydroid-container
+    AdbExecutable: /usr/bin/adb
+    # 是否替换 ADB
+    # [Linux/Waydroid] Use false, Waydroid 不自带冲突的 ADB
+    ReplaceAdb: false
+    # 暴力连接所有可用模拟器实例
+    # [多数情况] Use true
+    AutoConnect: true
+    # 重新安装 uiautomator2
+    # [多数情况] Use true
+    InstallUiautomator2: true
+
+  Ocr:
+    # 将 OCR 作为服务运行, 可以避免每次启动 alas 实例都加载 mxnet, 降低内存占用
+
+    # 是否使用 OCR 服务
+    # [默认] false
+    UseOcrServer: false
+    # 启动 GUI 时是否启动 OCR 服务
+    # [默认] false
+    StartOcrServer: false
+    # OCR 服务端口
+    # [默认] 22268
+    OcrServerPort: 22268
+    # alas 实例连接的 OCR 服务地址
+    # [默认] 127.0.0.1:22268
+    OcrClientAddress: 127.0.0.1:22268
+
+  Update:
+    # 使用自动更新和内置更新器
+    # 可能导致问题 https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876
+    EnableReload: true
+    # 每隔 X 分钟检查更新
+    # [禁用] 0
+    # [默认] 5
+    CheckUpdateInterval: 5
+    # 计划重启时间
+    # 如果有更新, Alas 会在每天的这个时候自动重启并更新
+    # 并运行重启前所有正在运行的 alas 实例
+    # [禁用] null
+    # [默认] 03:50
+    AutoRestartTime: 03:50
+
+  Misc:
+    # 启用 discord rich presence
+    DiscordRichPresence: false
+
+  RemoteAccess:
+    # 启用远程访问 (使用 https://github.com/wang0618/localshare 提供的 ssh 反向隧道)
+    # ! 需要设置下面的 Password, 否则任何拿到 url 的人都能访问你的 alas
+    # 更多信息见 http://app.azurlane.cloud/en.html
+    EnableRemoteAccess: false
+    # 登录 ssh 服务器的用户名
+    # [默认] null (启动时会生成随机用户名)
+    SSHUser: null
+    # 要连接的服务器
+    # [默认] null
+    # [格式] host:port
+    SSHServer: null
+    # SSH 可执行文件路径
+    # [默认] /usr/bin/ssh
+    SSHExecutable: /usr/bin/ssh
+
+  Webui:
+    # --host. 监听地址
+    # [使用 IPv6] '::'
+    # [多数情况] Default to '0.0.0.0'
+    WebuiHost: 0.0.0.0
+    # --port. 监听端口
+    # 你可以通过 `http://{host}:{port}` 访问 webui
+    # [多数情况] Default to 22267
+    WebuiPort: 22267
+    # web ui 语言
+    # 'zh-CN' 简体中文
+    # 'en-US' English
+    # 'ja-JP' 日本語
+    # 'zh-TW' 繁體中文
+    Language: zh-CN
+    # web ui 主题
+    # 'default' 浅色主题
+    # 'dark' 深色主题
+    Theme: default
+    # 跟随系统 DPI 缩放
+    # [多数情况] true
+    # [少数情况] false 让 Alas 更小, 如果你分辨率低但 DPI 缩放高
+    DpiScaling: true
+    # --key. web ui 密码
+    # 当把 Alas 暴露到公网时有用
+    Password: null
+    # --cdn. 使用 jsdelivr cdn 加载 pywebio 静态文件 (css, js)
+    # 'true' 使用 jsdelivr cdn
+    # 'false' 自托管 cdn (自动)
+    # 'https://path.to.your/cdn' 使用自定义 cdn
+    CDN: false
+    # --run. 启动时自动运行指定配置
+    # 'null' 默认不指定配置
+    # '["alas"]' 指定 "alas" 配置
+    # '["alas","alas2"]' 指定 "alas" "alas2" 配置
+    Run: null
+    # SSL 支持
+    # 仅当下面两个参数都设置时生效
+    # --ssl-key. SSL key 文件路径
+    # [默认] null (无 SSL)
+    WebuiSSLKey: null
+    # --ssl-cert. SSL cert 文件路径
+    # [默认] null (无 SSL)
+    WebuiSSLCert: null
